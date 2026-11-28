@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 331,
+  "total": 332,
   "items": [
+    {
+      "date": "2026-11-29",
+      "title": "掠过海面",
+      "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+      "hsh": "27538875a4ae4de2bfbd90d6df4e3085",
+      "urlbase": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443"
+    },
     {
       "date": "2026-11-28",
       "title": "跨越时光的桥梁",
@@ -2982,5 +2991,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-11-28 00:23:20"
+  "updatedAt": "2026-11-28 22:43:24"
 }
