@@ -1,9 +1,9 @@
 {
-  "lastUpdated": 1795993306.622518,
+  "lastUpdated": 1796026447.508,
   "cdnTag": "v1.5.28",
   "series": {
     "desktop": {
-      "count": 1176,
+      "count": 1175,
       "categories": [
         "插画",
         "动漫",
@@ -56,7 +56,7 @@
     }
   },
   "total": {
-    "desktop": 1176,
+    "desktop": 1175,
     "mobile": 977,
     "avatar": 658,
     "video": 73,

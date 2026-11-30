@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-11-20 05:59:08",
-  "count": 1176,
+  "lastUpdated": "2026-11-30 16:14:07",
+  "count": 1175,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -39243,45 +39243,6 @@
         "displayTitle": "星辉轻落绫波肩头",
         "confidence": 0.9,
         "reasoning": "浅蓝短发、红瞳及头侧的接口状发饰共同指向绫波丽，因此优先归入其所属作品《新世纪福音战士》。"
-      }
-    },
-    "wallpaper/desktop/汽车/2025-11-22_40262.jpg": {
-      "category": "汽车",
-      "subcategory": "",
-      "filename": "2025-11-22_40262.jpg",
-      "createdAt": "2026-11-20T03:15:18.547Z",
-      "cdnTag": "v1.5.28",
-      "size": 1048576,
-      "format": "jpg",
-      "resolution": {
-        "width": 3840,
-        "height": 2560,
-        "label": "4K",
-        "type": "success"
-      },
-      "ai": {
-        "model": "gpt-6.2-astra",
-        "series": "desktop",
-        "category": "汽车",
-        "subcategory": "",
-        "primary": "desktop",
-        "secondary": "汽车",
-        "third": "",
-        "keywords": [
-          "保时捷",
-          "跑车侧影",
-          "低调光摄影",
-          "轮廓光",
-          "地面倒影"
-        ],
-        "description": "深色跑车横卧黑幕之下，银光沿车顶弧线滑落，轮下倒影隐约可见。",
-        "filenameSuggestions": [
-          "极简黑幕下的保时捷侧影.jpg",
-          "冷光勾勒的深色跑车与倒影.jpg"
-        ],
-        "displayTitle": "一线银光勾勒保时捷",
-        "confidence": 0.9,
-        "reasoning": "横幅以跑车侧面为主体，车身居中，黑色留白衬出车顶曲线与轮圈；右下角可见保时捷标识，符合汽车分类。"
       }
     },
     "wallpaper/desktop/人像/氛围感/2025-11-22_40261.jpg": {
