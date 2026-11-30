@@ -1,0 +1,1131 @@
+{
+  "version": 1,
+  "createdAt": "2026-11-30T08:35:02.432Z",
+  "source": "studio",
+  "targetRepo": {
+    "owner": "IT-NuanxinPro",
+    "repo": "nuanXinProPic",
+    "branch": "main"
+  },
+  "images": [
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/国风/2025-11-04_38326.jpg",
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-11-04_38326.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 7799547,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "38326",
+        "sha256": "861b7feb103a2f9d28f31d6138ceca78a3675a290401bfd8a16bd0200b3cb6f1"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "水墨留白",
+          "断崖",
+          "红绸",
+          "武侠意境"
+        ],
+        "description": "墨色断崖隔空相对，两道人影静立崖端，一抹红绸蜿蜒掠过苍茫留白。",
+        "filenameSuggestions": [
+          "水墨断崖间红绸飘扬的侠客.jpg",
+          "国风双崖之上遥遥相望的人物.jpg"
+        ],
+        "displayTitle": "一抹红绸遥映两岸清影",
+        "confidence": 0.9,
+        "reasoning": "横向画面以水墨笔触绘出两侧断崖，古装人物分立崖端，红绸与浅紫衣袂点染大片留白。无足够依据确认具体作品或角色，国风绘画特征明确，归入插画下的国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-11-03_39513.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-11-03_39513.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 4572964,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39513",
+        "sha256": "bb316d0a7f3e583a85c8a4ed5c78434a2dbc2c1a3d87e75e11ff2e2b5318be7d"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "白色长裙",
+          "雕花镜",
+          "粉色帷幔",
+          "柔光摄影"
+        ],
+        "description": "白裙女子倚坐雕花镜旁，粉色帷幔垂落，柔光将花饰与镜中倒影织成静谧梦境。",
+        "filenameSuggestions": [
+          "白裙女子倚坐雕花镜旁.jpg",
+          "柔光下白裙女子与镜中倒影.jpg"
+        ],
+        "displayTitle": "镜中花影轻诉流年",
+        "confidence": 0.9,
+        "reasoning": "画面为写真人像摄影，横向构图同时呈现白裙女子、雕花镜面倒影与粉色帷幔。柔和光线及布景营造浪漫梦幻气息，无明确作品或人物身份依据，归入人像下的氛围感。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/人像/2025-11-03_39852.jpg",
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-11-03_39852.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 1125691,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39852",
+        "sha256": "61ce373ffe329de7e20a1178c0315ba8e46b9b1e4cb8ed406669f46ed42553b5"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "黑白插画",
+          "线描人像",
+          "短发少女",
+          "星点连线",
+          "黑色留白"
+        ],
+        "description": "黑色留白中，短发少女垂首闭目，银白线条与星点交织出静谧而梦幻的轮廓。",
+        "filenameSuggestions": [
+          "黑白线描短发少女闭目肖像.jpg",
+          "璀璨星点连线少女黑底插画.jpg"
+        ],
+        "displayTitle": "星线织梦静听夜的低语",
+        "confidence": 0.9,
+        "reasoning": "画面以短发少女半身肖像为主体，采用黑白线描与星点连线表现，横向黑底两侧留白明显。无可确认的作品或角色标识，相比科技抽象更侧重人物描绘，归入插画下的人像。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/风景/花卉/2025-11-02_38154.jpg",
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "2025-11-02_38154.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 3019790,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "38154",
+        "sha256": "74aaec2477ceb6e40b75a9ea620bdf1b867bb48b9014c227a9bd251311a60f93"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "花卉",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "花卉",
+        "keywords": [
+          "花卉摄影",
+          "水仙花",
+          "逆光",
+          "露珠",
+          "浅景深"
+        ],
+        "description": "金色逆光穿过水仙花瓣，修长绿叶间露珠闪烁，虚化光斑铺展温柔背景。",
+        "filenameSuggestions": [
+          "金色阳光下盛开的水仙花.jpg",
+          "柔光中带露的水仙与绿叶.jpg"
+        ],
+        "displayTitle": "一簇水仙沐浴金色微光",
+        "confidence": 0.9,
+        "reasoning": "画面为写实花卉摄影，以白瓣黄心的水仙和修长绿叶为主体，横向构图保留草地与金色散景，适合归入风景下的花卉。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/清新/2025-11-02_39496.jpg",
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "2025-11-02_39496.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 3286064,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39496",
+        "sha256": "8b375ead069f04d8032832e3ee68c06e73182aaa9a04dbfca59108e9a2390163"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新人像",
+          "白裙",
+          "秋千",
+          "蓝天白云",
+          "长发"
+        ],
+        "description": "蓝天白云背景下，白裙女子轻握秋千绳索，长发垂肩，明净色调映出温柔静意。",
+        "filenameSuggestions": [
+          "清新白裙女子坐在秋千上.jpg",
+          "蓝天白云前的长发白裙女子.jpg"
+        ],
+        "displayTitle": "云影轻摇一袭素白",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身着白色无袖裙，双手握住秋千绳索，人物偏右、左侧留有大面积蓝白背景。整体光线柔和、色彩明净，适合归入人像下的清新分类；无明确作品或人物身份依据。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/卡通/2025-11-01_39898.jpg",
+      "category": "插画",
+      "subcategory": "卡通",
+      "filename": "2025-11-01_39898.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 697181,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39898",
+        "sha256": "bd5f50f67a470ad55671304e1c65246bd3da4d1c46dbd5ebafad4cdd4d18465d"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "卡通",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "卡通",
+        "keywords": [
+          "极简卡通",
+          "薄荷绿",
+          "白色小兽",
+          "留白构图"
+        ],
+        "description": "薄荷绿铺满横向画面，白色小兽伏在蓝垫上，一缕浅色云团添了几分俏皮。",
+        "filenameSuggestions": [
+          "薄荷绿背景的白色卡通小兽.jpg",
+          "软萌白色小兽俯卧蓝色垫子.jpg"
+        ],
+        "displayTitle": "薄荷晴梦里的小小闲趣",
+        "confidence": 0.9,
+        "reasoning": "画面以大面积薄荷绿留白衬托中央的白色卡通小兽、蓝色垫子和浅色云团，采用简洁线条与平涂色彩。缺乏可确认具体作品或现有IP角色的标志性特征，归入插画下的卡通最为贴切。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-11-01_39758.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-11-01_39758.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 6078323,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39758",
+        "sha256": "b4b8ffed8f56a86442f2b259d6ec0a3a5b0d5ffea49a62050b5baa86b6f25319"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "粉色光影",
+          "仙女棒",
+          "长发女子",
+          "棚拍摄影"
+        ],
+        "description": "粉色光影铺满横幅，长发女子侧身举起仙女棒，细碎星火映出温柔与浪漫。",
+        "filenameSuggestions": [
+          "梦幻粉裙女子侧身手持仙女棒.jpg",
+          "粉色光影中长发女子凝望星火.jpg"
+        ],
+        "displayTitle": "粉色微光里的一瞬星芒",
+        "confidence": 0.9,
+        "reasoning": "画面为写实棚拍人像，女子身穿粉色礼裙，侧身手持燃亮的仙女棒；横向背景以粉色渐变光影和留白营造浪漫氛围，适合归入人像下的氛围感，无可靠依据确认具体人物身份。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/清新/2025-11-01_39598.jpg",
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "2025-11-01_39598.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5232049,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39598",
+        "sha256": "a4843b9bb4a7346d4a59b24654514afc1534b118802d1422dc451a9dc1dd13f4"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新人像",
+          "白色长裙",
+          "绿荫庭院",
+          "自然光",
+          "砖墙"
+        ],
+        "description": "白裙女子侧身立于庭院，青砖与绿荫铺展两侧，明亮日光映出清雅静谧。",
+        "filenameSuggestions": [
+          "清新白裙女子侧身立于庭院.jpg",
+          "绿荫砖墙间的白衣长发女子.jpg"
+        ],
+        "displayTitle": "白衣映绿庭院听风",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，白裙女子是主体，横向构图保留砖墙、树木与庭院光影。自然光明亮，色调清爽，符合人像下的清新分类；无充分依据确认具体人物身份。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-31_39597.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-31_39597.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 2900007,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39597",
+        "sha256": "22d919dced66ead476f62a8020e02262dc16a6f01c4f993e6da9f13e096f6bc4"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "红衣刺绣",
+          "银色发饰",
+          "闭目侧卧",
+          "横幅特写"
+        ],
+        "description": "红衣女子枕袖闭目，青丝轻拂面颊，银饰与绯红薄纱映出静谧古韵。",
+        "filenameSuggestions": [
+          "红衣古风女子闭目枕袖.jpg",
+          "银饰长发女子侧卧红纱间.jpg"
+        ],
+        "displayTitle": "红袖枕梦青丝映流年",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，横向近景呈现女子闭目侧卧的姿态，红色刺绣服饰与传统样式发饰具有明确古风特征。无可靠的具体人物或影视作品依据，归入人像下的国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/二次元/2025-10-31_37979.jpg",
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-10-31_37979.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 3617226,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "37979",
+        "sha256": "4c467073cac713c78c064a41abeb77ceb113de4fc47a6e59f3d42c101b567ff4"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "尖耳少女",
+          "吉他",
+          "霓虹夜景",
+          "飘落花瓣"
+        ],
+        "description": "蓝衣尖耳少女闭眼怀抱吉他，发丝与花瓣轻扬，身后霓虹晕染成温柔梦境。",
+        "filenameSuggestions": [
+          "蓝衣尖耳少女怀抱吉他.jpg",
+          "霓虹夜色中闭眼的吉他少女.jpg"
+        ],
+        "displayTitle": "霓虹花雨中的弦上微梦",
+        "confidence": 0.9,
+        "reasoning": "画面为二次元绘画，主体是怀抱吉他的蓝衣尖耳少女，横向背景铺陈虚化霓虹与飘散花瓣。缺少可确认具体作品或角色的标志，故归入动漫下的二次元。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-10-30_39759.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-10-30_39759.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 6429760,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39759",
+        "sha256": "fc1b27857890ea921a0e7d4d94fbdf3635ac40ce168227316fb9dfa473628e82"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "舞台演唱",
+          "白色礼服",
+          "朦胧柔光",
+          "珍珠配饰"
+        ],
+        "description": "白裙女子握麦轻唱，珍珠映着冷色柔光，身后轻纱铺展出朦胧而静谧的舞台。",
+        "filenameSuggestions": [
+          "柔光下白裙女子持麦演唱.jpg",
+          "朦胧舞台上长发女子轻唱.jpg"
+        ],
+        "displayTitle": "一袭月白轻唱朦胧夜",
+        "confidence": 0.9,
+        "reasoning": "画面为写实舞台人像，长发女子身穿白色礼服，佩戴珍珠饰品并持麦演唱。横向背景保留轻纱布景与冷色光影，氛围感突出；无充分依据确认具体人物身份，因此归入人像下的氛围感。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/人像/2025-10-30_38307.jpg",
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-10-30_38307.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 2904660,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "38307",
+        "sha256": "cb2cdad3c720a292581b1e9355245c6647b00c196c23e23a0190e771ae50254a"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "日系插画",
+          "窗边少女",
+          "西瓜",
+          "夏日光影",
+          "绿植"
+        ],
+        "description": "少女蜷坐窗边轻尝西瓜，暖阳掠过裙摆与绿叶，将夏日午后染成清甜的金色。",
+        "filenameSuggestions": [
+          "暖阳下少女倚窗吃西瓜.jpg",
+          "绿叶映衬的少女窗边小憩.jpg"
+        ],
+        "displayTitle": "夏日窗边一口清甜",
+        "confidence": 0.9,
+        "reasoning": "画面为日系绘画插画，以窗边手持西瓜的少女为主体，绿植、窗框与明暗光影构成夏日环境。无可确认的作品或角色标识，选择插画下的人像分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/魅力/2025-10-29_39764.jpg",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "2025-10-29_39764.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 4308823,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39764",
+        "sha256": "dad753595c214a8ff65009f42a200d51f7a437e616eab99716c1606a9db50113"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "写实人像",
+          "柔光摄影",
+          "印花吊带裙",
+          "蕾丝颈饰",
+          "回眸"
+        ],
+        "description": "窗边柔光轻落肩头，长发女子侧身回眸，浅色墙面与虚化陈设衬出温婉姿态。",
+        "filenameSuggestions": [
+          "柔光下印花吊带女子回眸.jpg",
+          "窗边佩蕾丝颈饰的长发女子.jpg"
+        ],
+        "displayTitle": "窗畔柔光映一眸温婉",
+        "confidence": 0.9,
+        "reasoning": "画面为室内写实人像，女子穿印花吊带服饰、佩黑色蕾丝颈饰，侧身回眸。柔和窗光与肩背线条突出优雅魅力，适合归入人像下的魅力；无明确作品或人物身份依据。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/清新/2025-10-29_39498.jpg",
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "2025-10-29_39498.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 3211406,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39498",
+        "sha256": "85991a2277102fdeecaabb51db8a110995ed48e9f9ca81bf4e71cf7915109354"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新人像",
+          "白衣女子",
+          "蓝天白云",
+          "秋千绳",
+          "长发"
+        ],
+        "description": "白衣长发女子手握秋千绳，晴空般的蓝白背景铺展，明亮光影映出清新温柔。",
+        "filenameSuggestions": [
+          "清新白衣女子手握秋千绳.jpg",
+          "蓝天白云前的长发白衣女子.jpg"
+        ],
+        "displayTitle": "白衣轻映一帘晴空",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子穿白色无袖上衣与浅色裙装，双手握绳，人物偏左，右侧保留大面积蓝天白云背景。整体色调明亮、造型简洁，符合人像下的清新分类，无可确认的作品或人物身份依据。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-10-28_39386.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-10-28_39386.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5292752,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39386",
+        "sha256": "139b10d5b77c69e3990b9c457c98e77978e7158ad1028467003b38ae1dfdb2b6"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "白裙",
+          "暖光木屋",
+          "花枝",
+          "柔光摄影"
+        ],
+        "description": "白裙女子戴着耳机仰望花枝，身后木窗透出暖光，零落花瓣铺陈静谧时光。",
+        "filenameSuggestions": [
+          "柔光白裙女子抬手轻触花枝.jpg",
+          "暖窗前白衣女子戴耳机仰望.jpg"
+        ],
+        "displayTitle": "暖窗花影间的白衣清梦",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身着宽松白裙，抬手伸向花枝；横向构图保留木屋、斜屋顶与散落花瓣，冷暖光影和柔焦营造静谧氛围，适合归入人像下的氛围感。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/国风/2025-10-27_38368.jpg",
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-10-27_38368.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 2457999,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "38368",
+        "sha256": "5e8d7a2af7142c5f34d328295a33dc0617e0f430cc82e0ce5c9ae2e3a1ef9c5b"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "红衣女子",
+          "雪山",
+          "簪花",
+          "白鸟"
+        ],
+        "description": "红衣女子簪花立于苍蓝雪境，白鸟掠过，疏枝垂红，清冷光影映亮眉眼。",
+        "filenameSuggestions": [
+          "唯美国风红衣女子雪境回眸.jpg",
+          "梦幻雪山红衣女子簪花肖像.jpg"
+        ],
+        "displayTitle": "红绡映雪白羽入清梦",
+        "confidence": 0.9,
+        "reasoning": "画面呈精细数字插画质感，女子佩戴红花与流苏耳饰，身着刺绣红衣，横幅背景铺展雪山、疏枝与白鸟，国风幻想特征明确；无足够依据确认具体作品或角色，归入插画下的国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/二次元/2025-10-27_38377.jpg",
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-10-27_38377.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 983838,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "38377",
+        "sha256": "e5fbc6216bcd73af22bafb85cc045ce9b7cadfbe11c6186e01898fa7ca981afb"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "撕纸效果",
+          "紫眸少女",
+          "黑色背景",
+          "长发"
+        ],
+        "description": "黑色留白中，紫眸少女从不规则纸隙间探望，指尖轻扶破边，目光柔和而神秘。",
+        "filenameSuggestions": [
+          "紫眸长发少女探出撕纸边缘.jpg",
+          "黑色背景下少女双手扶纸.jpg"
+        ],
+        "displayTitle": "紫眸穿过纸隙凝望夜色",
+        "confidence": 0.9,
+        "reasoning": "画面为二次元少女插画，以黑色横幅留白和中央撕纸效果构图，突出紫色眼眸、长发与双手。可见特征不足以可靠确认具体作品或角色，因此选择动漫下的二次元分类，不推测游戏或IP身份。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-26_39354.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-26_39354.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 4164162,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39354",
+        "sha256": "f37370be2eb469be2fa6866f6120321e595b7bb111aceea6f149fead6e4bbf51"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "粉色古装",
+          "荷花布景",
+          "柔光摄影",
+          "古典发饰"
+        ],
+        "description": "粉裳女子静立荷花布景之间，宽袖轻垂，紫灰背景与柔光交织出朦胧古意。",
+        "filenameSuggestions": [
+          "粉衣古装女子立于荷花布景.jpg",
+          "柔光下粉裳女子与巨型荷花.jpg"
+        ],
+        "displayTitle": "粉裳映荷花影入梦",
+        "confidence": 0.9,
+        "reasoning": "画面为古装人像摄影，女子身着粉色宽袖衣裙，佩戴古典发饰，周围以巨型荷花与荷叶构景。无明确作品或人物身份依据，服饰与布景共同呈现国风审美，归入人像下的国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-10-25_39303.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-10-25_39303.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5733091,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39303",
+        "sha256": "4df63c7ea863fe8356bf76c48f0fa0247177f4826b0ab4e2c245dd28e94023f8"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "暖色摄影",
+          "窗边光影",
+          "镂空针织",
+          "长发女子"
+        ],
+        "description": "暖阳掠过长发与米白针织，女子倚着木椅侧望，盆栽与木色映出静谧时光。",
+        "filenameSuggestions": [
+          "暖阳下长发女子倚靠木椅.jpg",
+          "窗边镂空针织衫女子侧望.jpg"
+        ],
+        "displayTitle": "一窗暖光轻落发梢",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身穿米白镂空针织衫，倚靠窗边木椅，左侧盆栽与暖色室内环境共同营造柔和静谧的氛围，适合归入人像中的氛围感。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-10-24_39299.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-10-24_39299.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5501242,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39299",
+        "sha256": "e389c3de80aeb71fe37da6d68ea36ce8f1194f1ce8fff69720fed108ecaef61d"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "暖调摄影",
+          "浅粉长裙",
+          "沙地",
+          "明暗光影"
+        ],
+        "description": "女子着浅粉长裙坐于沙地，柔光映亮裙褶，身旁暗影衬出静谧温柔的气息。",
+        "filenameSuggestions": [
+          "柔光下浅粉长裙女子坐在沙地.jpg",
+          "暖调光影中亮片长裙女子侧坐.jpg"
+        ],
+        "displayTitle": "柔光流落浅粉裙间",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身穿亮片装饰的浅粉长裙坐于沙地，横向构图保留左侧沙纹与暗影。暖调柔光及鲜明明暗层次突出氛围，适合归入人像下的氛围感。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/氛围感/2025-10-24_39301.jpg",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-10-24_39301.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5834011,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39301",
+        "sha256": "221915fc8a3f59b3c4f38e05a6bbc6688c416fa92b72f07f343782b8557e0425"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "暖色摄影",
+          "窗边光影",
+          "复古室内",
+          "镂空针织衫"
+        ],
+        "description": "暖阳穿过木窗，长发女子侧坐草编垫上，木椅与陶盆映衬静谧柔和的午后。",
+        "filenameSuggestions": [
+          "暖阳下长发女子室内侧坐.jpg",
+          "复古木窗旁针织衫女子倚坐.jpg"
+        ],
+        "displayTitle": "暖窗疏影里的温柔时光",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身着浅色镂空针织衫与棕色短裙，置身木窗、陶盆和石板地面的暖色室内。横向构图保留丰富环境与自然光影，氛围感突出，无可靠依据确认具体人物身份。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-23_39294.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-23_39294.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 6205052,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39294",
+        "sha256": "fbe12d834ccef3b2734ec51dce32bc6539639dc191af3b5b5cca354b38e2d278"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "古装女子",
+          "飞天风格",
+          "飘逸披帛",
+          "岩壁"
+        ],
+        "description": "彩衣女子倚映斑驳岩壁，抬手凝望，轻柔披帛在暖光中舒展如梦。",
+        "filenameSuggestions": [
+          "绚丽古装女子岩壁前抬手.jpg",
+          "柔光下彩衣女子与飘逸披帛.jpg"
+        ],
+        "displayTitle": "岩间流光映霓裳仙姿",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子位于左侧，右侧岩壁与飘带延展横向空间。高髻、彩色披帛及古典舞姿呈现鲜明国风美感，无充分依据确认具体人物或作品，归入人像下的国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-23_39295.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-23_39295.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5948057,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39295",
+        "sha256": "5adf86884217140dd5b485edc2419bc22b50ced769906b7bad5bf48820a04073"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "古装女子",
+          "琵琶",
+          "沙地",
+          "飘带"
+        ],
+        "description": "暖阳洒落沙地，彩衣女子倚岩怀抱琵琶，轻纱与飘带铺展出柔美古韵。",
+        "filenameSuggestions": [
+          "明艳古装女子沙地怀抱琵琶.jpg",
+          "暖阳下彩衣女子倚岩抱琵琶.jpg"
+        ],
+        "displayTitle": "金砂暖照琵琶入梦",
+        "confidence": 0.9,
+        "reasoning": "画面为写真人像，女子身着传统风格彩衣、梳高髻并怀抱琵琶，横向构图保留岩壁、沙地与铺展裙纱。无明确作品或人物身份依据，传统服饰与整体造型符合人像下的国风分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-22_39293.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-22_39293.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5758382,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39293",
+        "sha256": "7e37df56808767a23931241e5aebcd9a8ce7a7a59e710dd9c60b486daff8ecf1"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "飞天造型",
+          "彩色披帛",
+          "莲花",
+          "枯木"
+        ],
+        "description": "晴空与枯木映衬彩色霓裳，女子手持莲花舒展衣袖，轻纱流光间尽显古典柔美。",
+        "filenameSuggestions": [
+          "晴空下持莲舒袖的国风女子.jpg",
+          "枯木旁身披彩帛的古装女子.jpg"
+        ],
+        "displayTitle": "晴空映彩袖莲影伴霓裳",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子高髻佩金饰，着轻纱古装与彩色披帛，持莲舒袖，呈飞天式国风造型；横向构图保留枯木与蓝天环境，无明确作品或人物身份依据，归入人像／国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-22_39288.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-22_39288.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5044755,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39288",
+        "sha256": "6c18664c526c3c9f4ea13e504804622872c20c9ba0e4dbce230fe002c512390c"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "粉色古装",
+          "荷花布景",
+          "木舟",
+          "朦胧光影"
+        ],
+        "description": "粉衣女子侧卧木舟，手持晶莹花饰，荷叶与薄雾相映，晕染一帘温柔古意。",
+        "filenameSuggestions": [
+          "粉衣古装女子侧卧木舟.jpg",
+          "朦胧荷景中古装女子持花.jpg"
+        ],
+        "displayTitle": "烟笼荷影一枕粉衣梦",
+        "confidence": 0.9,
+        "reasoning": "画面为写真人像，女子身着粉色古装、佩戴花簪垂饰，横向构图保留木舟、荷花荷叶与雾气布景。传统服饰及整体造景明确支持人像／国风，无充分依据确认具体人物或作品。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-21_39220.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-21_39220.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 4136666,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39220",
+        "sha256": "3415e3633a0603d403ceab9d652ceb69cfc9174312475406ef801030fa4083a9"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "簪花",
+          "粉色衣衫",
+          "蝴蝶",
+          "柔光写真"
+        ],
+        "description": "女子着淡粉衣衫，发间花朵与绿带相映，蝶影翩然，朦胧树色铺开温柔春意。",
+        "filenameSuggestions": [
+          "柔光中古风女子簪花引蝶.jpg",
+          "粉衣女子花饰长发春景写真.jpg"
+        ],
+        "displayTitle": "花映云鬓蝶入春梦",
+        "confidence": 0.9,
+        "reasoning": "画面以写实质感的女子半身人像为主体，淡粉交叠外衫、浅色内搭与簪花垂带共同呈现国风造型；背景树影与蝶影营造柔美意境，无明确作品或人物身份依据，归入人像／国风。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-21_39223.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-21_39223.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 5496389,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39223",
+        "sha256": "756188b2a2c167f9000d9ea1518d67b70b34e4e5e74801a78da21584f9dd539b"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "青色古装",
+          "团扇",
+          "庭院光影",
+          "盘发花饰"
+        ],
+        "description": "青衣女子手执团扇，静坐墙边，斑驳暖光映着素墙木窗，眉眼间尽是温婉。",
+        "filenameSuggestions": [
+          "淡雅青衣女子庭院持团扇.jpg",
+          "温婉古装女子窗下侧望.jpg"
+        ],
+        "displayTitle": "一柄青扇轻摇庭院春光",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身着青色传统服饰，盘发簪花并手持团扇，背景保留素墙、木窗与庭院光影；整体具有明确国风审美，无可靠依据确认具体人物或影视作品。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/国风/2025-10-20_39217.jpg",
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-10-20_39217.jpg",
+      "createdAt": "2026-11-30T08:35:02.432Z",
+      "size": 4460008,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231555-timeline-netbian-ad3c",
+        "sourceItemId": "39217",
+        "sha256": "d0faa3a2a6cd9727f8ac1bef6cefe7cd2569dadc8a6ee696e8cee31794937d1f"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "古装女子",
+          "轻纱",
+          "镜面倒影",
+          "柔光摄影"
+        ],
+        "description": "素衣女子伏于镜面，轻纱铺展如云，蓝粉柔光映出静谧倒影。",
+        "filenameSuggestions": [
+          "素衣古装女子俯卧镜面留影.jpg",
+          "轻纱古装女子与镜中倒影.jpg"
+        ],
+        "displayTitle": "素衣如梦照见镜中春",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身着层叠轻纱古装，盘发配银色发饰，横向构图保留铺展衣袖与镜面倒影。无明确作品或人物身份依据，整体传统服饰与造型适合归入人像／国风。"
+      }
+    }
+  ]
+}
