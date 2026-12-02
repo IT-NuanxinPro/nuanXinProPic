@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-11-30 09:06:59",
-  "count": 1274,
+  "lastUpdated": "2026-12-02 09:28:15",
+  "count": 1298,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -43513,6 +43513,933 @@
         "displayTitle": "蓝发映晴光纸页逐风",
         "confidence": 0.9,
         "reasoning": "画面为日系二维动画风格，横向构图以蓝发双辫少女为中心，两侧散布纸页与墙面投影。角色造型对应洛琪希，但目录未收录其所属作品，故归入动漫下的二次元，并提出作品分类建议。"
+      }
+    },
+    "wallpaper/desktop/动漫/插画/2025-09-13_38138.jpg": {
+      "category": "动漫",
+      "subcategory": "插画",
+      "filename": "2025-09-13_38138.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 1649214,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "插画",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "插画",
+        "keywords": [
+          "动漫插画",
+          "海滨风景",
+          "夏日",
+          "少女背影"
+        ],
+        "description": "紫发少女赤足立于明净海滩，手提凉鞋迎着夏日海风与耀眼浪光。",
+        "filenameSuggestions": [
+          "明亮海滩上的紫发少女.jpg",
+          "夏日浪花间提鞋的动漫少女.jpg"
+        ],
+        "displayTitle": "夏日海风与少女背影",
+        "confidence": 0.9,
+        "reasoning": "画面以动漫风格少女和海滨场景为主体，但未出现可确认的具体作品或人物，因此选择动漫下的插画分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-09-12_38135.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-09-12_38135.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 2960012,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "手绘动画",
+          "起风了",
+          "里见菜穗子",
+          "户外写生",
+          "花坡阳伞"
+        ],
+        "description": "蓝天衬着层层白云，草帽少女立在浅色阳伞下，把开满野花的坡上风光收入画中。",
+        "filenameSuggestions": [
+          "草帽少女在阳伞下写生.jpg",
+          "蓝天白云下少女在花坡作画.jpg"
+        ],
+        "displayTitle": "花坡落笔白云入画",
+        "confidence": 0.9,
+        "reasoning": "画面是《起风了》的花坡写生场景，人物轮廓与色块呈现二维手绘动画特征。目录缺少该片专类，故归入“动漫／二次元”。"
+      }
+    },
+    "wallpaper/desktop/风景/日落/2025-09-10_38099.jpg": {
+      "category": "风景",
+      "subcategory": "日落",
+      "filename": "2025-09-10_38099.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 4928959,
+      "format": "jpg",
+      "resolution": {
+        "width": 4000,
+        "height": 2446,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "日落",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "日落",
+        "keywords": [
+          "风光摄影",
+          "日落晚霞",
+          "乡村田野",
+          "田间道路"
+        ],
+        "description": "灰蓝云层下，一线橙霞横卧天际，交错的田间小路伸向暮色中的村落。",
+        "filenameSuggestions": [
+          "橙金晚霞映照乡间田野.jpg",
+          "暮色中交错的田间道路.jpg"
+        ],
+        "displayTitle": "一线晚霞横过平畴",
+        "confidence": 0.9,
+        "reasoning": "画面以高处横向视角俯瞰田野与村落，地平线处的橙金余晖与暗下来的田块形成鲜明对比，日落是最突出的景观特征。"
+      }
+    },
+    "wallpaper/desktop/风景/自然/2025-09-10_38098.jpg": {
+      "category": "风景",
+      "subcategory": "自然",
+      "filename": "2025-09-10_38098.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 6788828,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "自然",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "自然",
+        "keywords": [
+          "森林空地",
+          "林间光束",
+          "草地白花",
+          "唯美写实风"
+        ],
+        "description": "两侧树冠交叠成拱，金色光束从枝叶间斜落，照亮草地上的细碎白花。",
+        "filenameSuggestions": [
+          "金色阳光穿过浓密树冠.jpg",
+          "翠绿林间草地缀满白花.jpg"
+        ],
+        "displayTitle": "一林晴翠半地碎金",
+        "confidence": 0.9,
+        "reasoning": "两侧树干框出中央明亮的林间空地，树冠、光束与草地共同构成主体；白花仅作点缀，因此归入风景下的自然类。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/2025-09-09_38076.jpg": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-09-09_38076.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 2164622,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "复古人像",
+          "旧报纸拼贴",
+          "暖调柔光",
+          "白色吊带",
+          "近景构图"
+        ],
+        "description": "泛黄报页铺满横幅，白衣女子微微侧身，柔光映着眼眸与颊边的碎发。",
+        "filenameSuggestions": [
+          "暖调白衣女子在旧报墙前凝望.jpg",
+          "柔光下黑发女子侧身近照.jpg"
+        ],
+        "displayTitle": "旧报柔光里的一瞥",
+        "confidence": 0.9,
+        "reasoning": "女子侧身直视镜头，两侧铺展的报刊拼贴保留了环境层次。柔和面光与纸页的暖褐色共同营造出复古氛围，适合归入人像下的氛围感。"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-09-08_38072.jpg": {
+      "category": "插画",
+      "subcategory": "场景",
+      "filename": "2025-09-08_38072.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 1805024,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "场景",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "场景",
+        "keywords": [
+          "幻想插画",
+          "巨鲸",
+          "鱼群",
+          "床榻",
+          "串灯"
+        ],
+        "description": "巨鲸与鱼群游过幽蓝水光，床上的人举起一盏暖灯，床沿灯影垂落如星。",
+        "filenameSuggestions": [
+          "幽蓝水光中游过床榻上方的巨鲸.jpg",
+          "梦幻鱼群下坐在床上举灯的人.jpg"
+        ],
+        "displayTitle": "一盏微光照鲸眠梦",
+        "confidence": 0.9,
+        "reasoning": "横幅上方是逆光游过的巨鲸与成群的鱼，下方是床榻、举灯的人和倒影。水域与卧室陈设的并置构成幻想场景，画面重在表现整体环境，未见可确认具体作品的标识。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-09-08_38075.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-09-08_38075.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 2504994,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "日系二次元",
+          "黑发少女",
+          "散落纸页",
+          "红色发带",
+          "斜向光影"
+        ],
+        "description": "斜光掠过散落的纸页，白衣少女静静仰望，黑发间一缕红带格外鲜明。",
+        "filenameSuggestions": [
+          "斜光中黑发少女仰卧纸页间.jpg",
+          "白衣少女卧在散落的文稿上.jpg"
+        ],
+        "displayTitle": "一束斜光落在纸页间",
+        "confidence": 0.9,
+        "reasoning": "黑发少女居于横幅中央，四周铺满纸页。大眼造型、清晰线稿与分块阴影符合日系二次元画风；白衣和红发带不足以确认具体作品。"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-09-07_38056.jpg": {
+      "category": "插画",
+      "subcategory": "场景",
+      "filename": "2025-09-07_38056.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 3627301,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "场景",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "场景",
+        "keywords": [
+          "奇幻插画",
+          "流星",
+          "巨型星体",
+          "晚霞",
+          "群山剪影"
+        ],
+        "description": "粉紫星弧悬于天际，两道流光斜穿云隙，远山在淡金暮色中层层隐去。",
+        "filenameSuggestions": [
+          "绚丽流星斜掠蓝紫云海.jpg",
+          "粉紫星体映照暮色群山.jpg"
+        ],
+        "displayTitle": "流星划过群山暮色",
+        "confidence": 0.9,
+        "reasoning": "横幅以低矮山脊衬出辽阔天空，巨大的星体弧面与斜向流星构成奇幻场景。云层笔触鲜明，无可确认的作品标识，适合归入插画下的场景。"
+      }
+    },
+    "wallpaper/desktop/风景/自然/2025-09-07_38057.jpg": {
+      "category": "风景",
+      "subcategory": "自然",
+      "filename": "2025-09-07_38057.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 1086085,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "自然",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "自然",
+        "keywords": [
+          "极简静物",
+          "白瓷瓶",
+          "绿叶",
+          "窗影",
+          "留白"
+        ],
+        "description": "白瓷小瓶偏居台面一隅，几片绿叶迎光舒展，斜斜窗影铺过浅绿墙面。",
+        "filenameSuggestions": [
+          "柔光下白瓷瓶中的绿叶.jpg",
+          "浅绿墙前的白瓶与落叶.jpg"
+        ],
+        "displayTitle": "一枝新绿映斜窗影",
+        "confidence": 0.9,
+        "reasoning": "横幅左下是瓶中绿叶，右侧以浅绿墙面留白。主体是自然植物而非花朵，故就近归入“风景/自然”，但画面实际为室内静物。"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-09-06_38012.jpg": {
+      "category": "插画",
+      "subcategory": "场景",
+      "filename": "2025-09-06_38012.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 3864106,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "场景",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "场景",
+        "keywords": [
+          "幻想场景插画",
+          "月夜樱花",
+          "日式神社",
+          "鸟居",
+          "水边栈桥"
+        ],
+        "description": "月悬碧空，水畔栈桥从鸟居旁延向巨樱深处，树下神社透出一室暖光。",
+        "filenameSuggestions": [
+          "月夜樱花巨树下的灯火神社.jpg",
+          "蓝紫暮色中鸟居旁的水边栈桥.jpg"
+        ],
+        "displayTitle": "一树樱云笼月下灯火",
+        "confidence": 0.9,
+        "reasoning": "横幅以鸟居和栈桥引向右侧花树下的神社，蓝紫色树冠与暖金灯光呈现绘画质感。主体是完整的幻想场景，无明确作品或角色标识，故归入插画／场景。"
+      }
+    },
+    "wallpaper/desktop/动漫/初音未来/2025-09-06_38014.jpg": {
+      "category": "动漫",
+      "subcategory": "初音未来",
+      "filename": "2025-09-06_38014.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 2778122,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "初音未来",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "初音未来",
+        "keywords": [
+          "初音未来",
+          "日系动漫",
+          "星夜湖畔",
+          "双马尾",
+          "水面倒影"
+        ],
+        "description": "初音在湖畔闭目仰首，长发向左舒展，远岸的灯火在星空下映成碎金。",
+        "filenameSuggestions": [
+          "繁星下闭目仰首的初音未来.jpg",
+          "长发轻扬的初音未来湖畔侧影.jpg"
+        ],
+        "displayTitle": "初音静听一湖星语",
+        "confidence": 0.9,
+        "reasoning": "蓝调长双马尾、黑色分离式袖套与上臂可见的“01”标记共同指向初音未来。星空与湖面倒影构成横幅背景，人物是视觉主体。"
+      }
+    },
+    "wallpaper/desktop/风景/自然/2025-09-05_38008.jpg": {
+      "category": "风景",
+      "subcategory": "自然",
+      "filename": "2025-09-05_38008.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 5461783,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2560,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "自然",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "自然",
+        "keywords": [
+          "自然风景",
+          "清新绿意",
+          "蓝天",
+          "植物摄影"
+        ],
+        "description": "葱郁新叶铺展在画面下方，湛蓝天空映衬出明快而清新的自然气息。",
+        "filenameSuggestions": [
+          "蓝天下舒展的清新绿叶.jpg",
+          "晴空映照下的葱郁茶叶.jpg"
+        ],
+        "displayTitle": "碧空映翠叶",
+        "confidence": 0.9,
+        "reasoning": "画面主体为成片绿色叶片与蓝色天空，属于写实自然景观；没有明确花卉、建筑或城市特征，因此选择风景-自然。"
+      }
+    },
+    "wallpaper/desktop/风景/自然/2025-09-05_38009.jpg": {
+      "category": "风景",
+      "subcategory": "自然",
+      "filename": "2025-09-05_38009.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 5450351,
+      "format": "jpg",
+      "resolution": {
+        "width": 4000,
+        "height": 2657,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "自然",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "自然",
+        "keywords": [
+          "风光摄影",
+          "山地茶园",
+          "层叠山峦",
+          "山间薄雾",
+          "金色霞光"
+        ],
+        "description": "碧绿茶垄顺着山势起伏，薄雾漫过谷地，远山渐融于金色霞光之中。",
+        "filenameSuggestions": [
+          "金色霞光下的层叠茶山.jpg",
+          "碧绿茶垄间蜿蜒的山路.jpg"
+        ],
+        "displayTitle": "金霞照翠雾绕茶山",
+        "confidence": 0.9,
+        "reasoning": "横向构图由近处弯曲的茶垄延伸至雾中的山峦，主体是山地景观。金色天光不足以确定为日落，故归入风景下的自然。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/2025-09-04_38001.jpg": {
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-09-04_38001.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 4671687,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "淡蓝汉服",
+          "花鸟方扇",
+          "簪花发髻",
+          "水畔垂柳"
+        ],
+        "description": "女子着淡蓝汉服，执花鸟方扇垂眸而立，身旁柳丝低垂，水面泛着粼粼碎光。",
+        "filenameSuggestions": [
+          "淡蓝汉服女子柳下执扇.jpg",
+          "簪花女子水畔垂眸侧影.jpg"
+        ],
+        "displayTitle": "柳帘深处一扇清光",
+        "confidence": 0.9,
+        "reasoning": "横幅实拍以左侧女子为主体，右侧垂柳与水光衬出人物侧影。古典发髻、簪花、汉服与方扇共同构成国风造型，未见明确的作品或角色标识。"
+      }
+    },
+    "wallpaper/desktop/风景/花卉/2025-09-03_38000.jpg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "2025-09-03_38000.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 5625762,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "花卉",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "花卉",
+        "keywords": [
+          "油菜花",
+          "清新摄影",
+          "蓝天",
+          "仰拍构图"
+        ],
+        "description": "金黄的油菜花从画面下沿簇簇伸起，几枝花梢探入澄蓝的晴空。",
+        "filenameSuggestions": [
+          "金黄油菜花映衬澄蓝晴空.jpg",
+          "明艳油菜花丛低角度仰拍.jpg"
+        ],
+        "displayTitle": "一枝春色上晴空",
+        "confidence": 0.9,
+        "reasoning": "横幅以低角度仰拍盛开的油菜花，蓝天留白衬出花枝高低错落的轮廓。主体是花卉而非天空，故归入风景下的花卉。"
+      }
+    },
+    "wallpaper/desktop/汽车/2025-09-02_37997.jpg": {
+      "category": "汽车",
+      "subcategory": "",
+      "filename": "2025-09-02_37997.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 6007970,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "汽车",
+        "subcategory": "",
+        "primary": "desktop",
+        "secondary": "汽车",
+        "third": "",
+        "keywords": [
+          "汽车摄影",
+          "运动轿跑",
+          "双车构图",
+          "雪山湖畔"
+        ],
+        "description": "银灰与明黄两辆轿跑相向而停，身后湖水映着天光，雪岭沿湖岸绵延。",
+        "filenameSuggestions": [
+          "银灰与明黄轿跑停驻湖畔.jpg",
+          "雪山下相向而停的双色轿跑.jpg"
+        ],
+        "displayTitle": "双车静泊雪岭湖畔",
+        "confidence": 0.9,
+        "reasoning": "前景两辆轿跑分别以车头和车尾朝向镜头，突出车身线条、轮毂与尾翼。湖泊和雪山是远景衬托，画面主体明确为汽车。"
+      }
+    },
+    "wallpaper/desktop/汽车/2025-09-02_37995.jpg": {
+      "category": "汽车",
+      "subcategory": "",
+      "filename": "2025-09-02_37995.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 4900757,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "汽车",
+        "subcategory": "",
+        "primary": "desktop",
+        "secondary": "汽车",
+        "third": "",
+        "keywords": [
+          "小米轿跑",
+          "银白车身",
+          "黑色尾翼",
+          "暗调写实",
+          "斜俯视角"
+        ],
+        "description": "银白轿跑静驻暗色地面，侧光沿车肩流向尾翼，黑色轮辐间透出一抹明黄。",
+        "filenameSuggestions": [
+          "银白小米轿跑静驻暗色地面.jpg",
+          "黑色尾翼银白轿跑斜俯视图.jpg"
+        ],
+        "displayTitle": "暗影之中一抹银锋",
+        "confidence": 0.9,
+        "reasoning": "横幅从左前上方呈现整车，前牌可辨“SU7 Ultra”字样，黑色引擎盖、尾翼和黄色制动卡钳清晰可见。主体明确归入汽车，该类无三级目录。"
+      }
+    },
+    "wallpaper/desktop/汽车/2025-09-01_37990.jpg": {
+      "category": "汽车",
+      "subcategory": "",
+      "filename": "2025-09-01_37990.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 5207772,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "汽车",
+        "subcategory": "",
+        "primary": "desktop",
+        "secondary": "汽车",
+        "third": "",
+        "keywords": [
+          "黄色跑车",
+          "高位尾翼",
+          "动感插画",
+          "斜向构图",
+          "金色光带"
+        ],
+        "description": "金黄跑车掠过暗色路面，细长的红色尾灯与斜向金色光带相映。",
+        "filenameSuggestions": [
+          "金黄色跑车沿斜线飞驰.jpg",
+          "流线型尾翼跑车穿过金色光带.jpg"
+        ],
+        "displayTitle": "一道金芒掠过暗影",
+        "confidence": 0.9,
+        "reasoning": "画面从侧后方展现一辆低矮的黄色跑车，车轮、尾灯和高位尾翼清晰可见。斜向笔触突出速度感，汽车是明确主体，未见可辨识的游戏或影视标识。"
+      }
+    },
+    "wallpaper/desktop/汽车/2025-09-01_37991.jpg": {
+      "category": "汽车",
+      "subcategory": "",
+      "filename": "2025-09-01_37991.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 5432865,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "汽车",
+        "subcategory": "",
+        "primary": "desktop",
+        "secondary": "汽车",
+        "third": "",
+        "keywords": [
+          "汽车摄影",
+          "五色轿跑",
+          "雪山湖泊",
+          "横幅构图"
+        ],
+        "description": "五色轿跑并列湖畔，一抹金黄居中，远处雪岭之间露出一线湖蓝。",
+        "filenameSuggestions": [
+          "五色轿跑并列雪山湖畔.jpg",
+          "金黄轿跑居中映衬远山.jpg"
+        ],
+        "displayTitle": "五色轿跑静对湖山",
+        "confidence": 0.9,
+        "reasoning": "五辆不同颜色的轿跑横向排列于前景，中央黄色车身最为醒目。湖泊、雪山与蓝天构成背景，画面主体明确为汽车，该分类无三级选项。"
+      }
+    },
+    "wallpaper/desktop/汽车/2025-08-31_37989.jpg": {
+      "category": "汽车",
+      "subcategory": "",
+      "filename": "2025-08-31_37989.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 5402475,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "汽车",
+        "subcategory": "",
+        "primary": "desktop",
+        "secondary": "汽车",
+        "third": "",
+        "keywords": [
+          "黄色轿跑",
+          "汽车插画",
+          "速度线",
+          "金灰对比",
+          "低视角"
+        ],
+        "description": "亮黄色轿跑自画面左侧斜向驶来，金灰笔触沿车身舒展，似将疾风化作流光。",
+        "filenameSuggestions": [
+          "亮黄色轿跑迎着疾风飞驰.jpg",
+          "低趴轿跑穿行于金灰光带间.jpg"
+        ],
+        "displayTitle": "一抹鎏金破风而来",
+        "confidence": 0.9,
+        "reasoning": "低视角的前侧构图突出轿跑的低矮车身、轮毂与前灯；横贯背景的金灰笔触用来表现车速，因此按主体归入汽车，而非泛化的插画分类。"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-08-31_37982.jpg": {
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-08-31_37982.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 4163950,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "奇幻人像插画",
+          "银发金眸",
+          "白色宽袖",
+          "绯红缎带",
+          "侧颜"
+        ],
+        "description": "微光勾亮少女的银发与侧颜，绯带从腕间斜斜垂落，白袖在暗色帷幕前舒展。",
+        "filenameSuggestions": [
+          "银发少女侧身舒展白色宽袖.jpg",
+          "绯带绕腕的白衣少女伸手向前.jpg"
+        ],
+        "displayTitle": "银发拂光绯带牵影",
+        "confidence": 0.9,
+        "reasoning": "横幅以少女侧颜和舒展的双臂为构图重心，宽袖褶皱与背景均有明显的绘画笔触。服饰虽带传统元素，但不足以确认具体文化样式或作品角色，归入插画下的人像最为贴切。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/2025-08-30_37980.jpg": {
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-08-30_37980.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 4522334,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "浅紫古装",
+          "荷叶",
+          "粉荷花苞",
+          "执莲仰望"
+        ],
+        "description": "层层碧叶围合，浅紫衣裙向画幅右下铺开，女子执一枝粉荷，抬眸仰望。",
+        "filenameSuggestions": [
+          "浅紫古装女子荷间执莲.jpg",
+          "墨发女子倚坐荷叶间仰望.jpg"
+        ],
+        "displayTitle": "碧叶深处一袖藕荷",
+        "confidence": 0.9,
+        "reasoning": "画面以仰望的女子为主体，宽袖系带衣裙、执莲姿态与环绕人物的荷叶共同构成古典意境，符合人像中的国风分类。"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-08-30_37981.jpg": {
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-08-30_37981.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 2501969,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风武侠插画",
+          "白衣剑客",
+          "风雪",
+          "冷色调"
+        ],
+        "description": "墨发扬向画面左侧，一线寒光斜贯右下，白衣剑客的目光穿过飞雪。",
+        "filenameSuggestions": [
+          "白衣剑客风雪中横剑.jpg",
+          "长发剑客持剑凝眸近景.jpg"
+        ],
+        "displayTitle": "一线剑光横过风雪",
+        "confidence": 0.9,
+        "reasoning": "古风衣袍、雕纹剑格与风雪中的横剑姿态构成武侠意象，画面呈半写实数字插画质感。未见足以确认具体动漫或游戏角色的标识，归入“插画／国风”。"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-08-29_24555.jpg": {
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-08-29_24555.jpg",
+      "createdAt": "2026-12-02T09:25:05.284Z",
+      "cdnTag": "v1.5.43",
+      "size": 1562674,
+      "format": "jpg",
+      "resolution": {
+        "width": 5600,
+        "height": 2400,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "model": "gpt-6.2-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风水墨",
+          "梅枝双鸟",
+          "拱桥双影",
+          "横幅留白"
+        ],
+        "description": "左侧梅枝一鸟栖、一鸟飞，落英点点，淡墨拱桥上两道人影相对。",
+        "filenameSuggestions": [
+          "淡墨拱桥上相对的两道人影.jpg",
+          "粉梅枝头一栖一飞的双鸟.jpg"
+        ],
+        "displayTitle": "梅花初落双影临桥",
+        "confidence": 0.9,
+        "reasoning": "横幅以左侧粉梅双鸟为近景，中央拱桥与右侧水岸渐入淡墨。墨色晕染、局部设色与大片留白均体现国风花鸟山水画法，适合归入插画下的国风。"
       }
     }
   }
