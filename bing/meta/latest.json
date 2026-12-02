@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-01 07:32:44",
+  "generatedAt": "2026-12-02 14:20:52",
   "total": 7,
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "瓦莱塔的黎明",
+      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+      "hsh": "c939fa5c4918debe18e81bb5ebbdf3e9",
+      "urlbase": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520"
+    },
     {
       "date": "2026-12-01",
       "title": "帝企鹅的家园",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261125_RFHilo%22&FORM=HPQUIZ",
       "hsh": "f8c04b2a00aa14c262abbfe7827c039b",
       "urlbase": "/th?id=OHR.RFHilo_ZH-CN5962114314"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "美国西南部的一场雪",
-      "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
-      "copyrightlink": "https://www.bing.com/search?q=%E5%B8%83%E8%8E%B1%E6%96%AF%E5%B3%A1%E8%B0%B7%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261124_SunsetPoint%22&FORM=HPQUIZ",
-      "hsh": "0fde8be729d820a01149c059f0b16a26",
-      "urlbase": "/th?id=OHR.SunsetPoint_ZH-CN5737034685"
     }
   ]
 }
