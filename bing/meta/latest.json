@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-04 23:41:06",
+  "generatedAt": "2026-12-05 22:58:43",
   "total": 7,
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "童话般的全景",
+      "copyright": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%B8%94%E4%BA%BA%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+      "hsh": "40fdc93d4c7b79727196ffd801781431",
+      "urlbase": "/th?id=OHR.BlueDanube_ZH-CN4053999132"
+    },
     {
       "date": "2026-12-05",
       "title": "水岸边的生命",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
       "hsh": "27538875a4ae4de2bfbd90d6df4e3085",
       "urlbase": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "跨越时光的桥梁",
-      "copyright": "捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)",
-      "copyrightlink": "https://www.bing.com/search?q=%E5%B8%83%E6%8B%89%E6%A0%BC%E7%9A%84%E6%A1%A5%E6%A2%81&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261127_VltavaPrague%22&FORM=HPQUIZ",
-      "hsh": "d50dad4dd134b0637281d0dd1d196123",
-      "urlbase": "/th?id=OHR.VltavaPrague_ZH-CN9898139716"
     }
   ]
 }
