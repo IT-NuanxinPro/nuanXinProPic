@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-06 23:06:51",
+  "generatedAt": "2026-12-08 05:34:49",
   "total": 7,
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "北极光之舞",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+      "hsh": "8722a766dc3c39714b053fc13cc04f04",
+      "urlbase": "/th?id=OHR.LaplandTree_ZH-CN4766952241"
+    },
     {
       "date": "2026-12-07",
       "title": "冬日的静谧雪境",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
       "hsh": "5bafbc3a2533fdecd8e867b42199f14c",
       "urlbase": "/th?id=OHR.EmperorAntarctica_ZH-CN2597241765"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "滑移中的斯凯岛",
-      "copyright": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)",
-      "copyrightlink": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_QuiraingSkye%22&FORM=HPQUIZ",
-      "hsh": "b27493de91b9e03cf8c5c27992f286ea",
-      "urlbase": "/th?id=OHR.QuiraingSkye_ZH-CN0793055710"
     }
   ]
 }

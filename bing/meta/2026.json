@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 339,
+  "total": 340,
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "北极光之舞",
+      "copyright": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+      "hsh": "8722a766dc3c39714b053fc13cc04f04",
+      "urlbase": "/th?id=OHR.LaplandTree_ZH-CN4766952241"
+    },
     {
       "date": "2026-12-07",
       "title": "冬日的静谧雪境",
@@ -3054,5 +3063,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-06 23:06:51"
+  "updatedAt": "2026-12-08 05:34:49"
 }
