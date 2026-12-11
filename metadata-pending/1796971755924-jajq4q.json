@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-11T06:49:15.924Z",
+  "source": "studio",
+  "targetRepo": {
+    "owner": "IT-NuanxinPro",
+    "repo": "nuanXinProPic",
+    "branch": "main"
+  },
+  "images": [
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/魅力/image_12.09近期忙的要命只能抽空做..._0.jpg",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "image_12.09近期忙的要命只能抽空做..._0.jpg",
+      "createdAt": "2026-12-11T06:49:15.924Z",
+      "size": 366137,
+      "format": "jpg",
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "室内人像",
+          "魅力写真",
+          "多人合影",
+          "裙装",
+          "柔光"
+        ],
+        "description": "八位女子身着各色裙装并坐地毯，身后床铺铺展，柔和光线映出各异姿态。",
+        "filenameSuggestions": [
+          "各色裙装女子卧室并坐合影.jpg",
+          "柔光下八位女子地毯合影.jpg"
+        ],
+        "displayTitle": "柔光映照各色芳华",
+        "confidence": 0.9,
+        "reasoning": "画面为卧室内八位女子的横向真人合影，裙装、长袜与摆拍姿态突出魅力写真风格；无明确作品或角色身份依据，归入人像下的魅力。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/人像/魅力/image_12.09近期忙的要命只能抽空做..._2.jpg",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "image_12.09近期忙的要命只能抽空做..._2.jpg",
+      "createdAt": "2026-12-11T06:49:15.924Z",
+      "size": 280180,
+      "format": "jpg",
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "写实摄影",
+          "多人合影",
+          "裙装",
+          "室内人像",
+          "暖光"
+        ],
+        "description": "暖灯映照静谧卧室，八位女子身着各式裙装并肩而坐，笑颜与柔和光影相映。",
+        "filenameSuggestions": [
+          "暖光下八位女子床畔合影.jpg",
+          "身着各式裙装的女子室内合影.jpg"
+        ],
+        "displayTitle": "暖灯映照绮丽群芳",
+        "confidence": 0.9,
+        "reasoning": "画面为横向室内多人摄影，八位女子穿着不同裙装坐在床上，保留窗帘、床铺与灯光环境。无明确作品或角色标识，整体以服饰造型与人物魅力展示为主，归入人像下的魅力。"
+      }
+    }
+  ]
+}
