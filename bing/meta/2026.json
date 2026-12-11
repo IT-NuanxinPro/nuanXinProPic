@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 342,
+  "total": 343,
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "礼赞大自然的巨人",
+      "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E5%B1%B1%E5%B2%B3%E6%97%A5&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+      "hsh": "1222fbddaefa8365f7572e02c5182a4d",
+      "urlbase": "/th?id=OHR.ChoptaTrek_ZH-CN8677683769"
+    },
     {
       "date": "2026-12-10",
       "title": "荒野的呼吸",
@@ -3081,5 +3090,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-10 06:35:31"
+  "updatedAt": "2026-12-11 07:53:39"
 }
