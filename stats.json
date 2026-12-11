@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-11 05:36:48",
-  "cdnTag": "v1.5.53",
+  "lastUpdated": "2026-12-11 06:46:03",
+  "cdnTag": "v1.5.54",
   "series": {
     "desktop": {
-      "count": 1341,
+      "count": 1382,
       "categories": [
         "插画",
         "动漫",
         "人像",
         "风景",
-        "IP形象",
         "游戏",
+        "IP形象",
         "影视",
         "萌宠",
         "政治",
@@ -56,13 +56,23 @@
     }
   },
   "total": {
-    "desktop": 1341,
+    "desktop": 1382,
     "mobile": 977,
     "avatar": 658,
     "video": 73,
     "bing": 2752
   },
   "releases": [
+    {
+      "tag": "v1.5.54",
+      "date": "2026-12-11",
+      "added": {
+        "desktop": 41,
+        "mobile": 0,
+        "avatar": 0
+      },
+      "publisher": "IT-NuanxinPro"
+    },
     {
       "tag": "v1.5.53",
       "date": "2026-12-11",

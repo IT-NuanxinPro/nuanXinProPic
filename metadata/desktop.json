@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-12-11 05:36:48",
-  "count": 1341,
+  "lastUpdated": "2026-12-11 06:46:03",
+  "count": 1382,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -46114,6 +46114,1610 @@
         "displayTitle": "碎光轻吻银发间的静默",
         "confidence": 0.9,
         "reasoning": "画面为横向人物插画特写，银白短发、黑色眼罩和手套呈现《尼尔：机械纪元》的角色视觉特征。当前目录缺少对应作品，故归入游戏下的通用，而非泛化动漫分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-07-16_36239.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-07-16_36239.jpg",
+      "createdAt": "2026-12-11T06:16:14.960Z",
+      "cdnTag": "v1.5.54",
+      "size": 3315901,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "红发少女",
+          "金色眼眸",
+          "纸页背景",
+          "暖色光影"
+        ],
+        "description": "红发金瞳的少女仰卧于散铺纸页间，暖光与深影交错，映出静谧而柔软的心事。",
+        "filenameSuggestions": [
+          "暖光中红发少女仰卧纸页间.jpg",
+          "金瞳红发少女身着白色短袖.jpg"
+        ],
+        "displayTitle": "斜阳落纸映照绯色心事",
+        "confidence": 0.9,
+        "reasoning": "画面采用二次元动画式绘制，少女身穿黄色图案白色短袖，周围铺满纸页，斜向光影贯穿横幅构图；无充分依据确认具体作品或角色，归入动漫下的二次元。"
+      }
+    },
+    "wallpaper/desktop/插画/创意/2025-07-15_35815.jpg": {
+      "category": "插画",
+      "subcategory": "创意",
+      "filename": "2025-07-15_35815.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 3672895,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "创意",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "创意",
+        "keywords": [
+          "科幻插画",
+          "钢铁机甲",
+          "云海",
+          "蓝红光效",
+          "未来感"
+        ],
+        "description": "钢铁机甲悬于璀璨云海之上，蓝光与赤焰交织，在深空暮色中勾勒冷峻轮廓。",
+        "filenameSuggestions": [
+          "冷峻钢铁机甲凌空穿越云海.jpg",
+          "蓝红辉光机甲悬立暮色云端.jpg"
+        ],
+        "displayTitle": "赤焰破云星海铸战甲",
+        "confidence": 0.9,
+        "reasoning": "画面以立体数字绘画呈现持械人形机甲，横向铺展暮色云海与深色天空，具有鲜明科幻创意特征；未见足以确认具体作品或游戏角色的标识，归入插画下的创意。"
+      }
+    },
+    "wallpaper/desktop/动漫/名侦探柯南/2025-07-15_36094.jpg": {
+      "category": "动漫",
+      "subcategory": "名侦探柯南",
+      "filename": "2025-07-15_36094.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 1943261,
+      "format": "jpg",
+      "resolution": {
+        "width": 4096,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "名侦探柯南",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "名侦探柯南",
+        "keywords": [
+          "名侦探柯南",
+          "毛利兰",
+          "动漫插画",
+          "暖色光影",
+          "静谧氛围"
+        ],
+        "description": "金色斜光掠过墙面，少女倚墙垂眸，深色长发与交错阴影织出静谧心事。",
+        "filenameSuggestions": [
+          "暖色夕照下毛利兰倚墙沉思.jpg",
+          "斜影交错中毛利兰静坐侧颜.jpg"
+        ],
+        "displayTitle": "暮色斜照里的静默心事",
+        "confidence": 0.9,
+        "reasoning": "人物具有毛利兰标志性的额侧尖角发束、深色长发及蓝色眼睛，采用动漫插画表现；横向构图突出暖色斜光与墙面阴影，归入具体作品分类。"
+      }
+    },
+    "wallpaper/desktop/风景/湖泊/2025-07-14_35811.jpg": {
+      "category": "风景",
+      "subcategory": "湖泊",
+      "filename": "2025-07-14_35811.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 6525133,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "湖泊",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "湖泊",
+        "keywords": [
+          "写实风景",
+          "秋日湖泊",
+          "湖畔木屋",
+          "薄雾",
+          "秋林倒影"
+        ],
+        "description": "金橙秋林环抱湖畔木屋，薄雾轻浮水面，屋影与树色沉入一湖静谧。",
+        "filenameSuggestions": [
+          "金色秋林木屋静立湖畔.jpg",
+          "薄雾笼罩的秋日湖泊倒影.jpg"
+        ],
+        "displayTitle": "一湖秋雾静拥林间木屋",
+        "confidence": 0.9,
+        "reasoning": "横向画面呈现湖泊、岸边木屋与金橙秋林，薄雾和倒影突出水域景观，木屋作为环境点景，归入风景下的湖泊最贴切。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/2025-07-14_36809.jpg": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-07-14_36809.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 3356441,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "白色礼服",
+          "窗光",
+          "持花侧影",
+          "明暗对比"
+        ],
+        "description": "窗光穿过幽暗室内，白裙女子静坐木椅，手持白花靠近面庞，侧影温柔而静谧。",
+        "filenameSuggestions": [
+          "朦胧窗光下白裙女子持花侧影.jpg",
+          "优雅白裙女子静坐木椅闻花.jpg"
+        ],
+        "displayTitle": "一缕窗光轻吻白花",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子身穿白色花饰礼服坐在木椅上，横幅保留左侧暗部与右上方窗光，明暗对比和柔和光束突出氛围感。"
+      }
+    },
+    "wallpaper/desktop/风景/星空/2025-07-13_36054.jpg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "2025-07-13_36054.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 4323556,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "星空",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "星空",
+        "keywords": [
+          "星空",
+          "草坡",
+          "黄色野花",
+          "静谧",
+          "自然风光"
+        ],
+        "description": "深蓝夜幕繁星点点，起伏草坡铺展绿意，零星黄花在静谧夜色中轻轻绽放。",
+        "filenameSuggestions": [
+          "深蓝星空下的起伏绿草丘陵.jpg",
+          "静谧星夜下开满黄花的草坡.jpg"
+        ],
+        "displayTitle": "星河低垂绿野入梦",
+        "confidence": 0.9,
+        "reasoning": "横向画面呈现繁星夜空、起伏绿草坡与零星黄花，无明确人物或作品标识；星空是突出环境特征，归入风景下的星空。"
+      }
+    },
+    "wallpaper/desktop/科技/抽象/2025-07-13_36360.jpg": {
+      "category": "科技",
+      "subcategory": "抽象",
+      "filename": "2025-07-13_36360.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 5032827,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "科技",
+        "subcategory": "抽象",
+        "primary": "desktop",
+        "secondary": "科技",
+        "third": "抽象",
+        "keywords": [
+          "抽象艺术",
+          "粒子光效",
+          "黑金色调",
+          "弧形光幕"
+        ],
+        "description": "金色微粒铺展成恢宏光弧，银白光点悬于上方，在深黑背景中交织出静谧辉煌。",
+        "filenameSuggestions": [
+          "璀璨金色粒子汇聚弧形光幕.jpg",
+          "黑色背景下的金白双层光弧.jpg"
+        ],
+        "displayTitle": "流金微尘织就无垠光弧",
+        "confidence": 0.9,
+        "reasoning": "画面以金白粒子构成双层弧形光效，黑底横向构图呈现抽象数字艺术特征，无明确自然地貌或可识别角色，适合归入科技下的抽象。"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-07-12_37169.jpg": {
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-07-12_37169.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 3940161,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风仙侠",
+          "三维渲染",
+          "持剑人物",
+          "月夜庭院",
+          "紫色繁花"
+        ],
+        "description": "银衣剑客立于紫花掩映的古庭，月色染亮衣袂，剑旁流光与红灯相映。",
+        "filenameSuggestions": [
+          "银衣长发剑客月下庭院挥剑.jpg",
+          "清冷古装人物紫花庭中执剑.jpg"
+        ],
+        "displayTitle": "紫花映月剑舞古庭间",
+        "confidence": 0.9,
+        "reasoning": "画面以三维渲染质感呈现古装持剑人物，横向背景包含古式屋檐、红灯笼、紫花与圆月，国风仙侠特征明确；无足够依据确认具体作品或角色，归入插画下的国风。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/2025-07-11_36156.jpg": {
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-07-11_36156.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 7119547,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "红黑华服",
+          "金色发饰",
+          "古雅内室",
+          "暖光摄影"
+        ],
+        "description": "女子身着红黑华服斜倚木榻，金饰映着暖灯，古雅内室衬出沉静华贵之美。",
+        "filenameSuggestions": [
+          "华贵红衣女子斜倚古雅木榻.jpg",
+          "金饰红袍女子端坐暖灯旁.jpg"
+        ],
+        "displayTitle": "暖灯映绛衣金簪凝华",
+        "confidence": 0.9,
+        "reasoning": "画面为写实古装人像，红黑宽袖服饰、金色发饰与木榻、梳妆镜及暖灯构成国风室内场景；无充分依据确认具体人物或作品，归入人像下的国风。"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-07-10_36991.jpg": {
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-07-10_36991.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 2925036,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "素衣女子",
+          "蒙眼白纱",
+          "逆光",
+          "花瓣"
+        ],
+        "description": "素衣女子轻扶蒙眼白纱，青丝与飘带横展，花瓣在暗色背景与柔亮逆光间飘落。",
+        "filenameSuggestions": [
+          "素衣长发女子抬手轻扶蒙眼纱.jpg",
+          "逆光古风女子青丝随风飘扬.jpg"
+        ],
+        "displayTitle": "风拂素纱花落青丝间",
+        "confidence": 0.9,
+        "reasoning": "画面为绘画插画，人物身着宽袖素衣，花纹白纱蒙眼，长发与飘带向横幅右侧舒展，具有鲜明国风特征；未见可确认具体作品或角色的标志。"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-07-09_36185.jpg": {
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-07-09_36185.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 3832100,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "幻想插画",
+          "少女肖像",
+          "蓝色游鱼",
+          "水下光影",
+          "黑发花饰"
+        ],
+        "description": "黑发少女在澄澈水光中回眸，蓝色游鱼穿梭发间，花饰与银色耳坠辉映如梦。",
+        "filenameSuggestions": [
+          "水光中黑发少女与蓝色游鱼.jpg",
+          "梦幻少女佩戴花饰回眸凝望.jpg"
+        ],
+        "displayTitle": "浮光映眸游鱼入梦",
+        "confidence": 0.9,
+        "reasoning": "画面以绘画风格的少女近景肖像为主体，横向构图铺展飘散长发、游鱼与水光；未见可确认的作品或角色标识，归入插画下的人像最为贴切。"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-07-09_35860.jpg": {
+      "category": "插画",
+      "subcategory": "场景",
+      "filename": "2025-07-09_35860.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 4056929,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "场景",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "场景",
+        "keywords": [
+          "幻想插画",
+          "璀璨星河",
+          "少女背影",
+          "水上木舟",
+          "天际霞光"
+        ],
+        "description": "少女静坐木舟，仰望漫天璀璨星河，远处霞光与湛蓝水面的粼粼倒影交织。",
+        "filenameSuggestions": [
+          "梦幻星河下少女乘舟远眺.jpg",
+          "湛蓝星空下木舟漂浮水面.jpg"
+        ],
+        "displayTitle": "一叶轻舟载满星河梦",
+        "confidence": 0.9,
+        "reasoning": "画面为幻想绘画，横向展现星河、云霞与辽阔水面，少女和木舟作为前景点缀；无明确作品或角色标识，以环境营造为主，归入插画中的场景。"
+      }
+    },
+    "wallpaper/desktop/风景/建筑/2025-07-08_35303.jpg": {
+      "category": "风景",
+      "subcategory": "建筑",
+      "filename": "2025-07-08_35303.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 4023242,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "建筑",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "建筑",
+        "keywords": [
+          "风光摄影",
+          "欧式古堡",
+          "石桥",
+          "森林",
+          "暮色"
+        ],
+        "description": "蜿蜒石桥引向林间古堡，尖塔映着淡粉天空，苍翠山林环抱暖光中的石墙。",
+        "filenameSuggestions": [
+          "苍翠密林环抱的尖顶古堡.jpg",
+          "柔光下石桥通向林中古堡.jpg"
+        ],
+        "displayTitle": "暮色轻笼林海中的古堡",
+        "confidence": 0.9,
+        "reasoning": "画面为写实风光摄影，尖顶石砌古堡是主体，前景石桥形成纵深引导，两侧森林衬托建筑，归入风景下的建筑最为贴切。"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-07-08_36186.jpg": {
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-07-08_36186.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 3468606,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "数字插画",
+          "蓝眸少女",
+          "水中人像",
+          "梦幻光影",
+          "黑色长发"
+        ],
+        "description": "黑色长发散入湛蓝水波，少女抬手凝望，粼粼光影在眉眼与肩头轻轻流转。",
+        "filenameSuggestions": [
+          "梦幻蓝眸长发少女浮于水中.jpg",
+          "粼粼蓝水中抬手的黑发少女.jpg"
+        ],
+        "displayTitle": "一眸星蓝浮于碧波之间",
+        "confidence": 0.9,
+        "reasoning": "画面为带立体质感的数字人像插画，横向水面围绕蓝眸黑发少女展开，主体与波光清晰突出；无可确认的作品、角色或游戏标识，归入插画下的人像最贴切。"
+      }
+    },
+    "wallpaper/desktop/游戏/黑神话悟空/2025-07-07_36024.jpg": {
+      "category": "游戏",
+      "subcategory": "黑神话悟空",
+      "filename": "2025-07-07_36024.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 5765530,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "游戏",
+        "subcategory": "黑神话悟空",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "third": "黑神话悟空",
+        "keywords": [
+          "黑神话悟空",
+          "三维游戏",
+          "蛛网洞窟",
+          "持棍行者",
+          "幽暗奇幻"
+        ],
+        "description": "巨网垂悬幽深洞窟，青苔覆满岩壁与石径，持棍行者独立其间，冷光勾勒险境。",
+        "filenameSuggestions": [
+          "幽暗蛛网洞窟中的持棍行者.jpg",
+          "青苔石径上持棍探索的行者.jpg"
+        ],
+        "displayTitle": "幽洞千丝缠绕独行影",
+        "confidence": 0.9,
+        "reasoning": "画面为写实三维游戏场景，中央披甲持棍的猿形行者与遍布蛛丝的洞窟，符合《黑神话悟空》的角色及盘丝洞场景特征，归入对应游戏分类。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/2025-07-06_36155.jpg": {
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "2025-07-06_36155.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 3934656,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "古装女子",
+          "湖畔",
+          "花簪",
+          "青袖黑裙"
+        ],
+        "description": "花簪女子身着青袖黑裙，捧着红果静坐湖畔，身旁藤篮与柔绿水色相映。",
+        "filenameSuggestions": [
+          "清雅古装女子湖畔捧果静坐.jpg",
+          "花簪女子身着青袖黑裙临湖.jpg"
+        ],
+        "displayTitle": "湖畔花簪轻映碧水春光",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像，女子佩戴花簪、身着古风服饰，坐于湖边草地，横向构图保留藤篮与大片虚化水景。无明确作品或角色标识，归入人像下的国风。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-07-05_37179.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-07-05_37179.jpg",
+      "createdAt": "2026-12-11T06:16:14.961Z",
+      "cdnTag": "v1.5.54",
+      "size": 2470396,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2266,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "日系动漫",
+          "中野三玖",
+          "颈挂耳机",
+          "托腮少女",
+          "画作墙"
+        ],
+        "description": "长发少女戴着颈挂耳机，在画作环绕的桌前托腮，蓝粉光影轻轻漫过衣袖。",
+        "filenameSuggestions": [
+          "蓝衣长发少女桌前托腮.jpg",
+          "暖光下耳机少女与满墙画作.jpg"
+        ],
+        "displayTitle": "晴光落在少女的心事里",
+        "confidence": 0.9,
+        "reasoning": "画面为日系动漫插画，少女居中托腮，身后铺陈人物画作，桌边可见画笔。角色特征指向《五等分的新娘》中野三玖，当前无该作品分类，故归入动漫下的二次元并提出作品分类建议。"
+      }
+    },
+    "wallpaper/desktop/游戏/黑神话悟空/2025-07-12_35017.jpg": {
+      "category": "游戏",
+      "subcategory": "黑神话悟空",
+      "filename": "2025-07-12_35017.jpg",
+      "createdAt": "2026-12-11T06:17:48.009Z",
+      "cdnTag": "v1.5.54",
+      "size": 7103757,
+      "format": "jpg",
+      "resolution": {
+        "width": 4090,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "游戏",
+        "subcategory": "黑神话悟空",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "third": "黑神话悟空",
+        "keywords": [
+          "黑神话悟空",
+          "写实游戏风",
+          "猴王",
+          "雕纹铠甲",
+          "人物特写"
+        ],
+        "description": "冷灰天幕下，披甲猴王垂眸抬手，细密毛发与繁复金纹交织出沉静威仪。",
+        "filenameSuggestions": [
+          "华贵金甲悟空抬手触耳特写.jpg",
+          "冷色云天下的披甲猴王近景.jpg"
+        ],
+        "displayTitle": "云色沉沉金甲映猴王",
+        "confidence": 0.9,
+        "reasoning": "画面为写实三维游戏角色近景，猴面毛发、冠饰及兽首雕纹铠甲符合《黑神话：悟空》的角色视觉特征，归入现有游戏专属分类。"
+      }
+    },
+    "wallpaper/desktop/插画/卡通/2025-07-05_35781.jpg": {
+      "category": "插画",
+      "subcategory": "卡通",
+      "filename": "2025-07-05_35781.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2295146,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "卡通",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "卡通",
+        "keywords": [
+          "卡通插画",
+          "幻想精灵",
+          "林间雨夜",
+          "绿芽",
+          "水面倒影"
+        ],
+        "description": "细雨轻落幽蓝林间，兜帽小精灵捧着嫩绿枝芽，水光与点点暖芒相映。",
+        "filenameSuggestions": [
+          "浅蓝兜帽小精灵雨中捧绿芽.jpg",
+          "幽蓝森林小精灵立于浅水中.jpg"
+        ],
+        "displayTitle": "雨落幽林一叶微光",
+        "confidence": 0.9,
+        "reasoning": "画面以大头小身的幻想角色为中心，搭配雨丝、浅水、绿叶和虚化森林，呈现柔光卡通插画风格。未见足以确认具体作品或游戏身份的标识，归入插画下的卡通。"
+      }
+    },
+    "wallpaper/desktop/风景/建筑/2025-07-04_35272.jpg": {
+      "category": "风景",
+      "subcategory": "建筑",
+      "filename": "2025-07-04_35272.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 3350076,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "建筑",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "建筑",
+        "keywords": [
+          "风光摄影",
+          "山中古镇",
+          "钟楼",
+          "云雾",
+          "冷暖对比"
+        ],
+        "description": "暖光轻染古镇石墙与红瓦，层叠山峦间云雾流转，钟楼静立于蓝色山谷之上。",
+        "filenameSuggestions": [
+          "云雾环绕的山中古镇全景.jpg",
+          "暖光映照的古镇钟楼与石墙.jpg"
+        ],
+        "displayTitle": "云雾深处古镇沐晨光",
+        "confidence": 0.9,
+        "reasoning": "画面为写实风光摄影，前景古镇的钟楼、红瓦房屋与石墙构成视觉主体，远山和谷地云雾烘托环境，归入风景下的建筑最贴切。"
+      }
+    },
+    "wallpaper/desktop/风景/自然/2025-07-03_35980.jpg": {
+      "category": "风景",
+      "subcategory": "自然",
+      "filename": "2025-07-03_35980.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 1733065,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "自然",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "自然",
+        "keywords": [
+          "自然风光",
+          "写实摄影",
+          "山间溪流",
+          "针叶林",
+          "冷色调"
+        ],
+        "description": "阴云低覆山脊，青蓝溪水穿过幽暗密林，在碎石河滩间流出清冷而深邃的诗意。",
+        "filenameSuggestions": [
+          "阴云下幽深山谷中的湍急溪流.jpg",
+          "冷色调密林环绕的山间溪谷.jpg"
+        ],
+        "displayTitle": "云压青山溪穿幽林",
+        "confidence": 0.9,
+        "reasoning": "画面呈写实摄影质感，横向展现密林、山脊与碎石溪谷，主体为自然山水环境，匹配风景下的自然分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/名侦探柯南/2025-07-03_36161.jpg": {
+      "category": "动漫",
+      "subcategory": "名侦探柯南",
+      "filename": "2025-07-03_36161.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 5166973,
+      "format": "jpg",
+      "resolution": {
+        "width": 4214,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "名侦探柯南",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "名侦探柯南",
+        "keywords": [
+          "名侦探柯南",
+          "动漫插画",
+          "霓虹都市",
+          "玻璃碎片",
+          "动态透视"
+        ],
+        "description": "柯南凌空跃于霓虹楼宇之间，碎玻璃与白羽环绕，蓝紫光影映出少年锋芒。",
+        "filenameSuggestions": [
+          "蓝衣柯南凌空跃动霓虹都市.jpg",
+          "霓虹夜色中柯南抬腕迎战.jpg"
+        ],
+        "displayTitle": "霓虹碎影中的少年锋芒",
+        "confidence": 0.9,
+        "reasoning": "主体为戴圆框眼镜、身穿蓝色外套与短裤的柯南，抬腕呈瞄准姿态；左侧碎片中可见白帽单片眼镜人物。横向画面结合霓虹高楼、碎玻璃与夸张透视，明确匹配动漫下的名侦探柯南分类。"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-07-03_36163.jpg": {
+      "category": "插画",
+      "subcategory": "场景",
+      "filename": "2025-07-03_36163.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 3568271,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "场景",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "场景",
+        "keywords": [
+          "场景插画",
+          "静谧卧室",
+          "电脑书桌",
+          "室内绿植",
+          "冷暖光影"
+        ],
+        "description": "窗外星光幽蓝，桌前暖光轻落，书本与绿植环绕着静谧的夜间角落。",
+        "filenameSuggestions": [
+          "静谧星夜下的绿植书桌.jpg",
+          "暖光照映的卧室电脑桌.jpg"
+        ],
+        "displayTitle": "星窗微光里的静谧书桌",
+        "confidence": 0.9,
+        "reasoning": "画面以绘画与渲染质感呈现卧室全景，电脑、木质书桌、书架与绿植构成主体，窗外蓝色星光与桌面暖光呼应；无明确人物或作品标识，适合归入插画的场景分类。"
+      }
+    },
+    "wallpaper/desktop/风景/海滨/2025-07-02_36148.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "2025-07-02_36148.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 3726950,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "海滨",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "海滨",
+        "keywords": [
+          "风光摄影",
+          "海滨小镇",
+          "蓝调时刻",
+          "悬崖",
+          "灯火"
+        ],
+        "description": "彩色楼群依崖而立，暖灯点亮暮色，礁岸环抱幽蓝海湾，远天浮云舒展。",
+        "filenameSuggestions": [
+          "暮色中悬崖小镇与静谧海湾.jpg",
+          "蓝调海滨彩色楼群灯火初明.jpg"
+        ],
+        "displayTitle": "暮海微澜映崖上灯火",
+        "confidence": 0.9,
+        "reasoning": "画面为写实海滨摄影，左侧悬崖楼群与礁岸延伸至海湾，右侧呈现开阔海面及暮色天空，整体以海岸景观为核心，归入风景下的海滨。"
+      }
+    },
+    "wallpaper/desktop/人像/清新/2025-07-02_36030.jpg": {
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "2025-07-02_36030.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 7549619,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新人像",
+          "碎花裙",
+          "湖畔秋千",
+          "自然光",
+          "回眸浅笑"
+        ],
+        "description": "碎花裙女子坐在湖畔秋千上回眸浅笑，粼粼湖光与朦胧远山衬出明媚闲适。",
+        "filenameSuggestions": [
+          "清新碎花裙女子湖畔荡秋千.jpg",
+          "明媚阳光下女子坐秋千回眸.jpg"
+        ],
+        "displayTitle": "湖光轻漾秋千上的浅笑",
+        "confidence": 0.9,
+        "reasoning": "画面为自然光下的写实人像，女子身穿浅色碎花裙，手扶秋千铁链，背景保留湖面、远山与树木。人物为视觉主体，整体明亮柔和，符合人像下的清新分类。"
+      }
+    },
+    "wallpaper/desktop/游戏/英雄联盟/2025-07-01_36002.jpg": {
+      "category": "游戏",
+      "subcategory": "英雄联盟",
+      "filename": "2025-07-01_36002.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2768536,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "游戏",
+        "subcategory": "英雄联盟",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "third": "英雄联盟",
+        "keywords": [
+          "英雄联盟",
+          "劫",
+          "暗黑奇幻",
+          "游戏原画",
+          "赤红光焰"
+        ],
+        "description": "赤红光焰缠绕暗甲与锋刃，冷光穿过幽暗殿堂，勾勒出凌厉而神秘的身影。",
+        "filenameSuggestions": [
+          "赤红光焰中劫的暗甲身影.jpg",
+          "暗黑殿堂中劫的锋刃与烈焰.jpg"
+        ],
+        "displayTitle": "赤焰破暗影刃映寒光",
+        "confidence": 0.9,
+        "reasoning": "角色的尖角面甲、肩背刃甲及标志性臂刃符合《英雄联盟》中劫的形象；横向画面以赤红能量与幽暗建筑形成冷暖对比，归入对应游戏分类。"
+      }
+    },
+    "wallpaper/desktop/风景/自然/2025-06-30_35880.jpg": {
+      "category": "风景",
+      "subcategory": "自然",
+      "filename": "2025-06-30_35880.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 4526994,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "自然",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "自然",
+        "keywords": [
+          "自然摄影",
+          "秋叶",
+          "枫叶",
+          "水面涟漪",
+          "暗调"
+        ],
+        "description": "橙红秋叶浮于幽暗水面，细细涟漪轻绕叶缘，水下卵石衬出一抹明亮秋意。",
+        "filenameSuggestions": [
+          "橙红枫叶漂浮幽暗水面.jpg",
+          "金红秋叶静卧涟漪之间.jpg"
+        ],
+        "displayTitle": "一叶秋色轻落静水间",
+        "confidence": 0.9,
+        "reasoning": "画面为自然题材摄影，以橙红枫叶、水面涟漪及水下卵石为主体，横向暗色构图突出秋叶，适合归入风景中的自然。"
+      }
+    },
+    "wallpaper/desktop/风景/星空/2025-06-30_36053.jpg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "2025-06-30_36053.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 3933185,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "星空",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "星空",
+        "keywords": [
+          "星空摄影",
+          "银河",
+          "河湾",
+          "村落",
+          "夜景"
+        ],
+        "description": "银河横亘深蓝夜幕，浅水穿过寂静河床，远方暖光映亮岸边村落。",
+        "filenameSuggestions": [
+          "璀璨银河下的村落与河湾.jpg",
+          "静谧星空下蜿蜒的浅水河道.jpg"
+        ],
+        "displayTitle": "银河垂落静谧的河湾",
+        "confidence": 0.9,
+        "reasoning": "画面呈写实夜景摄影风格，银河与密集繁星占据上半幅，河道、岩岸和村落构成前景，主体视觉特征明确对应风景中的星空分类。"
+      }
+    },
+    "wallpaper/desktop/游戏/绝区零/2025-06-29_35995.jpg": {
+      "category": "游戏",
+      "subcategory": "绝区零",
+      "filename": "2025-06-29_35995.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2000274,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "series": "desktop",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "category": "游戏",
+        "third": "绝区零",
+        "subcategory": "绝区零",
+        "filenameSuggestions": [
+          "黑发鼠耳少女抬臂微笑特写.jpg",
+          "冷色光影下的青瞳少女横像.jpg"
+        ],
+        "filenames": [
+          "黑发鼠耳少女抬臂微笑特写.jpg",
+          "冷色光影下的青瞳少女横像.jpg"
+        ],
+        "displayTitle": "青瞳映光笑意掠过夜色",
+        "keywords": [
+          "绝区零",
+          "简",
+          "游戏同人",
+          "二次元",
+          "冷色光影"
+        ],
+        "description": "黑发鼠耳少女抬臂浅笑，青瞳映着冷光，明黄饰带斜贯横幅，勾勒利落姿态。",
+        "confidence": 0.9,
+        "reasoning": "鼠耳、耳饰、黑色短发与服装特征对应《绝区零》角色简，画面为二次元游戏角色插画。当前目录未收录该作品，因此归入游戏下的通用，并提出具体作品分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/插画/2025-06-29_37120.jpg": {
+      "category": "动漫",
+      "subcategory": "插画",
+      "filename": "2025-06-29_37120.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 4466882,
+      "format": "jpg",
+      "resolution": {
+        "width": 4243,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "插画",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "插画",
+        "keywords": [
+          "冰雪奇缘",
+          "安娜",
+          "动画插画",
+          "极光",
+          "雪林"
+        ],
+        "description": "安娜身披紫红斗篷漫步雪林，雪人点缀两侧，极光与粉紫天色映亮轻扬裙摆。",
+        "filenameSuggestions": [
+          "紫红披风安娜漫步极光雪林.jpg",
+          "蓝裙安娜与雪人相伴冬日森林.jpg"
+        ],
+        "displayTitle": "极光轻拥雪林中的倩影",
+        "confidence": 0.9,
+        "reasoning": "人物服饰与发型对应安娜，横向画面呈现积雪松林、雪人与极光，属于动画角色主题插画。当前缺少《冰雪奇缘》目录，故归入最接近的动漫／插画，并提议增设作品分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/新世纪福音战士/2025-06-27_36240.jpg": {
+      "category": "动漫",
+      "subcategory": "新世纪福音战士",
+      "filename": "2025-06-27_36240.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2805248,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "新世纪福音战士",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "新世纪福音战士",
+        "keywords": [
+          "新世纪福音战士",
+          "明日香",
+          "日系动漫",
+          "报纸墙",
+          "光影"
+        ],
+        "description": "橙金长发散落肩头，蓝眸少女在旧报纸墙前浅笑，斜照光影勾勒温柔轮廓。",
+        "filenameSuggestions": [
+          "暖光中明日香倚着报纸墙.jpg",
+          "蓝眸长发明日香的光影肖像.jpg"
+        ],
+        "displayTitle": "旧报光影里的澄蓝目光",
+        "confidence": 0.9,
+        "reasoning": "人物的橙金长发、蓝色眼睛与成对红色发饰符合明日香的典型造型，归入新世纪福音战士；画面为报纸墙背景的日系动漫人物插画。"
+      }
+    },
+    "wallpaper/desktop/游戏/黑神话悟空/2025-06-27_36159.jpg": {
+      "category": "游戏",
+      "subcategory": "黑神话悟空",
+      "filename": "2025-06-27_36159.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 3275388,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "游戏",
+        "subcategory": "黑神话悟空",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "third": "黑神话悟空",
+        "keywords": [
+          "黑神话悟空",
+          "猪八戒",
+          "水墨风",
+          "卡通插画",
+          "黑白背景"
+        ],
+        "description": "青衣猪八戒肩扛钉耙，立于翻涌墨色之间，黑白笔触衬出几分灵动与豪气。",
+        "filenameSuggestions": [
+          "水墨风猪八戒扛耙伸手.jpg",
+          "青衣猪八戒立于黑白墨云.jpg"
+        ],
+        "displayTitle": "墨云深处天蓬踏影来",
+        "confidence": 0.9,
+        "reasoning": "猪首、青色衣袍、颈间串珠与肩扛钉耙的造型对应《黑神话悟空》猪八戒；画面为水墨卡通演绎，优先归入具体游戏分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-06-26_37059.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-06-26_37059.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 1714635,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "日系动画",
+          "短发少女",
+          "安睡",
+          "柔光",
+          "纱帘"
+        ],
+        "description": "短发少女拥被安睡，花纹软枕映衬恬静面容，薄纱间的柔光轻轻洒落。",
+        "filenameSuggestions": [
+          "柔光下短发少女拥被安睡.jpg",
+          "纱帘旁蓝发少女闭眼小憩.jpg"
+        ],
+        "displayTitle": "柔光轻落于静谧梦乡",
+        "confidence": 0.9,
+        "reasoning": "画面以二维动画笔触描绘短发少女卧床安睡，横向构图保留花纹枕头、被褥与右侧透光纱帘。缺少可可靠确认具体作品或角色的标识，归入动漫下的二次元。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-06-26_36488.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-06-26_36488.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 3369984,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "路飞",
+          "海贼王",
+          "热带海岛",
+          "帆船"
+        ],
+        "description": "路飞倚坐椰影下，碧海映着晴空，远处帆船与轻云铺开悠闲的冒险时光。",
+        "filenameSuggestions": [
+          "晴空椰影下的草帽路飞闲坐.jpg",
+          "碧海帆船旁的红衣路飞小憩.jpg"
+        ],
+        "displayTitle": "椰影晴海间的自由之梦",
+        "confidence": 0.9,
+        "reasoning": "横向画面以路飞为主体，搭配椰树、碧海和远处帆船，呈动画插画风格。目录未收录《海贼王》，故归入动漫下的二次元，并提议新增作品分类。"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-06-25_36506.jpg": {
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-06-25_36506.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 1296767,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "水墨风插画",
+          "银发少女",
+          "侧身肖像",
+          "大面积留白",
+          "低饱和"
+        ],
+        "description": "银发少女侧身垂眸，浅衣与墨色笔触交融，暖白留白衬出清寂而温柔的气息。",
+        "filenameSuggestions": [
+          "水墨风银发少女侧身肖像.jpg",
+          "素色背景下的浅发蓝眸少女.jpg"
+        ],
+        "displayTitle": "浅墨留白间的银发倩影",
+        "confidence": 0.9,
+        "reasoning": "画面为二次元人物插画，浅色盘发、蓝眸与侧身半身构图清晰，周围辅以泼墨笔触和大面积留白；缺少可确认具体作品或角色的标识，按人物主体归入插画下的人像。"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-06-25_36511.jpg": {
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-06-25_36511.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2037473,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "数字插画",
+          "红发少女",
+          "长辫",
+          "雪林",
+          "冷暖对比"
+        ],
+        "description": "红发少女侧身立于朦胧雪林，长辫轻覆白衣，纷飞雪片衬出冬日的静谧。",
+        "filenameSuggestions": [
+          "雪林中红发长辫少女侧身凝望.jpg",
+          "冬日飞雪中白衣红发少女肖像.jpg"
+        ],
+        "displayTitle": "雪落红发映冬日微光",
+        "confidence": 0.9,
+        "reasoning": "画面为绘画感鲜明的少女半身肖像，红色长辫、白色外衣与虚化雪林形成冷暖对比。缺乏足以确认具体作品或角色的标志，归入插画下的人像。"
+      }
+    },
+    "wallpaper/desktop/风景/建筑/2025-06-25_35000.jpg": {
+      "category": "风景",
+      "subcategory": "建筑",
+      "filename": "2025-06-25_35000.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2904979,
+      "format": "jpg",
+      "resolution": {
+        "width": 4096,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "建筑",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "建筑",
+        "keywords": [
+          "中式古建筑",
+          "写实风格",
+          "幽静庭院",
+          "灰瓦门楼",
+          "灯火"
+        ],
+        "description": "灰瓦门楼横卧幽暗树影间，微灯映亮斑驳石径，门后深庭透出朦胧春光。",
+        "filenameSuggestions": [
+          "幽暗古建门廊与斑驳石径.jpg",
+          "粉花掩映的灰瓦深庭门楼.jpg"
+        ],
+        "displayTitle": "古瓦幽灯映照深庭春色",
+        "confidence": 0.9,
+        "reasoning": "横向画面以灰瓦木构门楼为主体，石径通向内院，辅以粉色花树、枯枝与灯火。虽具写实渲染质感，但缺少足以确认具体游戏或影视作品的标识，按可见主体归入风景下的建筑。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/2025-06-24_35822.jpg": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-06-24_35822.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 6288136,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "哥特风",
+          "黑色蓬裙",
+          "红黑配色",
+          "硬光摄影"
+        ],
+        "description": "黑裙女子侧倚红色台面，灰墙承接清晰投影，横幅构图铺展浓郁红黑色调。",
+        "filenameSuggestions": [
+          "黑裙女子侧倚绯红台面.jpg",
+          "复古黑裙女子灰墙光影写真.jpg"
+        ],
+        "displayTitle": "绯红映衬下的墨色倩影",
+        "confidence": 0.9,
+        "reasoning": "画面为写真人像，黑色蓬裙、厚底鞋与红色台面形成鲜明对比，硬光投影强化氛围；无明确人物或作品身份依据，归入人像下的氛围感。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/2025-06-24_36060.jpg": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "2025-06-24_36060.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 4431170,
+      "format": "jpg",
+      "resolution": {
+        "width": 4498,
+        "height": 3000,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "森林写真",
+          "长发女子",
+          "冷调光影",
+          "浅绿衣衫"
+        ],
+        "description": "幽绿树林中，长发女子轻扶树干，浅绿衣衫与冷柔光影交织出静谧诗意。",
+        "filenameSuggestions": [
+          "幽绿林间长发女子扶树凝望.jpg",
+          "浅绿衣衫女子倚树静望镜头.jpg"
+        ],
+        "displayTitle": "林间幽绿映一缕清眸",
+        "confidence": 0.9,
+        "reasoning": "画面为写实人像摄影，女子位于左中部，右侧树干与虚化林景构成环境层次；冷调暗绿背景和柔和面部光线突出静谧氛围，适合归入人像中的氛围感。"
+      }
+    },
+    "wallpaper/desktop/IP形象/线条小狗/2025-06-23_35818.jpg": {
+      "category": "IP形象",
+      "subcategory": "线条小狗",
+      "filename": "2025-06-23_35818.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 2339904,
+      "format": "jpg",
+      "resolution": {
+        "width": 5200,
+        "height": 3648,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "model": "gpt-6-astra",
+        "series": "desktop",
+        "category": "IP形象",
+        "subcategory": "线条小狗",
+        "primary": "desktop",
+        "secondary": "IP形象",
+        "third": "线条小狗",
+        "keywords": [
+          "线条小狗",
+          "卡通插画",
+          "金色芦苇",
+          "秋日湖畔",
+          "治愈系"
+        ],
+        "description": "两只小狗悠然躺在金色芦苇间，远山与静水相映，流云轻拥温柔秋日。",
+        "filenameSuggestions": [
+          "金色芦苇丛中嬉戏的线条小狗.jpg",
+          "暖秋湖畔草丛里躺卧的双犬.jpg"
+        ],
+        "displayTitle": "秋风轻拂小狗的金色梦",
+        "confidence": 0.9,
+        "reasoning": "白色与浅棕色小狗具有线条小狗的简笔轮廓和标志性面部特征，横向画面呈现芦苇、水面及远山，优先归入具体IP分类。"
+      }
+    },
+    "wallpaper/desktop/游戏/绝区零/2025-06-23_36018.jpg": {
+      "category": "游戏",
+      "subcategory": "绝区零",
+      "filename": "2025-06-23_36018.jpg",
+      "createdAt": "2026-12-11T06:38:49.401Z",
+      "cdnTag": "v1.5.54",
+      "size": 4488034,
+      "format": "jpg",
+      "resolution": {
+        "width": 6400,
+        "height": 3506,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "series": "desktop",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "category": "游戏",
+        "third": "绝区零",
+        "subcategory": "绝区零",
+        "filenameSuggestions": [
+          "明亮街景中铃与哲和邦布同框.jpg",
+          "晴日街头少年少女与可爱邦布.jpg"
+        ],
+        "filenames": [
+          "明亮街景中铃与哲和邦布同框.jpg",
+          "晴日街头少年少女与可爱邦布.jpg"
+        ],
+        "displayTitle": "晴光漫过街角的相逢",
+        "keywords": [
+          "绝区零",
+          "铃与哲",
+          "邦布",
+          "二次元插画",
+          "都市街景"
+        ],
+        "description": "晴光洒落都市街角，铃与哲伴着可爱邦布同框，明快色彩铺展轻松日常。",
+        "confidence": 0.9,
+        "reasoning": "人物造型与兔耳机械邦布可对应《绝区零》，横向构图保留都市街景。当前无该作品分类，故归入游戏下的通用，并提出新增作品目录。"
       }
     }
   }
