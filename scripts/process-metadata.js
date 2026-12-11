@@ -529,8 +529,9 @@ function generateFrontendData(metadataMap, dataDir, newTag) {
         previewPath = series !== 'avatar' ? resolveDerivedAssetPath(imageRepoRoot, series, '', derivativeStem, 'preview') : null
       }
 
+      index++
       const wallpaperData = {
-        id: `${series}-${++index}`,
+        id: data.id || `${series}-${index}`,
         filename: filename,
         category: data.category || '未分类',
         path: imagePath,
@@ -538,13 +539,18 @@ function generateFrontendData(metadataMap, dataDir, newTag) {
         size: data.size || 0,
         format: (data.format || 'jpg').toUpperCase(),
         createdAt: data.createdAt,
-        sha: '',
+        sha: data.sha256 || '',
         cdnTag: data.cdnTag || newTag,
         mediaType,
         // AI 扩展字段
         keywords: data.ai?.keywords || [],
         description: data.ai?.description || '',
         displayTitle: data.ai?.displayTitle || ''
+      }
+      if (data.batchId) {
+        wallpaperData.batchId = data.batchId
+        wallpaperData.batchSize = data.batchSize
+        wallpaperData.fileId = data.fileId
       }
 
       // 构建 tags 数组：包含分类 + AI 关键词（用于搜索）

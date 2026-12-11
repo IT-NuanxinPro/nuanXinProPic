@@ -92,6 +92,11 @@ export function releaseStatistics(root, newTag) {
   const previousTag = tags[index + 1] || null
   const actual = scanStaticImages(root)
   const total = emptyCounts(), added = emptyCounts()
+  const timestampFile = path.join(root, 'timestamps-backup-all.txt')
+  const scheduled = new Set((fs.existsSync(timestampFile) ? fs.readFileSync(timestampFile, 'utf8') : '')
+    .split('\n').map(parseTimestamp)
+    .filter(record => record && record.tag !== newTag && /^v0\.0\.0-schedule-/.test(record.tag) && tags.includes(record.tag))
+    .map(record => 'wallpaper/' + record.series + '/' + record.relativePath))
   for (const record of actual.values()) total[record.series]++
   const changed = previousTag
     ? git('diff', '--name-only', '-z', '--diff-filter=A', '-M', previousTag, newTag, '--', 'wallpaper/')
@@ -99,6 +104,7 @@ export function releaseStatistics(root, newTag) {
   for (const name of new Set(changed.split('\0').filter(Boolean))) {
     const [, series, ...parts] = name.split('/')
     if (!SERIES.includes(series) || !IMAGE.test(name)) continue
+    if (scheduled.has(name)) continue
     if (actual.has(series + '|' + parts.join('/'))) added[series]++
   }
   return { previousTag, total, added }

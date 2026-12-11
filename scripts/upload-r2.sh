@@ -8,6 +8,7 @@
 # 用法：
 #   ./scripts/upload-r2.sh                    # 增量同步
 #   ./scripts/upload-r2.sh --full             # 全量同步
+#   ./scripts/upload-r2.sh --bing-only        # 仅同步 Bing 元数据
 #   ./scripts/upload-r2.sh --dry-run          # 预览模式（不实际上传）
 #
 # 环境变量（必需）：
@@ -40,6 +41,7 @@ SYNC_DIRS=("wallpaper" "thumbnail" "preview" "bing/meta")
 # 解析参数
 FULL_SYNC=false
 DRY_RUN=false
+BING_ONLY=false
 for arg in "$@"; do
     case $arg in
         --full)
@@ -48,8 +50,15 @@ for arg in "$@"; do
         --dry-run)
             DRY_RUN=true
             ;;
+        --bing-only)
+            BING_ONLY=true
+            ;;
     esac
 done
+
+if [ "$BING_ONLY" = true ]; then
+    SYNC_DIRS=("bing/meta")
+fi
 
 echo "=========================================="
 echo "  Cloudflare R2 Upload Script"

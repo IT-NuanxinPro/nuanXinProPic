@@ -44,6 +44,9 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    env:
+      # 日常 Bing 同步不能覆盖预约图片的公开 JSON 或静态统计。
+      BING_ONLY: ${{ github.event.inputs.sync_wallpaper != 'true' && github.event.inputs.full_sync != 'true' }}
 
     steps:
       - name: Checkout repository
@@ -210,8 +213,20 @@ jobs:
             bash ./scripts/lib/push-with-rebase.sh
           fi
 
+      - name: Update Bing-only stats.json
+        if: steps.check.outputs.has_changes == 'true' && env.BING_ONLY == 'true'
+        run: |
+          NEW_TAG="${{ steps.version.outputs.new_tag }}"
+          TODAY=$(TZ='Asia/Shanghai' date +'%Y-%m-%d')
+          node ./scripts/lib/bing-only-stats.mjs "$NEW_TAG" "$TODAY" "${{ steps.prev_count.outputs.bing }}"
+          git add stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Bing stats for $NEW_TAG"
+          fi
+          bash ./scripts/lib/push-with-rebase.sh
+
       - name: Update stats.json
-        if: steps.check.outputs.has_changes == 'true'
+        if: steps.check.outputs.has_changes == 'true' && env.BING_ONLY != 'true'
         run: |
           NEW_TAG="${{ steps.version.outputs.new_tag }}"
           TODAY=$(TZ='Asia/Shanghai' date +'%Y-%m-%d')
@@ -308,6 +323,8 @@ jobs:
 
           if [ "${{ github.event.inputs.full_sync }}" == "true" ]; then
             ./scripts/upload-r2.sh --full
+          elif [ "$BING_ONLY" = "true" ]; then
+            ./scripts/upload-r2.sh --bing-only
           else
             ./scripts/upload-r2.sh
           fi
@@ -329,20 +346,28 @@ jobs:
           R2_ENDPOINT="https://${CLOUDFLARE_ACCOUNT_ID}.r2.cloudflarestorage.com"
           R2_BUCKET="wallpaper-images"
 
-          # 上传 JSON 数据（--size-only 避免重复上传未变化的文件）
-          aws s3 sync data/ "s3://$R2_BUCKET/data/" \
-            --endpoint-url "$R2_ENDPOINT" \
-            --content-type "application/json" \
-            --size-only \
-            --exclude "video.json" \
-            --exclude "video/*" \
-            --no-progress
-
-          # 单独强制上传 latest.json（内容变化但大小可能相同）
-          if [ -f data/bing/latest.json ]; then
-            aws s3 cp data/bing/latest.json "s3://$R2_BUCKET/data/bing/latest.json" \
+          if [ "$BING_ONLY" = "true" ]; then
+            aws s3 sync bing/meta/ "s3://$R2_BUCKET/data/bing/" \
               --endpoint-url "$R2_ENDPOINT" \
-              --content-type "application/json"
+              --content-type "application/json" --size-only --no-progress
+            aws s3 cp bing/meta/latest.json "s3://$R2_BUCKET/data/bing/latest.json" \
+              --endpoint-url "$R2_ENDPOINT" --content-type "application/json"
+          else
+            # 上传 JSON 数据（--size-only 避免重复上传未变化的文件）
+            aws s3 sync data/ "s3://$R2_BUCKET/data/" \
+              --endpoint-url "$R2_ENDPOINT" \
+              --content-type "application/json" \
+              --size-only \
+              --exclude "video.json" \
+              --exclude "video/*" \
+              --no-progress
+
+            # 单独强制上传 latest.json（内容变化但大小可能相同）
+            if [ -f data/bing/latest.json ]; then
+              aws s3 cp data/bing/latest.json "s3://$R2_BUCKET/data/bing/latest.json" \
+                --endpoint-url "$R2_ENDPOINT" \
+                --content-type "application/json"
+            fi
           fi
 
           echo "✅ JSON data uploaded"
@@ -372,6 +397,16 @@ jobs:
           MOBILE_DIFF=$((MOBILE_NOW - MOBILE_PREV))
           AVATAR_DIFF=$((AVATAR_NOW - AVATAR_PREV))
           BING_DIFF=$((BING_NOW - BING_PREV))
+
+          # rebase 可能带入预约图片；Bing release 不把这些图片计为本次新增。
+          if [ "$BING_ONLY" = "true" ]; then
+            DESKTOP_NOW=$(jq -r '.total.desktop // 0' stats.json)
+            MOBILE_NOW=$(jq -r '.total.mobile // 0' stats.json)
+            AVATAR_NOW=$(jq -r '.total.avatar // 0' stats.json)
+            DESKTOP_DIFF=0
+            MOBILE_DIFF=0
+            AVATAR_DIFF=0
+          fi
 
           # 格式化增量显示（正数加+号）
           format_diff() {
@@ -463,6 +498,16 @@ jobs:
           MOBILE_DIFF=$((MOBILE_NOW - MOBILE_PREV))
           AVATAR_DIFF=$((AVATAR_NOW - AVATAR_PREV))
           BING_DIFF=$((BING_NOW - BING_PREV))
+
+          # rebase 可能带入预约图片；Bing release 不把这些图片计为本次新增。
+          if [ "$BING_ONLY" = "true" ]; then
+            DESKTOP_NOW=$(jq -r '.total.desktop // 0' stats.json)
+            MOBILE_NOW=$(jq -r '.total.mobile // 0' stats.json)
+            AVATAR_NOW=$(jq -r '.total.avatar // 0' stats.json)
+            DESKTOP_DIFF=0
+            MOBILE_DIFF=0
+            AVATAR_DIFF=0
+          fi
 
           # 格式化增量显示
           format_diff() {
