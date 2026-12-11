@@ -1,17 +1,17 @@
 name: Sync All Wallpapers
 
 on:
-  # 每天 UTC 17:00（北京时间次日 01:00）
+  # 每天北京时间 02:17（UTC 前一天 18:17），避开整点
   schedule:
-    - cron: "0 17 * * *"
+    - cron: "17 18 * * *"
 
   # 手动触发
   workflow_dispatch:
     inputs:
       sync_wallpaper:
-        description: '同步 Gitee 壁纸'
+        description: '手动同步 Gitee 壁纸（默认关闭）'
         required: false
-        default: true
+        default: false
         type: boolean
       sync_bing:
         description: '同步 Bing 每日壁纸'
@@ -57,7 +57,7 @@ jobs:
           node-version: '20'
 
       - name: Install ImageMagick and Chinese fonts
-        if: ${{ github.event.inputs.sync_wallpaper != 'false' }}
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.sync_wallpaper == 'true' }}
         run: |
           sudo apt-get update
           sudo apt-get install -y imagemagick fonts-noto-cjk bc jq
@@ -79,7 +79,7 @@ jobs:
 
       - name: Sync wallpapers from Gitee
         id: sync_gitee
-        if: ${{ github.event.inputs.sync_wallpaper != 'false' }}
+        if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.sync_wallpaper == 'true' }}
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
