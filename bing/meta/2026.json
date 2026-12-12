@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 343,
+  "total": 344,
   "items": [
+    {
+      "date": "2026-12-12",
+      "title": "礼赞节日宠儿",
+      "copyright": "一品红植株 (© egiadone/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+      "hsh": "37975657c8ab1d148be00a3f8c430775",
+      "urlbase": "/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902"
+    },
     {
       "date": "2026-12-11",
       "title": "礼赞大自然的巨人",
@@ -3090,5 +3099,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-11 07:53:39"
+  "updatedAt": "2026-12-12 09:40:12"
 }
