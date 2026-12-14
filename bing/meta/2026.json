@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 345,
+  "total": 346,
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "观鸟爱好者，集合！",
+      "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_CarduelisFlammea%22&FORM=HPQUIZ",
+      "hsh": "800cc94c5c10b6adb77b207dfb3859df",
+      "urlbase": "/th?id=OHR.CarduelisFlammea_ZH-CN6704504459"
+    },
     {
       "date": "2026-12-13",
       "title": "身形虽小，强健坚韧",
@@ -3108,5 +3117,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-13 07:37:01"
+  "updatedAt": "2026-12-14 07:59:24"
 }
