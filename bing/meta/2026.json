@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 346,
+  "total": 347,
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "黑森林中的璀璨灯火",
+      "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+      "hsh": "548c00d4debf61fe2c84fddb4be0fdfa",
+      "urlbase": "/th?id=OHR.BlackForest_ZH-CN0985743298"
+    },
     {
       "date": "2026-12-14",
       "title": "观鸟爱好者，集合！",
@@ -3117,5 +3126,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-14 07:59:24"
+  "updatedAt": "2026-12-15 13:59:51"
 }
