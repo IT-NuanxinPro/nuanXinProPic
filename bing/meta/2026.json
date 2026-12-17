@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 348,
+  "total": 349,
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "沿途皆是风景",
+      "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+      "hsh": "2aaa06eb96c2c12023da52b84be9588e",
+      "urlbase": "/th?id=OHR.TadamiLineTrain_ZH-CN5194778899"
+    },
     {
       "date": "2026-12-16",
       "title": "白雪与山辉",
@@ -3135,5 +3144,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-16 08:38:01"
+  "updatedAt": "2026-12-17 00:08:40"
 }
