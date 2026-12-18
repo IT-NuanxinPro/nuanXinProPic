@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 350,
+  "total": 351,
   "items": [
+    {
+      "date": "2026-12-19",
+      "title": "黑白相映的冬天",
+      "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+      "hsh": "0b115d5cf7af13a724ac7610c7f15c9d",
+      "urlbase": "/th?id=OHR.Ailuropoda_ZH-CN5419382955"
+    },
     {
       "date": "2026-12-18",
       "title": "灵感闪耀的光芒",
@@ -3153,5 +3162,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-17 22:09:15"
+  "updatedAt": "2026-12-18 22:02:04"
 }
