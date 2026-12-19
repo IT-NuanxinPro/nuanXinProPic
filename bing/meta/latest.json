@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-18 22:02:04",
+  "generatedAt": "2026-12-19 21:22:34",
   "total": 7,
   "items": [
+    {
+      "date": "2026-12-20",
+      "title": "温暖极夜",
+      "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+      "hsh": "dd12eb113fc1bffe604811614e7bb867",
+      "urlbase": "/th?id=OHR.Hamnoy_ZH-CN5658619076"
+    },
     {
       "date": "2026-12-19",
       "title": "黑白相映的冬天",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_CarduelisFlammea%22&FORM=HPQUIZ",
       "hsh": "800cc94c5c10b6adb77b207dfb3859df",
       "urlbase": "/th?id=OHR.CarduelisFlammea_ZH-CN6704504459"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "身形虽小，强健坚韧",
-      "copyright": "夕阳下的冰岛马 (© Jude Limage/Getty Images)",
-      "copyrightlink": "https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
-      "hsh": "c611e2b4777b1b5fe9907eff82a1b09a",
-      "urlbase": "/th?id=OHR.FourGait_ZH-CN9285391293"
     }
   ]
 }
