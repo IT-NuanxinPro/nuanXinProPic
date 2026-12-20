@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 352,
+  "total": 353,
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "班夫的美景",
+      "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%A2%A6%E8%8E%B2%E6%B9%96+%E7%8F%AD%E5%A4%AB%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_BNPsunrise%22&FORM=HPQUIZ",
+      "hsh": "17c91d23d0025ec3fce90bd87ed71652",
+      "urlbase": "/th?id=OHR.BNPsunrise_ZH-CN2905271043"
+    },
     {
       "date": "2026-12-20",
       "title": "温暖极夜",
@@ -3171,5 +3180,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-19 21:22:34"
+  "updatedAt": "2026-12-20 21:40:08"
 }
