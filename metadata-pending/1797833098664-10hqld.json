@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-21T06:04:58.664Z",
+  "source": "studio",
+  "targetRepo": {
+    "owner": "IT-NuanxinPro",
+    "repo": "nuanXinProPic",
+    "branch": "main"
+  },
+  "images": [
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/国风/2025-06-21_36158.jpg",
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-06-21_36158.jpg",
+      "createdAt": "2026-12-21T06:04:58.664Z",
+      "size": 5990225,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231557-timeline-netbian-7ad5",
+        "sourceItemId": "36158",
+        "sha256": "45b7c4a19b0de6d86b2cd8fb81babe9d7f3729ae2fb2e2a7d792c040fc750db2"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "水墨写意",
+          "古典女子",
+          "垂眸侧颜",
+          "东方美学"
+        ],
+        "description": "青丝轻挽，佳人垂眸，浓淡墨色晕染出一抹温婉的东方诗意。",
+        "filenameSuggestions": [
+          "水墨古风女子垂眸侧颜.jpg",
+          "素雅国风女子墨色花影.jpg"
+        ],
+        "displayTitle": "墨染青丝静落芳华",
+        "confidence": 0.9,
+        "reasoning": "画面以古典发髻、精致耳饰与传统纹饰衣领为人物特征，结合水墨晕染、写意花叶及大面积留白，呈现鲜明的东方古典美学。无明确作品或角色标识，最符合插画下的国风分类。"
+      }
+    }
+  ]
+}
