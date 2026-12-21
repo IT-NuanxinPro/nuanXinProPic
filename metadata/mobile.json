@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "mobile",
-  "lastUpdated": "2026-12-21 07:31:43",
-  "count": 977,
+  "lastUpdated": "2026-12-21 08:33:37",
+  "count": 982,
   "images": {
     "wallpaper/mobile/IP形象/乌萨奇/乌萨奇&小八&小熊_睡衣裹被贴贴.png": {
       "category": "IP形象",
@@ -32115,6 +32115,201 @@
         "filenameSuggestions": [
           "夜色中手持白玫瑰花束.jpg"
         ]
+      }
+    },
+    "wallpaper/mobile/游戏/原神/image_原神丨雷电将军。我又回来啦#原神..._0.jpg": {
+      "category": "游戏",
+      "subcategory": "原神",
+      "filename": "image_原神丨雷电将军。我又回来啦#原神..._0.jpg",
+      "createdAt": "2026-12-21T08:30:30.906Z",
+      "cdnTag": "v1.5.69",
+      "size": 230467,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "游戏",
+        "subcategory": "原神",
+        "primary": "mobile",
+        "secondary": "游戏",
+        "third": "原神",
+        "keywords": [
+          "雷电将军",
+          "原神",
+          "白色旗袍",
+          "二次元",
+          "暖阳光影"
+        ],
+        "description": "暖阳轻洒木质居室，紫发长辫与素白旗袍相映，流露温柔静谧的气息。",
+        "filenameSuggestions": [
+          "白色旗袍雷电将军室内坐姿.jpg",
+          "暖阳下紫发雷电将军静坐.jpg"
+        ],
+        "displayTitle": "紫藤花影映晴光",
+        "confidence": 0.9,
+        "reasoning": "角色具有雷电将军标志性的深紫色长辫、紫色眼眸及金色装饰搭配紫花的发饰。虽然采用旗袍造型的同人创作，但角色辨识度较高，优先归入游戏下的原神分类。"
+      }
+    },
+    "wallpaper/mobile/游戏/原神/image_原神丨雷电将军。我又回来啦#原神..._1.jpg": {
+      "category": "游戏",
+      "subcategory": "原神",
+      "filename": "image_原神丨雷电将军。我又回来啦#原神..._1.jpg",
+      "createdAt": "2026-12-21T08:30:30.906Z",
+      "cdnTag": "v1.5.69",
+      "size": 223546,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "游戏",
+        "subcategory": "原神",
+        "primary": "mobile",
+        "secondary": "游戏",
+        "third": "原神",
+        "keywords": [
+          "原神",
+          "雷电将军",
+          "二次元",
+          "浅蓝旗袍",
+          "暖阳氛围"
+        ],
+        "description": "紫发少女身着浅蓝旗袍，托腮静坐于暖阳花影间，尽显温柔雅致。",
+        "filenameSuggestions": [
+          "浅蓝旗袍雷电将军窗边托腮.jpg",
+          "暖阳下紫发雷电将军静坐.jpg"
+        ],
+        "displayTitle": "暖阳轻染紫绡花影",
+        "confidence": 0.9,
+        "reasoning": "角色具有标志性的深紫色长麻花辫、紫色眼眸及蓝紫花朵搭配金色扇形发饰，与《原神》雷电将军的角色特征高度吻合。画面为旗袍换装主题的二次元同人插画，优先归入游戏下的原神分类。"
+      }
+    },
+    "wallpaper/mobile/游戏/原神/image_原神丨雷电将军。我又回来啦#原神..._3.jpg": {
+      "category": "游戏",
+      "subcategory": "原神",
+      "filename": "image_原神丨雷电将军。我又回来啦#原神..._3.jpg",
+      "createdAt": "2026-12-21T08:30:30.906Z",
+      "cdnTag": "v1.5.69",
+      "size": 236654,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "游戏",
+        "subcategory": "原神",
+        "primary": "mobile",
+        "secondary": "游戏",
+        "third": "原神",
+        "keywords": [
+          "原神",
+          "雷电将军",
+          "紫发紫瞳",
+          "黑丝",
+          "二次元插画"
+        ],
+        "description": "柔和日光洒落肩头，紫发如缎，浅紫裙摆与身后的花影相映成趣。",
+        "filenameSuggestions": [
+          "浅紫吊带裙雷电将军抱膝静坐.jpg",
+          "暖阳下紫发雷电将军侧身回眸.jpg"
+        ],
+        "displayTitle": "浅紫花影里的静谧时光",
+        "confidence": 0.9,
+        "reasoning": "人物具有深紫色长发、紫色眼瞳及标志性的紫金花朵发饰，与《原神》雷电将军的角色设计高度吻合。画面为现代服饰风格的角色同人插画，优先归入游戏下的原神分类。"
+      }
+    },
+    "wallpaper/mobile/游戏/原神/image_原神丨雷电将军。我又回来啦#原神..._2.jpg": {
+      "category": "游戏",
+      "subcategory": "原神",
+      "filename": "image_原神丨雷电将军。我又回来啦#原神..._2.jpg",
+      "createdAt": "2026-12-21T08:30:30.906Z",
+      "cdnTag": "v1.5.69",
+      "size": 228599,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "游戏",
+        "subcategory": "原神",
+        "primary": "mobile",
+        "secondary": "游戏",
+        "third": "原神",
+        "keywords": [
+          "原神",
+          "雷电将军",
+          "同人插画",
+          "紫色长辫",
+          "暖光氛围"
+        ],
+        "description": "暖阳洒落木桌，紫发佳人托腮静坐，白裙与流光交织出温柔诗意。",
+        "filenameSuggestions": [
+          "暖阳下白裙雷电将军托腮静坐.jpg",
+          "紫发雷电将军木桌旁优雅侧坐.jpg"
+        ],
+        "displayTitle": "紫影流光映暖晴",
+        "confidence": 0.9,
+        "reasoning": "人物具有雷电将军标志性的紫色长辫、紫瞳、花形发饰及金色发簪，属于《原神》角色的换装同人插画，优先归入游戏下的原神分类。"
+      }
+    },
+    "wallpaper/mobile/游戏/原神/image_原神丨雷电将军。我又回来啦#原神..._4.jpg": {
+      "category": "游戏",
+      "subcategory": "原神",
+      "filename": "image_原神丨雷电将军。我又回来啦#原神..._4.jpg",
+      "createdAt": "2026-12-21T08:30:30.906Z",
+      "cdnTag": "v1.5.69",
+      "size": 255558,
+      "format": "jpg",
+      "resolution": {
+        "width": 1080,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "游戏",
+        "subcategory": "原神",
+        "primary": "mobile",
+        "secondary": "游戏",
+        "third": "原神",
+        "keywords": [
+          "原神",
+          "雷电将军",
+          "紫发紫瞳",
+          "黑色礼服",
+          "二次元同人"
+        ],
+        "description": "暖阳轻抚紫色长发，雷电将军身着黑裙倚门回眸，眉眼间尽显温柔。",
+        "filenameSuggestions": [
+          "黑裙雷电将军倚靠木门.jpg",
+          "暖阳下紫发雷电将军回眸.jpg"
+        ],
+        "displayTitle": "紫罗兰色的午后微光",
+        "confidence": 0.9,
+        "reasoning": "角色具有雷电将军标志性的紫色长辫、紫色眼瞳、眼下泪痣及金边紫花发饰。虽然服饰经过同人化改编，但角色辨识度较高，优先归入游戏下的原神分类。"
       }
     }
   }
