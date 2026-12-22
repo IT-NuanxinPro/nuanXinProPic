@@ -64,13 +64,23 @@
   },
   "releases": [
     {
-      "tag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85",
+      "tag": "v1.5.71",
       "batchId": "8fc744f2-ba30-4c49-a1f0-fa467dfe2e85",
       "date": "2026-12-22",
       "added": {
-        "desktop": 19
+        "desktop": 19,
+        "mobile": 0,
+        "avatar": 0
       },
-      "publisher": "IT-NuanxinPro"
+      "publisher": "IT-NuanxinPro",
+      "resourceTag": "v0.0.0-schedule-8fc744f2-ba30-4c49-a1f0-fa467dfe2e85",
+      "total": {
+        "desktop": 1462,
+        "mobile": 982,
+        "avatar": 658,
+        "video": 73,
+        "bing": 2764
+      }
     },
     {
       "tag": "v1.5.70",
