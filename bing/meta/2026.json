@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 353,
+  "total": 354,
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "最长之夜的金色光芒",
+      "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_KunmingSolstice%22&FORM=HPQUIZ",
+      "hsh": "4eee9ee68676cb574e3896d17a9a52a3",
+      "urlbase": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633"
+    },
     {
       "date": "2026-12-21",
       "title": "班夫的美景",
@@ -3180,5 +3189,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-20 21:40:08"
+  "updatedAt": "2026-12-22 00:40:48"
 }

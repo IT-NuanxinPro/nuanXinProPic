@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-20 21:40:08",
+  "generatedAt": "2026-12-22 00:40:48",
   "total": 7,
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "最长之夜的金色光芒",
+      "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_KunmingSolstice%22&FORM=HPQUIZ",
+      "hsh": "4eee9ee68676cb574e3896d17a9a52a3",
+      "urlbase": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633"
+    },
     {
       "date": "2026-12-21",
       "title": "班夫的美景",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_Pokljuka%22&FORM=HPQUIZ",
       "hsh": "9823623037cf7cb3e880adcd22a761f8",
       "urlbase": "/th?id=OHR.Pokljuka_ZH-CN4637610167"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "黑森林中的璀璨灯火",
-      "copyright": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
-      "copyrightlink": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
-      "hsh": "548c00d4debf61fe2c84fddb4be0fdfa",
-      "urlbase": "/th?id=OHR.BlackForest_ZH-CN0985743298"
     }
   ]
 }
