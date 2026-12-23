@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-12-22 09:02:16",
-  "count": 1462,
+  "lastUpdated": "2026-12-23 10:54:55",
+  "count": 1481,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -50825,6 +50825,728 @@
         "wallpaper/desktop/人像/清新/2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.jpg": "a43401967c29c4360f3af829642b58acafa3e4ed",
         "thumbnail/desktop/人像/清新/2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.webp": "f7c386e610f3ab96fa5f58eb1e325bcfaf4415b6",
         "preview/desktop/人像/清新/2025-05-22_35178-8fc744f2-ba3-mxwz5vlwywgsbz0q1o.webp": "10a9391c4e5a86d70fcb3f07a53620df694d41e8"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimgf1qhs32x736a",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimgf1qhs32x736a",
+      "filename": "2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 1999824,
+      "sha256": "fbe1ccf854397d2a30099ad89a0ae1d01b797b7492875f5bc71392e4c8489b98",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "暖光轻染粉色心事",
+        "description": "暖光洒落电脑桌前，粉发少女轻掩唇角，柔软的猫耳帽藏着几分静谧心事。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "二次元",
+          "粉发少女",
+          "猫耳卫衣",
+          "电脑桌",
+          "治愈系"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "二次元",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/二次元/2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.jpg": "65bec6afeafb8824f1ad83e9a805bcc0aa421417",
+        "thumbnail/desktop/动漫/二次元/2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.webp": "21481454b89e9c512ca410174f3de9e8a96876fb",
+        "preview/desktop/动漫/二次元/2025-05-21_36856-b8b97739-2c0-mxwzimgf1qhs32x736a.webp": "e4358e4cf1f1e3bf2e9a4298b539cb33c54afeed"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimlhfxir1omxd1r",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimlhfxir1omxd1r",
+      "filename": "2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 5020587,
+      "sha256": "44678869a2e493d20dfa1c7bedad89eee122901a0a951cae8ffea82d3b2cb14b",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "银发拂风静掩星眸",
+        "description": "银白长发随风流转，黑纱轻掩双眸，冷灰色光影勾勒出神秘而清冷的侧颜。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "幻想插画",
+          "银发少女",
+          "黑纱蒙眼",
+          "冷色调",
+          "唯美侧颜"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "人像",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/人像/2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.jpg": "8a5c6251d788bc45ab97f9bf9ffe8bbff3c26a8c",
+        "thumbnail/desktop/插画/人像/2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.webp": "c237e9889c2281a4172c6fc06fb7d5f92989abdb",
+        "preview/desktop/插画/人像/2025-05-21_35899-b8b97739-2c0-mxwzimlhfxir1omxd1r.webp": "4ce38ad5b106d85ff5287671e4de60e7bc9acf0d"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimo9cl0qt11elu",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimo9cl0qt11elu",
+      "filename": "2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3939833,
+      "sha256": "67255a6cc0a1f07348e8ea3d0f9ec281c18c322c4e0dd2a59172d625a9c6bcdb",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "碧波深处绽放的笑颜",
+        "description": "粼粼波光穿透蔚蓝水面，少女长发轻扬，在晶莹气泡间绽放灿烂笑颜。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "二次元",
+          "水下少女",
+          "治愈系",
+          "梦幻气泡",
+          "清透光影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "二次元",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/二次元/2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.jpg": "80b69835034ccc9112495d9c81b90aab876333a6",
+        "thumbnail/desktop/动漫/二次元/2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.webp": "cb9a0173560c6be4b335bd343b22b0e335ab0e16",
+        "preview/desktop/动漫/二次元/2025-05-20_35783-b8b97739-2c0-mxwzimo9cl0qt11elu.webp": "94a3a3de7e19d39de457c085b1535163603bc30d"
+      }
+    },
+    "wallpaper/desktop/插画/卡通/2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimqu5k461wl6xdk",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimqu5k461wl6xdk",
+      "filename": "2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3998214,
+      "sha256": "20168f0138354926323c60114e3c3e80ea24380e3e17f2c87cd735e9ed1f4ebc",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "暖灯映照幽灵的微笑",
+        "description": "软萌的小幽灵沐浴在橙红灯火中，粉嫩笑颜点亮了梦幻的夜晚。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "立体卡通",
+          "小幽灵",
+          "暖色灯光",
+          "梦幻光斑",
+          "治愈系"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/卡通/2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.jpg": "ef48d11c33d00e315d746a5c43fe58d0579c4a81",
+        "thumbnail/desktop/插画/卡通/2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.webp": "01ed119c0a01682d41e0a69c90996bea996105f0",
+        "preview/desktop/插画/卡通/2025-05-20_35978-b8b97739-2c0-mxwzimqu5k461wl6xdk.webp": "2b38f7c756381b2e01f1d8bd71a68d9218385001"
+      }
+    },
+    "wallpaper/desktop/动漫/初音未来/2025-05-20_36788-b8b97739-2c0-mxwzimu03hfmkyfd2az.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimu03hfmkyfd2az",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimu03hfmkyfd2az",
+      "filename": "2025-05-20_36788-b8b97739-2c0-mxwzimu03hfmkyfd2az.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 4152835,
+      "sha256": "0761f57df2a4a4f559039c961feba0cb84f5128837b57a4f2135f7dc126b44c5",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "斑斓街角的未来歌谣",
+        "description": "斑斓涂鸦映衬着初音未来的清澈眼眸，蓝灰长发流淌着静谧的光。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "初音未来",
+          "二次元",
+          "街头涂鸦",
+          "双马尾",
+          "虚拟歌姬"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "初音未来",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/初音未来/2025-05-20_36788-b8b97739-2c0-mxwzimu03hfmkyfd2az.jpg": "ac7ff48e666922ab35fe7492cd2c5eae99f5cf90",
+        "thumbnail/desktop/动漫/初音未来/2025-05-20_36788-b8b97739-2c0-mxwzimu03hfmkyfd2az.webp": "d4f9598a663b0b18603ff24029b34325aa3369e9",
+        "preview/desktop/动漫/初音未来/2025-05-20_36788-b8b97739-2c0-mxwzimu03hfmkyfd2az.webp": "4257bfd86166cc20b3266168bff5bff73f3f4162"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-05-19_38010-b8b97739-2c0-mxwzimwgtuwbipk87ma.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimwgtuwbipk87ma",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimwgtuwbipk87ma",
+      "filename": "2025-05-19_38010-b8b97739-2c0-mxwzimwgtuwbipk87ma.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 1039500,
+      "sha256": "e8d9fda42a40c8462250311f949444a7c7ac1554f89a57ad2805d11daaf10956",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "偷得浮生半日闲趣",
+        "description": "浅粉底色衬托慵懒侧卧的小哪吒，俏皮文字与红色分区尽显悠闲趣味。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "魔童哪吒",
+          "国漫卡通",
+          "摸鱼文案",
+          "桌面分区",
+          "幽默治愈"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-05-19_38010-b8b97739-2c0-mxwzimwgtuwbipk87ma.jpg": "b37d1bf3e9936612ffe720ff9305fcf20102334f",
+        "thumbnail/desktop/动漫/卡通/2025-05-19_38010-b8b97739-2c0-mxwzimwgtuwbipk87ma.webp": "5ff18ec082116f87de526f4d7ed68db3188efdff",
+        "preview/desktop/动漫/卡通/2025-05-19_38010-b8b97739-2c0-mxwzimwgtuwbipk87ma.webp": "cabdd7177534964ed72042e57230bfe7479eddf2"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-05-18_35019-b8b97739-2c0-mxwzimxzcpofksnm5q5.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzimxzcpofksnm5q5",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzimxzcpofksnm5q5",
+      "filename": "2025-05-18_35019-b8b97739-2c0-mxwzimxzcpofksnm5q5.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 2315460,
+      "sha256": "46351475a29f42a066e4c385a6ab2584f0df37d8a44967e88955c2422499b6ac",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "晚霞轻吻少女的发梢",
+        "description": "晚霞染红城市天际线，少女静立天台，微风吹起披着金色余晖的长发。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "二次元",
+          "校服少女",
+          "都市晚霞",
+          "高马尾",
+          "唯美逆光"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "二次元",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/二次元/2025-05-18_35019-b8b97739-2c0-mxwzimxzcpofksnm5q5.jpg": "c22418a7f09d7e53748fcebe5d53d16c1316c4da",
+        "thumbnail/desktop/动漫/二次元/2025-05-18_35019-b8b97739-2c0-mxwzimxzcpofksnm5q5.webp": "db2166a86ac66789b05405f18662dbb3f05fee27",
+        "preview/desktop/动漫/二次元/2025-05-18_35019-b8b97739-2c0-mxwzimxzcpofksnm5q5.webp": "0b53fa214e35234e8b5e608279f76406d579f40b"
+      }
+    },
+    "wallpaper/desktop/风景/海滨/2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzin0f1x4nupqsnuki",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzin0f1x4nupqsnuki",
+      "filename": "2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.jpg",
+      "category": "风景",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 5880705,
+      "sha256": "b2546d7d24ff829a38a0d04f90142143c893f1830704be54783a1501e57f411e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "椰风轻拂碧海白沙",
+        "description": "碧绿海水轻吻细白沙滩，椰林掩映着茅草小屋，蓝天流云尽显热带风情。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "海滨风光",
+          "热带椰林",
+          "碧海白沙",
+          "茅草小屋",
+          "风光摄影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "海滨",
+      "gitBlobs": {
+        "wallpaper/desktop/风景/海滨/2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.jpg": "e6125376d66c5730c1cfa66f61eb91e99c335110",
+        "thumbnail/desktop/风景/海滨/2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.webp": "030d45e076c094c163ae7302de3881e316f3ca39",
+        "preview/desktop/风景/海滨/2025-05-18_35048-b8b97739-2c0-mxwzin0f1x4nupqsnuki.webp": "4cb822e29aa523847ed559386732ea29ce67dc72"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzin4u60lww749end",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzin4u60lww749end",
+      "filename": "2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 13110862,
+      "sha256": "058b985923d5992b89af5546b709924d239d242dc60f232c2dad928948f5aa22",
+      "format": "jpeg",
+      "resolution": {
+        "width": 8078,
+        "height": 4089,
+        "label": "8K",
+        "type": "danger"
+      },
+      "ai": {
+        "displayTitle": "锦鲤游灯梦入云间",
+        "description": "少女轻坐璀璨花灯之上，锦鲤穿游金色云海，衣袂飘然如梦。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "锦鲤",
+          "花灯",
+          "古风少女",
+          "金色幻想"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.jpg": "0144322a243ab2b4c655fa8e1ef7d5d647cfe674",
+        "thumbnail/desktop/插画/国风/2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.webp": "17357f3935b3c9f89030fca405a0b4699c322ef3",
+        "preview/desktop/插画/国风/2025-05-17_37297-b8b97739-2c0-mxwzin4u60lww749end.webp": "1c1c0e498aad8243d63c55c7828e8e9903e4989c"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzincvr2588hwnsvq",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzincvr2588hwnsvq",
+      "filename": "2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 5328358,
+      "sha256": "7cb9f1a88fb36fa701e94708cc330473e8dbf218dbab8a806b7a0272319f5b39",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "双虹映雪山，花开入梦",
+        "description": "双虹横跨绚烂云霞，雪山下繁花盛放，白裙少女静立于金色草甸。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "治愈系插画",
+          "双彩虹",
+          "雪山花海",
+          "白裙少女",
+          "睡莲池塘"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.jpg": "792e98e6b5a3fc40b5c365149eb779f33330e23e",
+        "thumbnail/desktop/插画/场景/2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.webp": "1170072751978ca89ad6e2143883e462605a6376",
+        "preview/desktop/插画/场景/2025-05-17_36248-b8b97739-2c0-mxwzincvr2588hwnsvq.webp": "0c91ee1a615ccb22fba1204239f4398cce0538a4"
+      }
+    },
+    "wallpaper/desktop/游戏/崩坏/2025-05-16_36803-b8b97739-2c0-mxwzinfv9z5bvdpah4t.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzinfv9z5bvdpah4t",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzinfv9z5bvdpah4t",
+      "filename": "2025-05-16_36803-b8b97739-2c0-mxwzinfv9z5bvdpah4t.jpg",
+      "category": "游戏",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3168947,
+      "sha256": "e5961343cdf62a6c05ca89adf574d6b6ef7c2f29df1ce2d222cf49cc9e9a60f3",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "落英深处拾梦星光",
+        "description": "花瓣飘落在古老石阶间，灰发少女伸手触向微光，粉色精灵相伴身旁。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "崩坏星穹铁道",
+          "开拓者星",
+          "迷迷",
+          "二次元游戏插画",
+          "梦幻遗迹"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "崩坏",
+      "gitBlobs": {
+        "wallpaper/desktop/游戏/崩坏/2025-05-16_36803-b8b97739-2c0-mxwzinfv9z5bvdpah4t.jpg": "091ecca3347f65ebd2bdef6e99b1931295a26697",
+        "thumbnail/desktop/游戏/崩坏/2025-05-16_36803-b8b97739-2c0-mxwzinfv9z5bvdpah4t.webp": "7fa617d81006e0eeb1d6d32d1d0aa0be691b439c",
+        "preview/desktop/游戏/崩坏/2025-05-16_36803-b8b97739-2c0-mxwzinfv9z5bvdpah4t.webp": "fb0ccab95533a3fb2b20061f220cd11d4f42b915"
+      }
+    },
+    "wallpaper/desktop/风景/海滨/2025-05-15_37174-b8b97739-2c0-mxwzini77kcimvy7vaw.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzini77kcimvy7vaw",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzini77kcimvy7vaw",
+      "filename": "2025-05-15_37174-b8b97739-2c0-mxwzini77kcimvy7vaw.jpg",
+      "category": "风景",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3466766,
+      "sha256": "4273ba348613a88a75497b26dd47c0748db8b8561e1e4d1618fe995a0ce19894",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "暮色轻染海角石屋",
+        "description": "粉紫霞光映照静谧海湾，古朴石屋隐于草坡，远处灯塔与群山相望。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "海滨风光",
+          "石屋",
+          "灯塔",
+          "粉色霞光",
+          "风景摄影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "海滨",
+      "gitBlobs": {
+        "wallpaper/desktop/风景/海滨/2025-05-15_37174-b8b97739-2c0-mxwzini77kcimvy7vaw.jpg": "a1506fb88bd6e8794dbde4e1922ba14bc7330434",
+        "thumbnail/desktop/风景/海滨/2025-05-15_37174-b8b97739-2c0-mxwzini77kcimvy7vaw.webp": "eb5029e54a46eb645aa4bfc6304085a5910a73ed",
+        "preview/desktop/风景/海滨/2025-05-15_37174-b8b97739-2c0-mxwzini77kcimvy7vaw.webp": "46bccf8aab8f2a1df56935caae05e3b9d4af7a92"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-05-15_36403-b8b97739-2c0-mxwzinkul8lzsizwki.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzinkul8lzsizwki",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzinkul8lzsizwki",
+      "filename": "2025-05-15_36403-b8b97739-2c0-mxwzinkul8lzsizwki.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3229769,
+      "sha256": "8a152396381eafa12cfb7a09a6d1e5795793614ef8e523aea5f8ff573d3460b9",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2157,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星河月影与蔚蓝花海",
+        "description": "繁星点缀深蓝夜幕，少女静立于幽蓝花海，弯月洒下温柔清辉。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "梦幻插画",
+          "蓝色花海",
+          "少女剪影",
+          "星空弯月",
+          "唯美夜景"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-05-15_36403-b8b97739-2c0-mxwzinkul8lzsizwki.jpg": "39b3d382af8d7e5db27d4aecb837855d1f774d47",
+        "thumbnail/desktop/插画/场景/2025-05-15_36403-b8b97739-2c0-mxwzinkul8lzsizwki.webp": "64c10d5bb40525ccea3cf2e74602567018a934f1",
+        "preview/desktop/插画/场景/2025-05-15_36403-b8b97739-2c0-mxwzinkul8lzsizwki.webp": "52bfac5229709f1ed6ad49520e9c4b2c24d8c19d"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzinnxj38vkhfkpbj",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzinnxj38vkhfkpbj",
+      "filename": "2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.jpg",
+      "category": "人像",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 5155001,
+      "sha256": "813f8ff55b48033448ad5bffbb6001a1f609af44d840ad0cbec05840e9d823b9",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "微光深处的温柔侧颜",
+        "description": "暗夜微光映衬温柔侧颜，乌黑长发自然垂落，眼眸间流露静谧柔情。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "氛围感人像",
+          "黑色长卷发",
+          "暗调摄影",
+          "温柔侧颜",
+          "虚化灯光"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "氛围感",
+      "gitBlobs": {
+        "wallpaper/desktop/人像/氛围感/2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.jpg": "44e4beaf1a7094f525b95206e48465810ef5079a",
+        "thumbnail/desktop/人像/氛围感/2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.webp": "6b2332c0f6ecad8a573083a2f08a320699da9c2d",
+        "preview/desktop/人像/氛围感/2025-05-14_37250-b8b97739-2c0-mxwzinnxj38vkhfkpbj.webp": "fdd48f3960ca9e3d337d49d133f7575ef1883618"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzinqz1ttmomxiydd",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzinqz1ttmomxiydd",
+      "filename": "2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 4261469,
+      "sha256": "74886ac73fe87a31014c8086b2f0805b08013fefd76db6a4726015131ad483ad",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "雪落千山一树晴光",
+        "description": "霜白的孤树静立于绵延雪原，暖阳轻染枝头，漫天飞雪映着澄澈蓝天。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "唯美插画",
+          "冬日雪原",
+          "雾凇孤树",
+          "蓝天白云",
+          "治愈系"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.jpg": "e3652a7d51d7cc0dc80266f29a98abf975af513e",
+        "thumbnail/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.webp": "345e860f9382013aea0a0ed11a21c9e5cbdeea3d",
+        "preview/desktop/插画/场景/2025-05-12_36965-b8b97739-2c0-mxwzinqz1ttmomxiydd.webp": "4808b673a8babd1a1931680d3b71efd1175c8d7a"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzintig3cyqgf0018",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzintig3cyqgf0018",
+      "filename": "2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 1373952,
+      "sha256": "f3f15ad1d24e3bbe12308dba1665422fcdb45c85d66ec1b4fe5bf7b40d3ab03e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "银发轻纱与幽蓝微光",
+        "description": "银发少女以白纱覆眼，微微仰首，幽蓝光影勾勒出静谧而神秘的轮廓。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "半写实插画",
+          "银发少女",
+          "白纱蒙眼",
+          "冷色调",
+          "梦幻光影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "人像",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.jpg": "e2fef2752159e098608b76b8333d00445eb50a12",
+        "thumbnail/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.webp": "d0faa6a00664162c17ec33661e0f5a1fbf4459d5",
+        "preview/desktop/插画/人像/2025-05-12_36304-b8b97739-2c0-mxwzintig3cyqgf0018.webp": "32ba0feabbfbea0b90c9bfb0a65177a1f1727c9d"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzinvjx32ms9u17so",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzinvjx32ms9u17so",
+      "filename": "2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 2641007,
+      "sha256": "c90796c5babfdd1c43e4615230d5c113d014d528e81eb69182444c258dc6f791",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "冬夜初雪与灯火微光",
+        "description": "纷飞白雪落满静谧长街，少女裹着围巾，侧颜映着冬夜温柔的灯火。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "日系二次元",
+          "黑发少女",
+          "冬日雪夜",
+          "街头灯火",
+          "治愈系"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "二次元",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/二次元/2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.jpg": "7cc083d400af6b7f7caa5f5f6c372497a554337d",
+        "thumbnail/desktop/动漫/二次元/2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.webp": "a264ff78faf7e5cc85eb4d2e0d68429cfee67efe",
+        "preview/desktop/动漫/二次元/2025-05-11_37221-b8b97739-2c0-mxwzinvjx32ms9u17so.webp": "8d99607045215273926f1052732ebdf9ad61b461"
+      }
+    },
+    "wallpaper/desktop/动漫/插画/2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzinxv0sj37wno5o",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzinxv0sj37wno5o",
+      "filename": "2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3626007,
+      "sha256": "b3e5a2b4c6c04562ce90e431812173dffb59806de05a5cd980771a00745acf60",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4093,
+        "height": 2877,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "草帽一伙的青春航歌",
+        "description": "缤纷色彩交织成五人格漫，路飞与伙伴们尽显热血与洒脱。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "海贼王",
+          "草帽一伙",
+          "路飞",
+          "日漫插画",
+          "彩色分镜"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "插画",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/插画/2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.jpg": "32a72dd85a86aee5f42566adb0f5d671ca6b2286",
+        "thumbnail/desktop/动漫/插画/2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.webp": "823042d17af4f8a87072ca3453eeb8ace0932948",
+        "preview/desktop/动漫/插画/2025-05-11_36491-b8b97739-2c0-mxwzinxv0sj37wno5o.webp": "14f1e5b8618131c57afd2fb16bbd164a8ae8ca13"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.jpg": {
+      "id": "desktop-b8b97739-2c0a-4599-b001-0d0b7494f8ee-mxwzio0sd15ixzadpet",
+      "batchId": "b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "batchSize": 19,
+      "fileId": "mxwzio0sd15ixzadpet",
+      "filename": "2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.jpg",
+      "category": "动漫",
+      "createdAt": "2026-12-23T02:54:55.813Z",
+      "size": 3130432,
+      "sha256": "1b130d606fb016569a76c54f9a9e36253f336fd67406312e49227b872fd5ce0f",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "霓虹微光映照星眸",
+        "description": "紫色光影朦胧交织，短发少女戴着流光护目镜，眼眸闪烁着绚丽光彩。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "二次元",
+          "霓虹光影",
+          "短发少女",
+          "未来科技风",
+          "护目镜"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
+      "subcategory": "二次元",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.jpg": "87468e2ef78ee12a364e5d86803b271522ebf099",
+        "thumbnail/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.webp": "b399e9fd2278540534545a94325482312599afba",
+        "preview/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.webp": "25f2d827bbf671e0d3f011b75cec11e48f4d5019"
       }
     }
   }
