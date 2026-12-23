@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-12-23 10:54:55",
-  "count": 1481,
+  "lastUpdated": "2026-12-23 10:46:54",
+  "count": 1499,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -51547,6 +51547,705 @@
         "wallpaper/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.jpg": "87468e2ef78ee12a364e5d86803b271522ebf099",
         "thumbnail/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.webp": "b399e9fd2278540534545a94325482312599afba",
         "preview/desktop/动漫/二次元/2025-05-11_36202-b8b97739-2c0-mxwzio0sd15ixzadpet.webp": "25f2d827bbf671e0d3f011b75cec11e48f4d5019"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/微信图片_20261223171824_4798_71.png": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "微信图片_20261223171824_4798_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 9215853,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "长发少女",
+          "青白纱裙",
+          "唯美光影",
+          "羽毛倒影"
+        ],
+        "description": "窗光轻落，青白裙裾随风舒展，赤足少女与羽毛倒影交织成梦。",
+        "filenameSuggestions": [
+          "青白纱裙长发少女沐浴窗光.jpg",
+          "唯美赤足少女与羽毛倒影.jpg"
+        ],
+        "displayTitle": "浅碧流光与羽之梦",
+        "confidence": 0.9,
+        "reasoning": "画面采用细腻的二次元人物绘制风格，长发少女身着青白相间的飘逸纱裙，逆光、墙面剪影与地面倒影营造出梦幻氛围。未见足以确认具体动漫或游戏角色的标志性特征，归入动漫下的二次元分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/微信图片_20261223171831_4799_71.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "微信图片_20261223171831_4799_71.jpg",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 10281556,
+      "format": "jpg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "猫耳少女",
+          "紫色长发",
+          "图书馆",
+          "暖阳光影"
+        ],
+        "description": "暖阳穿过窗棂，紫发猫耳少女手捧书卷，静享书架旁的温柔时光。",
+        "filenameSuggestions": [
+          "紫发猫耳少女窗边静读.jpg",
+          "暖阳下手捧书卷的猫耳少女.jpg"
+        ],
+        "displayTitle": "窗畔书香与紫色晨曦",
+        "confidence": 0.9,
+        "reasoning": "画面以紫色长发、金色眼眸的猫耳少女为主体，搭配精致幻想服饰，木质书架与窗外绿意营造出静谧氛围。整体具有鲜明的日系二次元绘画特征，缺乏足以确认具体作品或游戏角色的标志性依据，因此归入动漫下的二次元分类。"
+      }
+    },
+    "wallpaper/desktop/人像/魅力/微信图片_20261223171835_4800_71.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261223171835_4800_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 9337464,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "魅力写真",
+          "紫色蕾丝",
+          "室内人像",
+          "柔和光影",
+          "优雅气质"
+        ],
+        "description": "柔光洒落在大理石地面，紫色蕾丝与深色帷幕相映，勾勒出优雅倩影。",
+        "filenameSuggestions": [
+          "深紫蕾丝裙女子室内蹲姿写真.jpg",
+          "柔光下身穿紫色吊带裙的女子.jpg"
+        ],
+        "displayTitle": "暗紫流光映绰约倩影",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿深紫色蕾丝吊带裙、黑色长袜与高跟鞋的女子为主体，采用室内写实人像风格，搭配深色窗帘和大理石墙面，突出人物姿态与成熟妩媚的气质，符合人像下的魅力分类。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/微信图片_20261223171841_4801_71.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261223171841_4801_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 9425640,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "秋日街头",
+          "长发少女",
+          "复古相机",
+          "冷色调摄影"
+        ],
+        "description": "秋风轻拂少女的长发，手中的相机与远处朦胧的车灯映衬着静谧暮色。",
+        "filenameSuggestions": [
+          "秋日街头手持相机的长发少女.jpg",
+          "暮色中身穿黑色大衣的少女.jpg"
+        ],
+        "displayTitle": "暮色秋风里的温柔凝望",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿黑色大衣、手持复古相机的长发少女为主体，街道两侧的树木、落叶与虚化车灯构成富有纵深感的城市背景。冷灰色调与柔和暮光营造出安静而略带电影感的秋日氛围，符合人像下的氛围感分类。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/微信图片_20261223171849_4802_71.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261223171849_4802_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 11110869,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "梦幻婚纱",
+          "氛围感人像",
+          "欧式长廊",
+          "金色逆光",
+          "白玫瑰"
+        ],
+        "description": "金色阳光穿过高窗，白纱新娘手捧玫瑰，长长的裙摆铺满梦幻长廊。",
+        "filenameSuggestions": [
+          "金色光影下手捧玫瑰的白纱新娘.jpg",
+          "华丽欧式长廊中的蕾丝婚纱新娘.jpg"
+        ],
+        "displayTitle": "金色晨光里的白纱花语",
+        "confidence": 0.9,
+        "reasoning": "画面以身着白色蕾丝婚纱、手捧玫瑰的新娘为主体，欧式拱顶长廊、水晶吊灯与柔和逆光共同营造浪漫梦幻的氛围。人物呈写实唯美风格，无明确作品或特定人物身份依据，符合人像下的氛围感分类。"
+      }
+    },
+    "wallpaper/desktop/插画/人像/微信图片_20261223171855_4803_71.png": {
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "微信图片_20261223171855_4803_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 11991268,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "奇幻插画",
+          "精灵少女",
+          "琉璃羽翼",
+          "星空云海",
+          "唯美梦幻"
+        ],
+        "description": "暮色染亮无垠云海，蓝发少女轻展琉璃羽翼，星辉流转于华美裙裾之间。",
+        "filenameSuggestions": [
+          "璀璨云海中的蓝发精灵少女.jpg",
+          "暮光下身着华裙的晶翼少女.jpg"
+        ],
+        "displayTitle": "星河云海间的琉璃羽梦",
+        "confidence": 0.9,
+        "reasoning": "画面以深蓝长发、身着华丽长裙的少女为主体，晶莹羽翼、雕花立柱与星空云海共同营造西式奇幻氛围。整体呈现精细的数字绘画质感，未见足以确认具体游戏、动漫作品或角色身份的标识，归入插画下的人像分类最为贴切。"
+      }
+    },
+    "wallpaper/desktop/风景/建筑/微信图片_20261223171902_4804_71.png": {
+      "category": "风景",
+      "subcategory": "建筑",
+      "filename": "微信图片_20261223171902_4804_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 11778966,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "风景",
+        "subcategory": "建筑",
+        "primary": "desktop",
+        "secondary": "风景",
+        "third": "建筑",
+        "keywords": [
+          "梦幻建筑",
+          "湖畔城堡",
+          "云海",
+          "风景插画"
+        ],
+        "description": "宏伟城堡静立湖心，云海、群山与霞光交织成一幅梦幻壮丽的建筑风景。",
+        "filenameSuggestions": [
+          "云海湖畔的梦幻白色城堡.jpg",
+          "群山倒映中的童话城堡.jpg"
+        ],
+        "displayTitle": "云海之间的梦幻城堡",
+        "confidence": 0.9,
+        "reasoning": "画面主体是湖心城堡及其周围的山水、村落与云层，属于具有明确建筑主体的风景场景；未出现可确认的影视或游戏标识，因此归入风景-建筑。"
+      }
+    },
+    "wallpaper/desktop/插画/场景/微信图片_20261223171907_4805_71.png": {
+      "category": "插画",
+      "subcategory": "场景",
+      "filename": "微信图片_20261223171907_4805_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 9762114,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "场景",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "场景",
+        "keywords": [
+          "数字插画",
+          "奇幻场景",
+          "哥特建筑",
+          "雪峰云海",
+          "暮色氛围"
+        ],
+        "description": "暮色映照无垠云海，雪峰之上矗立倒悬古堡，孤独身影凝望天际。",
+        "filenameSuggestions": [
+          "奇幻古堡悬于雪峰云海之上.jpg",
+          "暮色云海中的雪峰孤影奇境.jpg"
+        ],
+        "displayTitle": "暮色云海悬城之境",
+        "confidence": 0.9,
+        "reasoning": "画面为数字绘制的奇幻场景，主体是倒悬哥特建筑、雪峰云海与暮色天空，未见可确认的影视或游戏IP，因此归入插画-场景。"
+      }
+    },
+    "wallpaper/desktop/人像/魅力/微信图片_20261223171911_4806_71.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261223171911_4806_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 4856895,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "时尚写真",
+          "极简人像",
+          "米色长裙",
+          "优雅气质",
+          "白色背景"
+        ],
+        "description": "素白背景下，女子身着米色长裙，手持饮品微微俯身，尽显优雅与从容。",
+        "filenameSuggestions": [
+          "米色开衩长裙女子俯身写真.jpg",
+          "白色背景下手持饮品的时尚女子.jpg"
+        ],
+        "displayTitle": "素白光影里的优雅倩影",
+        "confidence": 0.9,
+        "reasoning": "画面为写实棚拍人像，女子身着修身开衩长裙，搭配黑色链条包与细高跟鞋，横向构图保留大面积留白，突出优雅身姿与时尚魅力。无明确明星身份或影视作品依据，适合归入人像下的魅力分类。"
+      }
+    },
+    "wallpaper/desktop/人像/清新/微信图片_20261223171917_4808_71.png": {
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "微信图片_20261223171917_4808_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 10058791,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新人像",
+          "黑色长发",
+          "双手比心",
+          "俏皮眨眼",
+          "近景特写"
+        ],
+        "description": "黑发女生轻眨双眼，指尖勾勒爱心，粉嫩唇色映出俏皮甜美的气息。",
+        "filenameSuggestions": [
+          "俏皮黑长发女生眨眼比心.jpg",
+          "清甜长发女生嘟嘴比心特写.jpg"
+        ],
+        "displayTitle": "指尖藏着温柔心意",
+        "confidence": 0.9,
+        "reasoning": "画面采用写实人像摄影风格，灰色纯色背景衬托居中的面部特写，双手比心、单眼眨动与嘟嘴表情呈现清甜俏皮的气质，符合人像下的清新分类。"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/微信图片_20261223171924_4809_71.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261223171924_4809_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 12132627,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "透明雨伞",
+          "古巷雨景",
+          "逆光暖阳",
+          "白裙少女"
+        ],
+        "description": "暖阳穿透细雨与透明伞，白裙少女低眉静立，古巷石板泛起粼粼金光。",
+        "filenameSuggestions": [
+          "暖阳下撑透明伞的白裙少女.jpg",
+          "雨中古巷低眉的长发少女.jpg"
+        ],
+        "displayTitle": "暮雨微光落在旧巷",
+        "confidence": 0.9,
+        "reasoning": "画面以撑透明雨伞的长发白裙少女为主体，古朴木屋、灯笼与湿润石板路构成纵深背景。暖色逆光勾勒发丝与雨滴，营造温柔朦胧的写实人像氛围，符合人像下的氛围感分类。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/微信图片_20261223171932_4810_71.png": {
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "微信图片_20261223171932_4810_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 11934103,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "古典华服",
+          "银饰冠冕",
+          "宫殿光影"
+        ],
+        "description": "华冠银饰映照白衣身影，古朴殿宇与天光交织出神秘典雅的东方气韵。",
+        "filenameSuggestions": [
+          "白衣华冠女子立于鎏金殿堂.jpg",
+          "银饰古风美人沐浴殿顶天光.jpg"
+        ],
+        "displayTitle": "鎏金殿宇中的白衣佳人",
+        "confidence": 0.9,
+        "reasoning": "画面主体为佩戴华丽冠饰与银饰的女性人像，背景是具有东方古典装饰的殿宇，整体呈现国风写真与古典美学特征，归入人像—国风最为贴切。"
+      }
+    },
+    "wallpaper/desktop/人像/清新/微信图片_20261223171937_4811_71.png": {
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "微信图片_20261223171937_4811_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 9783677,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新人像",
+          "粉色卫衣",
+          "短卷发",
+          "甜美写真",
+          "温馨卧室"
+        ],
+        "description": "粉衣少女轻握双手，柔软卷发映着清澈眼眸，满室粉嫩温馨如梦。",
+        "filenameSuggestions": [
+          "粉色卫衣短卷发少女卧室写真.jpg",
+          "温馨卧室里双手握拳的短发少女.jpg"
+        ],
+        "displayTitle": "粉色柔光里的甜美心事",
+        "confidence": 0.9,
+        "reasoning": "画面以居中的短卷发少女为主体，身穿粉色连帽卫衣，背景可见浅粉床品与毛绒玩偶。柔和的光线、低饱和粉色调及俏皮姿态呈现清新甜美的人像写真风格，符合人像下的清新分类。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/微信图片_20261223171943_4812_71.png": {
+      "category": "人像",
+      "subcategory": "国风",
+      "filename": "微信图片_20261223171943_4812_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 11270828,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "国风",
+        "keywords": [
+          "国风人像",
+          "白衣少女",
+          "环形彩幡",
+          "转经筒",
+          "古典唯美"
+        ],
+        "description": "层层彩幡在蓝天下如花绽放，白衣少女低眉静立，眉眼间尽是温柔与虔静。",
+        "filenameSuggestions": [
+          "彩幡下手持转经筒的白衣少女.jpg",
+          "绚丽彩幡下低眉的古风女子.jpg"
+        ],
+        "displayTitle": "云锦流光白衣如梦",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿白色刺绣传统服饰的女子为主体，精致发饰与手持转经筒呈现古典韵味。红蓝白彩幡构成放射状对称背景，整体具有浓郁的国风人像美学特征，无明确影视、游戏或特定人物身份依据。"
+      }
+    },
+    "wallpaper/desktop/人像/魅力/微信图片_20261223171949_4813_71.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261223171949_4813_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 9936734,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "魅力人像",
+          "黑色睡裙",
+          "窗边光影",
+          "长发女子",
+          "暖调写真"
+        ],
+        "description": "阳光穿过蕾丝窗帘，斑驳光影轻落肩头，长发女子静坐于温柔暮色中。",
+        "filenameSuggestions": [
+          "黑色蕾丝睡裙女子窗边静坐.jpg",
+          "暖阳下长发女子床边回眸.jpg"
+        ],
+        "displayTitle": "一帘柔光映入眉眼",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿黑色蕾丝睡裙的长发女子为主体，结合卧室环境、窗帘透光与柔和暖调，呈现细腻而富有女性魅力的写实写真风格，符合人像下的魅力分类。"
+      }
+    },
+    "wallpaper/desktop/人像/魅力/微信图片_20261223171954_4814_71.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261223171954_4814_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 10751955,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "魅力人像",
+          "浅绿碎花裙",
+          "优雅盘发",
+          "木格窗",
+          "柔光写真"
+        ],
+        "description": "浅绿碎花裙映衬温婉眉眼，木格窗前柔光流转，浅笑间尽显优雅风韵。",
+        "filenameSuggestions": [
+          "浅绿碎花裙盘发女子倚坐窗前.jpg",
+          "木格窗前温婉微笑的长裙女子.jpg"
+        ],
+        "displayTitle": "浅绿花影映温柔眉眼",
+        "confidence": 0.9,
+        "reasoning": "画面以写实风格的女性半身写真为主体，浅绿色低领碎花裙、精致盘发与珍珠饰品凸显成熟优雅的魅力。木格窗与素雅软垫营造温馨室内氛围，人物服饰为现代连衣裙，并无明确传统服饰或特定人物身份依据，适合归入人像下的魅力分类。"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/微信图片_20261223172000_4815_71.png": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "微信图片_20261223172000_4815_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 10802245,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "银发少女",
+          "冰雪山谷",
+          "唯美幻想"
+        ],
+        "description": "银发少女伫立于雪山冰原之间，漫天雪花映衬出清冷唯美的幻想氛围。",
+        "filenameSuggestions": [
+          "银发少女置身雪山冰原.jpg",
+          "白发少女飘落雪花之中.jpg"
+        ],
+        "displayTitle": "银发少女与冰雪之境",
+        "confidence": 0.9,
+        "reasoning": "画面为二次元绘画风格，主体是无法确认具体身份的银发女性，背景为冰雪山谷与飘落雪花；现有目录中“动漫-二次元”最符合视觉特征。"
+      }
+    },
+    "wallpaper/desktop/插画/国风/微信图片_20261223172005_4816_71.png": {
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "微信图片_20261223172005_4816_71.png",
+      "createdAt": "2026-12-23T09:36:19.695Z",
+      "cdnTag": "v1.5.74",
+      "size": 10080193,
+      "format": "png",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "水墨武侠",
+          "银发女侠",
+          "青色剑光",
+          "黑白泼墨"
+        ],
+        "description": "银发随风轻扬，黑衣女侠执剑而立，一抹青芒划破苍茫墨色。",
+        "filenameSuggestions": [
+          "水墨画境中的银发持剑女侠.jpg",
+          "青色剑光下的黑衣白发剑客.jpg"
+        ],
+        "displayTitle": "墨染霜华一剑青冥",
+        "confidence": 0.9,
+        "reasoning": "画面以银发黑衣持剑女子为主体，融合古风服饰、青色剑光与大面积黑白泼墨，人物居左，右侧墨迹纵横延展，具有鲜明的东方武侠插画美感。未见足以确认具体游戏或动漫角色的标志性特征，归入插画下的国风分类。"
       }
     }
   }

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-23 10:54:55",
-  "cdnTag": "v1.5.69",
+  "lastUpdated": "2026-12-23 10:46:54",
+  "cdnTag": "v1.5.74",
   "series": {
     "desktop": {
-      "count": 1481,
+      "count": 1499,
       "categories": [
         "插画",
         "动漫",
@@ -56,13 +56,23 @@
     }
   },
   "total": {
-    "desktop": 1481,
+    "desktop": 1499,
     "mobile": 982,
     "avatar": 658,
     "video": 73,
     "bing": 2765
   },
   "releases": [
+    {
+      "tag": "v1.5.74",
+      "date": "2026-12-23",
+      "added": {
+        "desktop": 18,
+        "mobile": 0,
+        "avatar": 0
+      },
+      "publisher": "IT-NuanxinPro"
+    },
     {
       "tag": "v1.5.73",
       "resourceTag": "v0.0.0-schedule-b8b97739-2c0a-4599-b001-0d0b7494f8ee",
