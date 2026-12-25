@@ -1,6 +1,6 @@
 {
-  "lastUpdated": 1798153159,
-  "cdnTag": "v1.5.74",
+  "lastUpdated": "2026-12-25 08:07:42",
+  "cdnTag": "v1.5.77",
   "series": {
     "desktop": {
       "count": 1499,
@@ -20,7 +20,7 @@
       ]
     },
     "mobile": {
-      "count": 982,
+      "count": 995,
       "categories": [
         "人像",
         "插画",
@@ -57,12 +57,22 @@
   },
   "total": {
     "desktop": 1499,
-    "mobile": 982,
+    "mobile": 995,
     "avatar": 658,
     "video": 73,
     "bing": 2767
   },
   "releases": [
+    {
+      "tag": "v1.5.77",
+      "date": "2026-12-25",
+      "added": {
+        "desktop": 0,
+        "mobile": 13,
+        "avatar": 0
+      },
+      "publisher": "IT-NuanxinPro"
+    },
     {
       "tag": "v1.5.76",
       "date": "2026-12-25",

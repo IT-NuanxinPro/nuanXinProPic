@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "mobile",
-  "lastUpdated": "2026-12-23 10:46:54",
-  "count": 982,
+  "lastUpdated": "2026-12-25 08:07:42",
+  "count": 995,
   "images": {
     "wallpaper/mobile/IP形象/乌萨奇/乌萨奇&小八&小熊_睡衣裹被贴贴.png": {
       "category": "IP形象",
@@ -32310,6 +32310,512 @@
         "displayTitle": "紫罗兰色的午后微光",
         "confidence": 0.9,
         "reasoning": "角色具有雷电将军标志性的紫色长辫、紫色眼瞳、眼下泪痣及金边紫花发饰。虽然服饰经过同人化改编，但角色辨识度较高，优先归入游戏下的原神分类。"
+      }
+    },
+    "wallpaper/mobile/动漫/二次元/image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg": {
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._10.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 308417,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2560,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "银发少女",
+          "金色眼眸",
+          "治愈系",
+          "日系插画"
+        ],
+        "description": "晴空映衬着银发少女，怀抱柔软的枕头，琥珀色眼眸里藏着淡淡的心事。",
+        "filenameSuggestions": [
+          "暖阳下抱着枕头的银发少女.jpg",
+          "蓝天白云下的金瞳双马尾少女.jpg"
+        ],
+        "displayTitle": "晴空下藏起的小心事",
+        "confidence": 0.9,
+        "reasoning": "画面以银灰色长发、金色眼眸的动漫少女为主体，采用日系二次元画风，柔和逆光与细腻的面部表情营造出温馨氛围。缺乏足以确认具体作品或角色身份的标志性元素，因此归入动漫下的二次元分类。"
+      }
+    },
+    "wallpaper/mobile/插画/风景/image_一眼心动的壁纸#壁纸#手机墙纸#..._5.jpg": {
+      "category": "插画",
+      "subcategory": "风景",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._5.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 443715,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2560,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "插画",
+        "subcategory": "风景",
+        "primary": "mobile",
+        "secondary": "插画",
+        "third": "风景",
+        "keywords": [
+          "七彩云霞",
+          "梦幻感",
+          "天空插画",
+          "柔光",
+          "治愈系"
+        ],
+        "description": "柔和日光穿透层叠云海，粉金与浅蓝交织，晕染出如梦似幻的天空。",
+        "filenameSuggestions": [
+          "梦幻七彩云霞中的明亮太阳.jpg",
+          "蓝灰色天空下的斑斓云海.jpg"
+        ],
+        "displayTitle": "流光溢彩的云端幻梦",
+        "confidence": 0.9,
+        "reasoning": "画面以天空、层叠云霞和明亮的太阳为主体，云层呈现绚丽的虹彩与细腻的绘画质感，具有鲜明的梦幻风景插画特征，因此归入插画下的风景分类。"
+      }
+    },
+    "wallpaper/mobile/动漫/海绵宝宝/image_一眼心动的壁纸#壁纸#手机墙纸#..._6.jpg": {
+      "category": "动漫",
+      "subcategory": "海绵宝宝",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._6.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 728841,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2604,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "海绵宝宝",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "海绵宝宝",
+        "keywords": [
+          "海绵宝宝",
+          "比奇堡",
+          "派大星",
+          "美式卡通",
+          "角色全家福"
+        ],
+        "description": "薄荷绿的海底世界里，海绵宝宝与比奇堡居民齐聚，洋溢着童趣与欢乐。",
+        "filenameSuggestions": [
+          "缤纷海底世界海绵宝宝全家福.jpg",
+          "欢乐比奇堡经典角色大集合.jpg"
+        ],
+        "displayTitle": "比奇堡的海底欢乐盛会",
+        "confidence": 0.9,
+        "reasoning": "画面可清晰辨认海绵宝宝、派大星、蟹老板、章鱼哥等经典动画角色，底部还有比奇堡欢迎标牌。整体采用原作美式卡通画风，属于动画角色群像，精准匹配动漫下的海绵宝宝分类。"
+      }
+    },
+    "wallpaper/mobile/人像/插画/image_一眼心动的壁纸#壁纸#手机墙纸#..._7.jpg": {
+      "category": "人像",
+      "subcategory": "插画",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._7.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 447630,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2520,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "插画",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "插画",
+        "keywords": [
+          "半写实插画",
+          "粉蓝挑染",
+          "清新少女",
+          "逆光人像",
+          "柔美光影"
+        ],
+        "description": "暖阳洒落在粉蓝交织的卷发间，少女披着柔软外套，眉眼清澈而温柔。",
+        "filenameSuggestions": [
+          "阳光下粉蓝挑染卷发少女.jpg",
+          "身披粉灰外套的清新少女.jpg"
+        ],
+        "displayTitle": "晴光轻吻粉蓝色发梢",
+        "confidence": 0.9,
+        "reasoning": "画面以卷发少女半身人像为主体，粉蓝挑染发丝与粉灰外套相互呼应，五官精致且具有明显的半写实数字绘画质感。背景虚化，逆光柔和，未发现可确认的特定作品或角色标识，因此归入人像下的插画分类。"
+      }
+    },
+    "wallpaper/mobile/风景/花卉/image_一眼心动的壁纸#壁纸#手机墙纸#..._15.jpg": {
+      "category": "风景",
+      "subcategory": "花卉",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._15.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 546487,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2564,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "花卉",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "花卉",
+        "keywords": [
+          "粉色花卉",
+          "玻璃雨滴",
+          "朦胧美学",
+          "清新治愈",
+          "氛围感"
+        ],
+        "description": "晶莹雨珠缀满玻璃，粉色繁花在朦胧光影中静静绽放，温柔而浪漫。",
+        "filenameSuggestions": [
+          "雨滴玻璃后的粉色重瓣花朵.jpg",
+          "朦胧雨幕中盛开的粉色繁花.jpg"
+        ],
+        "displayTitle": "一窗细雨半帘粉花",
+        "confidence": 0.9,
+        "reasoning": "画面以粉色重瓣花朵为视觉主体，前景布满晶莹水珠，背景为虚化的深绿色枝叶，呈现清新浪漫的自然花卉摄影美感，符合风景下的花卉分类。"
+      }
+    },
+    "wallpaper/mobile/人像/清新/02-雪景冷蓝.png": {
+      "category": "人像",
+      "subcategory": "清新",
+      "filename": "02-雪景冷蓝.png",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 2630583,
+      "format": "png",
+      "resolution": {
+        "width": 1088,
+        "height": 1920,
+        "label": "超清",
+        "type": "primary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "清新",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "清新",
+        "keywords": [
+          "清新",
+          "自然光",
+          "长卷发",
+          "米色连衣裙",
+          "花饰"
+        ],
+        "description": "长发女孩身着米色连衣裙立于窗边，花饰与柔和日光交织出温婉清新的午后氛围。",
+        "filenameSuggestions": [
+          "窗边花饰长发少女的清新写真.jpg",
+          "米色连衣裙女孩的午后光影.jpg"
+        ],
+        "displayTitle": "窗畔花影中的温柔少女",
+        "confidence": 0.9,
+        "reasoning": "画面主体为身份不明的年轻女性，呈现长卷发、花饰、米色连衣裙与柔和自然光，整体气质清新温柔，归入人像·清新最为贴切。"
+      }
+    },
+    "wallpaper/mobile/风景/海滨/image_一眼心动的壁纸#壁纸#手机墙纸#..._24.jpg": {
+      "category": "风景",
+      "subcategory": "海滨",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._24.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 622737,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2604,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "海滨",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "海滨",
+        "keywords": [
+          "深蓝海浪",
+          "白色浪花",
+          "海洋纹理",
+          "冷色调",
+          "氛围感"
+        ],
+        "description": "深蓝海水层层涌动，银白浪花散落波间，交织出静谧而深邃的海洋韵律。",
+        "filenameSuggestions": [
+          "深蓝色海面翻涌的白色浪花.jpg",
+          "静谧深蓝海水与层叠波纹.jpg"
+        ],
+        "displayTitle": "深蓝潮汐间的碎银",
+        "confidence": 0.9,
+        "reasoning": "画面采用竖向近景构图，上方是翻涌的白色泡沫，下方是深蓝色海水与细密波纹，具有鲜明的自然海洋景观特征。现有分类中海滨最为接近，但画面未呈现海岸或沙滩，因此并非完全匹配。"
+      }
+    },
+    "wallpaper/mobile/插画/氛围感/image_一眼心动的壁纸#壁纸#手机墙纸#..._19.jpg": {
+      "category": "插画",
+      "subcategory": "氛围感",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._19.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 790505,
+      "format": "jpg",
+      "resolution": {
+        "width": 1439,
+        "height": 2538,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "插画",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "插画",
+        "third": "氛围感",
+        "keywords": [
+          "插画风",
+          "氛围感",
+          "凌乱书房",
+          "阳光",
+          "生活气息"
+        ],
+        "description": "明亮阳光洒入凌乱房间，书籍与杂物交错铺陈，呈现真实而温暖的生活气息。",
+        "filenameSuggestions": [
+          "阳光下凌乱温馨的书房.jpg",
+          "铺满书籍杂物的明亮卧室.jpg"
+        ],
+        "displayTitle": "阳光洒满的凌乱书房",
+        "confidence": 0.9,
+        "reasoning": "画面为明显的绘画插画风格，主体是阳光下堆满书籍和杂物的卧室书房场景，无具体作品或IP特征，选择插画下的氛围感分类。"
+      }
+    },
+    "wallpaper/mobile/人像/魅力/微信图片_20261224104610_4843_71.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261224104610_4843_71.png",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 1355884,
+      "format": "png",
+      "resolution": {
+        "width": 720,
+        "height": 1280,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "复古人像",
+          "黑色蕾丝",
+          "黑丝",
+          "暖调光影",
+          "优雅魅力"
+        ],
+        "description": "金色暖阳洒入复古卧室，长发女子倚墙而立，黑色蕾丝映衬优雅身姿。",
+        "filenameSuggestions": [
+          "暖阳下倚墙的黑裙长发女子.jpg",
+          "复古卧室里身穿黑色蕾丝的女子.jpg"
+        ],
+        "displayTitle": "暮光轻吻黑色蕾丝",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女子为主体，黑色蕾丝服饰、高跟鞋与倚墙姿态相互呼应，复古家具和暖色侧光营造出优雅迷人的氛围，整体符合人像下的魅力分类。"
+      }
+    },
+    "wallpaper/mobile/风景/森林/image_一眼心动的壁纸#壁纸#手机墙纸#..._8.jpg": {
+      "category": "风景",
+      "subcategory": "森林",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._8.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 853389,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2560,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "森林",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "森林",
+        "keywords": [
+          "森林",
+          "阳光光束",
+          "晨雾",
+          "自然治愈"
+        ],
+        "description": "高耸林木间洒落金色天光，晨雾与繁茂绿意交织成宁静而治愈的森林秘境。",
+        "filenameSuggestions": [
+          "阳光穿透古老森林的静谧小径.jpg",
+          "晨雾笼罩高大杉林的金色光束.jpg"
+        ],
+        "displayTitle": "林间晨光洒落成诗",
+        "confidence": 0.9,
+        "reasoning": "画面主体为高大树木、林下小径与穿透枝叶的光束，明确属于自然森林场景，因此归入风景·森林。"
+      }
+    },
+    "wallpaper/mobile/人像/明星/image_一眼心动的壁纸#壁纸#手机墙纸#..._22.jpg": {
+      "category": "人像",
+      "subcategory": "明星",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._22.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 393509,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2560,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "明星",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "明星",
+        "keywords": [
+          "周杰伦",
+          "明星肖像",
+          "专辑拼贴",
+          "音乐海报",
+          "复古质感"
+        ],
+        "description": "多张周杰伦专辑封面与肖像交织铺陈，复古光影定格音乐记忆与青春情绪。",
+        "filenameSuggestions": [
+          "周杰伦专辑海报拼贴壁纸.jpg",
+          "周杰伦光影肖像音乐海报.jpg"
+        ],
+        "displayTitle": "周杰伦光影里的青春回响",
+        "confidence": 0.9,
+        "reasoning": "画面清晰出现“周杰伦”和“Jay”字样，主体是歌手肖像及专辑海报拼贴；现有目录可归入人像-明星，但缺少周杰伦专属三级分类。"
+      }
+    },
+    "wallpaper/mobile/风景/星空/image_一眼心动的壁纸#壁纸#手机墙纸#..._23.jpg": {
+      "category": "风景",
+      "subcategory": "星空",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._23.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 286185,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2560,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "风景",
+        "subcategory": "星空",
+        "primary": "mobile",
+        "secondary": "风景",
+        "third": "星空",
+        "keywords": [
+          "梦幻星空",
+          "粉蓝色调",
+          "弯月",
+          "璀璨星河",
+          "治愈系"
+        ],
+        "description": "粉色云霞轻拥蔚蓝夜空，万千星尘汇成银河，温柔地奔向一弯新月。",
+        "filenameSuggestions": [
+          "梦幻粉蓝星河与弯月夜空.jpg",
+          "璀璨星尘流淌的粉色云海.jpg"
+        ],
+        "displayTitle": "星河赴月云梦漫漫",
+        "confidence": 0.9,
+        "reasoning": "画面以蓝色夜空、金粉色星河和右上方的弯月为核心主体，底部粉色云霞营造梦幻柔和的氛围。虽具有插画质感，但星空是最明确的视觉主题，符合风景下的星空分类。"
+      }
+    },
+    "wallpaper/mobile/动漫/IP形象/image_一眼心动的壁纸#壁纸#手机墙纸#..._20.jpg": {
+      "category": "动漫",
+      "subcategory": "IP形象",
+      "filename": "image_一眼心动的壁纸#壁纸#手机墙纸#..._20.jpg",
+      "createdAt": "2026-12-25T08:02:44.569Z",
+      "cdnTag": "v1.5.77",
+      "size": 222462,
+      "format": "jpg",
+      "resolution": {
+        "width": 1440,
+        "height": 2604,
+        "label": "2K",
+        "type": "info"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "动漫",
+        "subcategory": "IP形象",
+        "primary": "mobile",
+        "secondary": "动漫",
+        "third": "IP形象",
+        "keywords": [
+          "咱们裸熊",
+          "熊熊三兄弟",
+          "美式动画",
+          "树洞视角",
+          "治愈系"
+        ],
+        "description": "三只憨态可掬的熊围在树洞旁，好奇地向下张望，满是童趣与温暖。",
+        "filenameSuggestions": [
+          "可爱裸熊三兄弟探望树洞.jpg",
+          "森林中好奇探头的三只熊.jpg"
+        ],
+        "displayTitle": "树洞里的三份好奇",
+        "confidence": 0.9,
+        "reasoning": "棕熊、熊猫与北极熊的角色造型及组合具有《咱们裸熊》的鲜明特征。画面采用树洞内部仰视视角，呈现经典美式动画风格。现有目录暂无该作品专属分类，故归入动漫下的IP形象。"
       }
     }
   }
