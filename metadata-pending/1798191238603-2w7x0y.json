@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-25T09:33:58.603Z",
+  "source": "studio",
+  "targetRepo": {
+    "owner": "IT-NuanxinPro",
+    "repo": "nuanXinProPic",
+    "branch": "main"
+  },
+  "images": [
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/卡通/2025-05-09_36293.jpg",
+      "category": "插画",
+      "subcategory": "卡通",
+      "filename": "2025-05-09_36293.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 833255,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36293",
+        "sha256": "d5687a20b92f37844f8e04da3f1826a805f2c8ac6d881510bf7af01a5cfbc371"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "卡通",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "卡通",
+        "keywords": [
+          "卡通插画",
+          "生肖蛇",
+          "财神装扮",
+          "新春贺岁",
+          "招财纳福"
+        ],
+        "description": "红底映衬俏皮小蛇，身着财神装束，手捧福到卷轴，金元宝点缀新春喜气。",
+        "filenameSuggestions": [
+          "喜庆财神小蛇手持福到卷轴.jpg",
+          "红色背景萌趣小蛇元宝贺岁.jpg"
+        ],
+        "displayTitle": "灵蛇献瑞福满新春",
+        "confidence": 0.9,
+        "reasoning": "画面以深红色为背景，中央是身穿财神服饰的卡通小蛇，搭配福到卷轴、金元宝、铜钱和苹果，具有鲜明的新春贺岁特色。未发现可确认的特定IP标识，主体以萌趣卡通造型为主，适合归入插画下的卡通分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/人像/2025-05-09_36288.jpg",
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-05-09_36288.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 1847407,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36288",
+        "sha256": "6ff1d5eba643deb2d0c7cc3b821b17413cd058ef7d571f01b7f6b3d4676c8bd9"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "唯美人像插画",
+          "长发少女",
+          "蓝天白云",
+          "闭眼微笑",
+          "清新治愈"
+        ],
+        "description": "蓝天白云下，少女迎风闭眸浅笑，柔和的阳光轻抚飘逸的长发。",
+        "filenameSuggestions": [
+          "蓝天白云下闭眼微笑的长发少女.jpg",
+          "清风中长发飘扬的白衣少女.jpg"
+        ],
+        "displayTitle": "清风拂过云端的微笑",
+        "confidence": 0.9,
+        "reasoning": "画面以白衣长发少女为主体，五官精致柔美，光影细腻，具有明显的半写实数字绘画特征。蓝天白云衬托出清新治愈的氛围，未见可确认的动漫或游戏角色标识，适合归入插画下的人像分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/二次元/2025-05-08_36203.jpg",
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-05-08_36203.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 2337057,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36203",
+        "sha256": "5ec724ebd2ef078d0cad4fcaf0d62958edb15e0b85ab982a4821735f1faa00a1"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "黑发少女",
+          "黑猫",
+          "雨中撑伞",
+          "治愈系"
+        ],
+        "description": "朦胧雨幕中，黑发少女撑伞蹲下，向小黑猫伸出手，水光映照着温柔的相遇。",
+        "filenameSuggestions": [
+          "雨中撑伞的黑发少女与黑猫.jpg",
+          "林间雨幕下蹲身逗猫的少女.jpg"
+        ],
+        "displayTitle": "细雨伞下的温柔邂逅",
+        "confidence": 0.9,
+        "reasoning": "画面采用日系二次元绘画风格，身穿水手服的黑发少女撑伞与黑猫互动，蓝灰色雨幕与林间逆光营造静谧治愈的氛围。缺乏明确的特定动漫作品或角色识别特征，因此归入动漫下的二次元。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/人像/2025-05-08_36943.jpg",
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-05-08_36943.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 1167939,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36943",
+        "sha256": "9a3c16cac6b8135de22fb0fd8fe52923b7b4877bc92b55ff2e48fe4a7567f6f6"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "奇幻插画",
+          "银发少女",
+          "悬浮利刃",
+          "紫红光影",
+          "学院风"
+        ],
+        "description": "暖阳穿过窗棂，银发少女浅笑凝眸，绯紫幻刃在身侧流转飞舞。",
+        "filenameSuggestions": [
+          "银发红瞳少女与悬浮幻刃.jpg",
+          "窗前粉紫光刃环绕的少女.jpg"
+        ],
+        "displayTitle": "绯色幻刃与银发之梦",
+        "confidence": 0.9,
+        "reasoning": "画面以银发红瞳少女为视觉中心，搭配学院风服饰、悬浮菱形利刃与绚丽魔法光效，呈现精细的奇幻厚涂插画风格。虽具有游戏原画质感，但缺乏足以确认具体游戏及角色身份的标志性依据，因此归入插画下的人像分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/剑来/2025-05-07_36947.jpg",
+      "category": "动漫",
+      "subcategory": "剑来",
+      "filename": "2025-05-07_36947.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 4921042,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36947",
+        "sha256": "12971e413ab5f9cbab2db4225d59382d327356aec29389d4535e0cbbdd757dc3"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "剑来",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "剑来",
+        "keywords": [
+          "剑来",
+          "国风动漫",
+          "水墨山水",
+          "持剑侠客",
+          "仙侠"
+        ],
+        "description": "云雾缭绕青山隐现，两道侠影相映，剑锋未出已见江湖意气。",
+        "filenameSuggestions": [
+          "水墨群山下的剑来双人侠影.jpg",
+          "云雾山峦间的古风持剑少年.jpg"
+        ],
+        "displayTitle": "一剑凌云山水相逢",
+        "confidence": 0.9,
+        "reasoning": "画面采用三维国漫人物与传统水墨山水相结合的表现形式，左侧人物的束发、朴素衣衫及肩部草绳，右侧人物的黑衣持剑造型，与《剑来》中陈平安和宁姚的角色形象相符，优先归入动漫下的剑来分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/二次元/2025-05-06_36963.jpg",
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-05-06_36963.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 3252951,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36963",
+        "sha256": "b98affb03865346579cf49706d240063d9c1b4d62da830a1976459e64cd48010"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "银发少女",
+          "梦幻星海",
+          "粉蓝流光",
+          "唯美治愈"
+        ],
+        "description": "银发少女静立于星辉映照的海面，掌心微光化作漫天粉蓝色的梦。",
+        "filenameSuggestions": [
+          "梦幻银发少女海面捧光.jpg",
+          "星空下白裙少女与粉色流光.jpg"
+        ],
+        "displayTitle": "星海流光落入掌心",
+        "confidence": 0.9,
+        "reasoning": "画面以银白长发、身着白裙的动漫少女为主体，搭配星空、粼粼海面与飘逸的粉蓝流光，呈现唯美梦幻的二次元绘画风格。未见足以确认具体动漫作品或游戏角色的标志性特征，因此归入动漫下的二次元分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/国风/2025-05-06_36416.jpg",
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-05-06_36416.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 6125314,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36416",
+        "sha256": "e2b1a36e4598ec78a3771a3828727d02f7865c3a15127fe1974a17b39fbccbe8"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "古装双姝",
+          "仙侠幻想",
+          "飘逸霓裳",
+          "梦幻光影"
+        ],
+        "description": "红白霓裳与玄色长裙交织，双姝于幽紫流光中相依，花瓣随风翩跹。",
+        "filenameSuggestions": [
+          "唯美国风双姝长袖共舞.jpg",
+          "梦幻紫光下的古装双美人.jpg"
+        ],
+        "displayTitle": "霓裳共舞一缕红尘",
+        "confidence": 0.9,
+        "reasoning": "画面以两位古装女子为主体，宽袖长裙、精致发饰与飘逸丝带具有鲜明的东方古典美学特征，结合蓝紫幻境与细腻绘画光影，符合国风幻想插画风格。缺乏明确的作品或游戏角色识别依据，故归入插画下的国风分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/卡通/2025-05-06_36902.jpg",
+      "category": "插画",
+      "subcategory": "卡通",
+      "filename": "2025-05-06_36902.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 1525771,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36902",
+        "sha256": "7d4774da1d18f8e227b129e2e8dba71362b081c7400edbd294314c77106e8f8a"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "卡通",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "卡通",
+        "keywords": [
+          "卡通插画",
+          "烟花夜景",
+          "可爱小狗",
+          "浪漫治愈",
+          "梦幻紫色"
+        ],
+        "description": "两只可爱的小狗相伴坐在草丛间，绚烂烟火点亮梦幻的紫色夜空。",
+        "filenameSuggestions": [
+          "浪漫夜空下看烟花的两只小狗.jpg",
+          "紫色暮光中相伴赏烟火的小狗.jpg"
+        ],
+        "displayTitle": "烟火星河与你共赏",
+        "confidence": 0.9,
+        "reasoning": "画面采用梦幻渐变色彩与卡通绘画手法，以两只圆润可爱的小狗为主体，搭配绚烂烟花、树木剪影和飘落的花瓣，营造浪漫治愈的氛围。未见足以确认具体IP身份的标志性特征，适合归入插画下的卡通分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/影视/疯狂动物城/2025-05-05_37122.jpg",
+      "category": "影视",
+      "subcategory": "疯狂动物城",
+      "filename": "2025-05-05_37122.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 4466516,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "37122",
+        "sha256": "6a6caf906836e035828c3a04d3f14c3fd7a1c3392204683317899e8637113847"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "影视",
+        "subcategory": "疯狂动物城",
+        "primary": "desktop",
+        "secondary": "影视",
+        "third": "疯狂动物城",
+        "keywords": [
+          "冰雪奇缘",
+          "艾莎",
+          "水灵马",
+          "梦幻插画",
+          "冰雪城堡"
+        ],
+        "description": "艾莎身披轻盈白纱，骑着晶莹水灵马踏浪而行，冰晶与星辉交织成梦。",
+        "filenameSuggestions": [
+          "白裙艾莎骑乘蓝色水灵马.jpg",
+          "梦幻冰晶城堡前的艾莎与水马.jpg"
+        ],
+        "displayTitle": "冰雪女王踏浪逐星光",
+        "confidence": 0.9,
+        "reasoning": "金色长发、冰晶白裙、透明蓝色水灵马及环绕的菱形晶石，均指向《冰雪奇缘2》的艾莎与诺克。画面采用蓝紫色梦幻插画风格，背景铺展冰晶城堡与飞溅水浪。现有影视目录缺少该作品及通用分类，暂选同属迪士尼动画电影的现有路径作为近似归档，并非认定画面属于《疯狂动物城》。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/游戏/英雄联盟/2025-05-05_36476.jpg",
+      "category": "游戏",
+      "subcategory": "英雄联盟",
+      "filename": "2025-05-05_36476.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 5617016,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36476",
+        "sha256": "bec4b9be0612bad90fc77400f8f01798f3ef90d2e22e8104c378ba6542edb014"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "游戏",
+        "subcategory": "英雄联盟",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "third": "英雄联盟",
+        "keywords": [
+          "英雄联盟",
+          "赫卡里姆",
+          "北极星神",
+          "冰雪奇幻",
+          "游戏原画"
+        ],
+        "description": "蓝紫星辉流转于冰雪之间，重甲人马横执长戟，凛冽锋芒划破寒夜。",
+        "filenameSuggestions": [
+          "蓝紫星辉下的人马挥舞长戟.jpg",
+          "冰雪战场上的赫卡里姆.jpg"
+        ],
+        "displayTitle": "凛冬星辉破晓之刃",
+        "confidence": 0.9,
+        "reasoning": "画面中的人马造型、尖角头盔、白色毛领重甲及蓝紫星辉长戟，符合《英雄联盟》赫卡里姆北极星神系列皮肤的视觉特征，因此归入游戏下的英雄联盟分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/二次元/2025-05-05_37006.jpg",
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-05-05_37006.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 2847950,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "37006",
+        "sha256": "62b36f4bd52a67c9199e9002de568990bcb6c0b4c8b87811d6db359c9676c1d1"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "银发少女",
+          "蓝紫蝴蝶",
+          "梦幻光影",
+          "面部特写"
+        ],
+        "description": "柔光掠过银白发丝，蓝紫蝴蝶翩然飞舞，清澈眼眸映着静谧梦境。",
+        "filenameSuggestions": [
+          "蓝紫蝴蝶环绕银发少女.jpg",
+          "柔光下紫眸少女与翩飞蓝蝶.jpg"
+        ],
+        "displayTitle": "蝶影轻落紫眸之间",
+        "confidence": 0.9,
+        "reasoning": "画面采用精致的日系二次元绘画风格，以银发紫眸少女的面部特写为主体，蓝紫蝴蝶与明暗交织的光影营造梦幻氛围。未见足以确认具体动漫作品或游戏角色的标志性元素，归入动漫下的二次元分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/人像/2025-05-04_37224.jpg",
+      "category": "插画",
+      "subcategory": "人像",
+      "filename": "2025-05-04_37224.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 1434127,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "37224",
+        "sha256": "3191fad67e99c41673c4eb438bf5d7991193d48c8a46acbb9a33e538c1183d5b"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "人像",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "人像",
+        "keywords": [
+          "半写实插画",
+          "蓝眸少女",
+          "黑色露肩装",
+          "清冷气质",
+          "蓝色光影"
+        ],
+        "description": "黑发轻挽，蓝眸含光，纤指轻抵下颌，深蓝剪影映衬出清冷柔美的气质。",
+        "filenameSuggestions": [
+          "蓝色光影下的黑衣盘发少女.jpg",
+          "清冷蓝眸少女抬手轻抚脸颊.jpg"
+        ],
+        "displayTitle": "蓝影轻落眉眼间",
+        "confidence": 0.9,
+        "reasoning": "画面以黑发蓝眸的女性半身肖像为主体，五官精致，肌肤与发丝呈现细腻的半写实数字绘画质感，背景以蓝白光影和人物投影构成。未见可明确识别的动漫、游戏或影视角色特征，适合归入插画下的人像分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/游戏/英雄联盟/2025-05-04_37056.jpg",
+      "category": "游戏",
+      "subcategory": "英雄联盟",
+      "filename": "2025-05-04_37056.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 2278782,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "37056",
+        "sha256": "48183d0864eda02c1e3313e678910296d73eeecb4d114e037be17f049aa148c5"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "游戏",
+        "subcategory": "英雄联盟",
+        "primary": "desktop",
+        "secondary": "游戏",
+        "third": "英雄联盟",
+        "keywords": [
+          "英雄联盟",
+          "双城之战",
+          "艾克与爆爆",
+          "唯美插画",
+          "月夜灯火"
+        ],
+        "description": "弦月高悬，紫色灯笼轻映夜空，两人并肩静赏远方璀璨的万家灯火。",
+        "filenameSuggestions": [
+          "朦胧月色下的艾克与爆爆.jpg",
+          "绚烂灯火中并肩看夜景的两人.jpg"
+        ],
+        "displayTitle": "月色温柔万家灯火",
+        "confidence": 0.9,
+        "reasoning": "蓝色短发少女与白发深肤色少年并肩而坐，结合服饰造型、奇幻工业城市及灯笼装饰，符合《英雄联盟：双城之战》中爆爆与艾克的形象及场景特征，归入现有英雄联盟分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/动漫/二次元/2025-05-04_37171.jpg",
+      "category": "动漫",
+      "subcategory": "二次元",
+      "filename": "2025-05-04_37171.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 3101183,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "37171",
+        "sha256": "57725fba0930401994dacb3d856aaaf5f7c55a4e68c539d492fcef472dd36405"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "动漫",
+        "subcategory": "二次元",
+        "primary": "desktop",
+        "secondary": "动漫",
+        "third": "二次元",
+        "keywords": [
+          "二次元",
+          "白发少女",
+          "白龙",
+          "日式幻想",
+          "紫月夜景"
+        ],
+        "description": "紫月映照幽暗山林，银发少女横刀凝望，白龙携绯色灵焰盘旋身后。",
+        "filenameSuggestions": [
+          "紫月下的白发持刀少女.jpg",
+          "幽夜白龙环绕银发剑士.jpg"
+        ],
+        "displayTitle": "紫月流光与白龙剑影",
+        "confidence": 0.9,
+        "reasoning": "画面以银发角饰少女与发光白龙为主体，搭配武士刀、紫色圆月和绯红流焰，呈现鲜明的日式幻想二次元画风。缺乏足以确认具体动漫或游戏角色身份的视觉依据，因此归入动漫下的二次元分类。"
+      }
+    },
+    {
+      "series": "desktop",
+      "relativePath": "wallpaper/desktop/插画/国风/2025-05-03_36294.jpg",
+      "category": "插画",
+      "subcategory": "国风",
+      "filename": "2025-05-03_36294.jpg",
+      "createdAt": "2026-12-25T09:33:58.603Z",
+      "size": 2871399,
+      "format": "jpg",
+      "localSource": {
+        "collectorId": "dd18c295a2f580fdffed97142eac880fbfeb34b6582fa62099be85b2766b41e6",
+        "batchId": "upload-20261111-231558-timeline-netbian-8b21",
+        "sourceItemId": "36294",
+        "sha256": "4d9519d89c4ff845424737522a4c6cb8f2ff64d3a6d3f4b0ae6631a260472ade"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "插画",
+        "subcategory": "国风",
+        "primary": "desktop",
+        "secondary": "插画",
+        "third": "国风",
+        "keywords": [
+          "国风插画",
+          "东方玄幻",
+          "银白神龙",
+          "仙侠人物",
+          "紫色灵光"
+        ],
+        "description": "云海翻涌，银白神龙盘旋四周，黑发仙侠衣袂翩跹，紫光流转如梦。",
+        "filenameSuggestions": [
+          "银白神龙环绕的黑发仙侠.jpg",
+          "紫光缭绕的古风仙侠回眸.jpg"
+        ],
+        "displayTitle": "云海龙吟紫气绕仙衣",
+        "confidence": 0.9,
+        "reasoning": "画面以黑发古装人物为中心，多条东方神龙环绕云海，银白色调与紫色灵光营造出浓郁的东方玄幻意境。整体具有鲜明的国风数字绘画特征，缺乏可确认具体动漫或游戏角色身份的视觉依据，故归入插画下的国风分类。"
+      }
+    }
+  ]
+}
