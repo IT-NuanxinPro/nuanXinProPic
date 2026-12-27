@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 359,
+  "total": 360,
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "砂岩上的雕刻",
+      "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+      "copyrightlink": "https://www.bing.com/search?q=%E4%B8%AD%E5%A4%AE%E9%82%A6%E7%93%9C%E5%BB%96%E5%B0%94%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+      "hsh": "400cd1f8fbc87b1d7af2f043e33d4b34",
+      "urlbase": "/th?id=OHR.GwaliorTemple_ZH-CN4486212672"
+    },
     {
       "date": "2026-12-27",
       "title": "冰山诞生的地方",
@@ -3234,5 +3243,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-26 21:54:22"
+  "updatedAt": "2026-12-27 22:20:44"
 }
