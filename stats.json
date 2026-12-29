@@ -1,6 +1,6 @@
 {
-  "lastUpdated": 1798509481,
-  "cdnTag": "v1.5.82",
+  "lastUpdated": "2026-12-29 09:28:30",
+  "cdnTag": "v1.5.85",
   "series": {
     "desktop": {
       "count": 1547,
@@ -13,8 +13,8 @@
         "IP形象",
         "影视",
         "萌宠",
-        "政治",
         "汽车",
+        "政治",
         "科技",
         "通用"
       ]
@@ -36,13 +36,13 @@
       ]
     },
     "avatar": {
-      "count": 658,
+      "count": 664,
       "categories": [
         "人像",
         "动漫",
         "IP形象",
-        "插画",
         "萌宠",
+        "插画",
         "表情包"
       ]
     },
@@ -58,11 +58,21 @@
   "total": {
     "desktop": 1547,
     "mobile": 995,
-    "avatar": 658,
+    "avatar": 664,
     "video": 73,
     "bing": 2771
   },
   "releases": [
+    {
+      "tag": "v1.5.85",
+      "date": "2026-12-29",
+      "added": {
+        "desktop": 0,
+        "mobile": 0,
+        "avatar": 6
+      },
+      "publisher": "aSheep-yyqx"
+    },
     {
       "tag": "v1.5.84",
       "date": "2026-12-29",
