@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-29 01:57:57",
+  "generatedAt": "2026-12-29 23:44:34",
   "total": 7,
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "云端堡垒",
+      "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%98%BF%E5%B8%83%E9%B2%81%E4%BD%90%E5%A4%A7%E5%8C%BA&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_CastleCalascio%22&FORM=HPQUIZ",
+      "hsh": "36f4a5bc1d33cc5ddc7a6bba2836fcdf",
+      "urlbase": "/th?id=OHR.CastleCalascio_ZH-CN6979266451"
+    },
     {
       "date": "2026-12-29",
       "title": "初尝巧克力山",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
       "hsh": "95a18bf83ee9afde66e22ca0c2faee8b",
       "urlbase": "/th?id=OHR.SantaStockings_ZH-CN9883648008"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "披上璀璨灯饰",
-      "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
-      "copyrightlink": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
-      "hsh": "002d168a2611083d37a3834c29ec3641",
-      "urlbase": "/th?id=OHR.EdinburghHoliday_ZH-CN6209444620"
     }
   ]
 }
