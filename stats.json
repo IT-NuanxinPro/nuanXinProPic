@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29 09:28:30",
+  "lastUpdated": 1798587878,
   "cdnTag": "v1.5.85",
   "series": {
     "desktop": {
@@ -60,9 +60,20 @@
     "mobile": 995,
     "avatar": 664,
     "video": 73,
-    "bing": 2771
+    "bing": 2772
   },
   "releases": [
+    {
+      "tag": "v1.5.86",
+      "date": "2026-12-30",
+      "added": {
+        "desktop": 0,
+        "mobile": 0,
+        "avatar": 0,
+        "bing": 1
+      },
+      "publisher": "github-actions[bot]"
+    },
     {
       "tag": "v1.5.85",
       "date": "2026-12-29",
