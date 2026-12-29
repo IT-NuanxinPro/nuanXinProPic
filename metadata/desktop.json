@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-12-28 09:38:41",
-  "count": 1529,
+  "lastUpdated": "2026-12-29 09:02:52",
+  "count": 1547,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -53416,6 +53416,688 @@
         "displayTitle": "雪落寒林蝶舞指间",
         "confidence": 0.9,
         "reasoning": "画面采用精致的三维写实幻想画风，女子身着古风白衣，搭配飘逸薄纱与金属护臂，雪林、灵蝶和飞舞的红色花瓣营造出东方仙侠意境。缺乏可明确辨认的游戏或动漫角色标识，归入插画下的国风分类最为合适。"
+      }
+    },
+    "wallpaper/desktop/人像/国风/2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735n2iyugy2zihcbj",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735n2iyugy2zihcbj",
+      "filename": "2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.jpg",
+      "category": "人像",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 3145197,
+      "sha256": "dab6e8e8c8d842e8d47b7bed7870ed1eafd47622d9c55a2e3cb9b93b26455280",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "素衣如雪水畔凝香",
+        "description": "幽静水畔，白衣女子轻执素绸，墨发如瀑，垂眸间尽显古典柔美。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风人像",
+          "白衣古装",
+          "古典发髻",
+          "水畔",
+          "清冷氛围"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/人像/国风/2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.jpg": "652b6232649b4bbb8aa2e13056c2b21c8a458f61",
+        "thumbnail/desktop/人像/国风/2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.webp": "1b5c18ac64275319a794c7023e6f0dbb6df0c8c2",
+        "preview/desktop/人像/国风/2025-04-24_36396-8e8cc60e-da3-my735n2iyugy2zihcbj.webp": "275fe5b1c6ffe009e5f354456d0a5ccb15f8bf26"
+      }
+    },
+    "wallpaper/desktop/游戏/原神/2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735n7j84y3le625vf",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735n7j84y3le625vf",
+      "filename": "2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.jpg",
+      "category": "游戏",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 2615904,
+      "sha256": "3c8dd7634a7db154637bec6ff00f3c791c575a2109eef18dfed9790ed32d7df4",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "赤焰流光蝶舞幽梦",
+        "description": "胡桃轻合双掌俏皮眨眼，金色蝶影穿梭于绯红焰光之间。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "原神",
+          "胡桃",
+          "二次元插画",
+          "火焰蝴蝶",
+          "梅花瞳"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "原神",
+      "gitBlobs": {
+        "wallpaper/desktop/游戏/原神/2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.jpg": "028e4cdbce09cb0342c23c4fce6d139391df3fb7",
+        "thumbnail/desktop/游戏/原神/2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.webp": "9d8f0f4dcedc62d3ff31acc129798e6835265062",
+        "preview/desktop/游戏/原神/2025-04-23_37220-8e8cc60e-da3-my735n7j84y3le625vf.webp": "d8732f63054e21f3544b3540e51d2d5baf612e0e"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-04-23_37553-8e8cc60e-da3-my735najmt0e957kusl.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735najmt0e957kusl",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735najmt0e957kusl",
+      "filename": "2025-04-23_37553-8e8cc60e-da3-my735najmt0e957kusl.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 5687512,
+      "sha256": "91910403c5248f54fc8436b5d6a9e6c9c228ebbef320364a5fe117cbafe1b9ca",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4235,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "displayTitle": "莲灯映梦仙山入画",
+        "description": "银发仙子轻托流光幻境，莲灯浮于云霞之间，远山如梦，金辉流转。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "银发仙子",
+          "莲花灯",
+          "东方奇幻",
+          "粉金色调"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-04-23_37553-8e8cc60e-da3-my735najmt0e957kusl.jpg": "998ba669147121ef0b7d426f51c432147d034eee",
+        "thumbnail/desktop/插画/国风/2025-04-23_37553-8e8cc60e-da3-my735najmt0e957kusl.webp": "9265592ca095d2ebb0af35d5daeb4a389e2858f4",
+        "preview/desktop/插画/国风/2025-04-23_37553-8e8cc60e-da3-my735najmt0e957kusl.webp": "aa4812f746f736574a4ab094d4067f5b26c3eaef"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-04-23_37239-8e8cc60e-da3-my735ne3utdbkmadg8.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735ne3utdbkmadg8",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735ne3utdbkmadg8",
+      "filename": "2025-04-23_37239-8e8cc60e-da3-my735ne3utdbkmadg8.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 2576732,
+      "sha256": "4ea69ae962853b41efe7875e4ac173eb040009e2ed71bfe434b774a8896a4d03",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星河映月暮色温柔",
+        "description": "璀璨星河拥抱一弯新月，少女独立花坡，遥望天际温柔的霞光。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "唯美插画",
+          "梦幻星空",
+          "弯月",
+          "少女剪影",
+          "绚丽晚霞"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-04-23_37239-8e8cc60e-da3-my735ne3utdbkmadg8.jpg": "1bce0a6e7ffd736f2d38b1253d20365f41f620cc",
+        "thumbnail/desktop/插画/场景/2025-04-23_37239-8e8cc60e-da3-my735ne3utdbkmadg8.webp": "39cf60ecdd24f2e3ea47705590dfbb4eae6835dd",
+        "preview/desktop/插画/场景/2025-04-23_37239-8e8cc60e-da3-my735ne3utdbkmadg8.webp": "9ed7ddc20e0b5782259e4d50490025684e682bc5"
+      }
+    },
+    "wallpaper/desktop/游戏/黑神话悟空/2025-04-21_36851-8e8cc60e-da3-my735nhsqfb105m43y9.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nhsqfb105m43y9",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nhsqfb105m43y9",
+      "filename": "2025-04-21_36851-8e8cc60e-da3-my735nhsqfb105m43y9.jpg",
+      "category": "游戏",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 4950013,
+      "sha256": "66fe1c3cc2ceb8d1a29893a43e0d4d9e9d88726248d0bca94c3c04878efea52b",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "玄甲披身悟空傲立暗夜",
+        "description": "幽暗光影中，悟空身披玄甲，目光凌厉，尽显孤傲不屈的英雄气魄。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "黑神话悟空",
+          "天命人",
+          "暗黑美学",
+          "写实游戏",
+          "东方神话"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "黑神话悟空",
+      "gitBlobs": {
+        "wallpaper/desktop/游戏/黑神话悟空/2025-04-21_36851-8e8cc60e-da3-my735nhsqfb105m43y9.jpg": "2644bfc317cfa5c8fabe3c640fe4c95d58633ca5",
+        "thumbnail/desktop/游戏/黑神话悟空/2025-04-21_36851-8e8cc60e-da3-my735nhsqfb105m43y9.webp": "766a3f904c37d94dd0ad6b660539e9f931974ea0",
+        "preview/desktop/游戏/黑神话悟空/2025-04-21_36851-8e8cc60e-da3-my735nhsqfb105m43y9.webp": "8ae0b60d3b8040a399e494bf242fdf2032bb7c39"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-04-21_37170-8e8cc60e-da3-my735nkkbqdejrcfexr.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nkkbqdejrcfexr",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nkkbqdejrcfexr",
+      "filename": "2025-04-21_37170-8e8cc60e-da3-my735nkkbqdejrcfexr.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 2480331,
+      "sha256": "16f84ad4266bc705a1a92ee8a0a711abb8261ed11b77448cb34724b20805a307",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "霓虹夜幕下的孤刃",
+        "description": "绯红霓虹映照未来都市，黑衣刀客独立夜幕之下，紫色锋芒划破寂静。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "赛博朋克",
+          "蒙面武士",
+          "霓虹都市",
+          "暗黑插画",
+          "未来科幻"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-04-21_37170-8e8cc60e-da3-my735nkkbqdejrcfexr.jpg": "fae83ad2d88943d77dbbef2668bbe33fd9f63671",
+        "thumbnail/desktop/插画/场景/2025-04-21_37170-8e8cc60e-da3-my735nkkbqdejrcfexr.webp": "b469ec3232029426a248fdec7068db2c3c921d78",
+        "preview/desktop/插画/场景/2025-04-21_37170-8e8cc60e-da3-my735nkkbqdejrcfexr.webp": "639666b077170cade45567f8d654891ece0a7f36"
+      }
+    },
+    "wallpaper/desktop/IP形象/通用/2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nml08ww4ib1i19x",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nml08ww4ib1i19x",
+      "filename": "2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.jpg",
+      "category": "IP形象",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 2033492,
+      "sha256": "9309b7ce4467d117fa7a5fbcb8d653f91c2e22f64f7057ca6c09b2d1a209c45e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "踏雪循光奔赴远方",
+        "description": "暖阳洒落覆雪的铁轨，背着红书包的小狗迎着微光，独自走向远方。",
+        "keywords": [
+          "帕恰狗",
+          "治愈系插画",
+          "冬日暖阳",
+          "雪地铁轨",
+          "红色背包"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "通用",
+      "gitBlobs": {
+        "wallpaper/desktop/IP形象/通用/2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.jpg": "1536dea649b3ca033f19bc2f6b166792f325ce2a",
+        "thumbnail/desktop/IP形象/通用/2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.webp": "0f0c89ccfb32224ef707886f66380a7418950ed9",
+        "preview/desktop/IP形象/通用/2025-04-21_36904-8e8cc60e-da3-my735nml08ww4ib1i19x.webp": "61044c4e7dc2addfaab2d42995229f7d97e6dc23"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nokesb6we2ipre",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nokesb6we2ipre",
+      "filename": "2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 4432044,
+      "sha256": "68b2592318e286c842669d1422e19ca4c3d30b6de63f84e5db055e8219043742",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "月照繁花霓裳翩跹",
+        "description": "弯月映照繁花，紫发少女轻倚花间，衣袂随风流转，飞鸟穿梭如梦。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "紫发少女",
+          "红花飞鸟",
+          "月夜仙境",
+          "唯美幻想"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.jpg": "89b789d9d648e8b9e8dccabf47db43514cbc4e25",
+        "thumbnail/desktop/插画/国风/2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.webp": "0a2b9454eadea150b143b68c98a1492abbcc9f70",
+        "preview/desktop/插画/国风/2025-04-20_37551-8e8cc60e-da3-my735nokesb6we2ipre.webp": "d2ee3f8909088907ea5294f86e150e044cec155a"
+      }
+    },
+    "wallpaper/desktop/汽车/2025-04-20_37229-8e8cc60e-da3-my735nrkch64hxl746c.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nrkch64hxl746c",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nrkch64hxl746c",
+      "filename": "2025-04-20_37229-8e8cc60e-da3-my735nrkch64hxl746c.jpg",
+      "category": "汽车",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 4312714,
+      "sha256": "57a1a0cee7a555dae681be4af4ad7ebda3b4dfb58791ff928b2b13c1fd565d39",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "暮色流光中的银白魅影",
+        "description": "暮色笼罩现代建筑，白色超跑静驻坡道前，暖灯映衬流畅车身。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "帕加尼",
+          "白色超跑",
+          "汽车摄影",
+          "现代建筑",
+          "冷调光影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "gitBlobs": {
+        "wallpaper/desktop/汽车/2025-04-20_37229-8e8cc60e-da3-my735nrkch64hxl746c.jpg": "8d4194ef5278b1dd831c74d6eb623ad73dcc6334",
+        "thumbnail/desktop/汽车/2025-04-20_37229-8e8cc60e-da3-my735nrkch64hxl746c.webp": "d65b1361955347445bbc8a33049616a2a6714e12",
+        "preview/desktop/汽车/2025-04-20_37229-8e8cc60e-da3-my735nrkch64hxl746c.webp": "fd68b8a229076b762edd19bd7b732c27926c22ad"
+      }
+    },
+    "wallpaper/desktop/人像/国风/2025-04-19_37548-8e8cc60e-da3-my735nufx5nzb2v1xif.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nufx5nzb2v1xif",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nufx5nzb2v1xif",
+      "filename": "2025-04-19_37548-8e8cc60e-da3-my735nufx5nzb2v1xif.jpg",
+      "category": "人像",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 5328197,
+      "sha256": "13aa43a197831481e95e4cec41f4d5070e84380342d7eb86ea7c9a16f18ea977",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "紫衣撑伞静听风吟",
+        "description": "紫衣佳人执伞低眉，金色流苏轻垂，青翠朦胧间尽显古典柔情。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风人像",
+          "紫色古装",
+          "金色额饰",
+          "油纸伞",
+          "古典美人"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/人像/国风/2025-04-19_37548-8e8cc60e-da3-my735nufx5nzb2v1xif.jpg": "e8ba4a3720f4e23ec1be7c90425f1a1738b61d83",
+        "thumbnail/desktop/人像/国风/2025-04-19_37548-8e8cc60e-da3-my735nufx5nzb2v1xif.webp": "06105e4e919c060a7ef0c62c6cb61fa66a57010f",
+        "preview/desktop/人像/国风/2025-04-19_37548-8e8cc60e-da3-my735nufx5nzb2v1xif.webp": "40902377db39726d76e695c7f936322d4a8357d0"
+      }
+    },
+    "wallpaper/desktop/风景/星空/2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nxaxxoadtxzji",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nxaxxoadtxzji",
+      "filename": "2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.jpg",
+      "category": "风景",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 3401493,
+      "sha256": "7a4bcc1865899a8c5c1d6fbd7f886168530081adb791fab8164eab48f19ceedf",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2220,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星河静落雪林人家",
+        "description": "银河垂落于静谧雪林，木屋灯火温柔，皑皑雪路通向冬夜深处。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "冬夜星空",
+          "雪林木屋",
+          "银河",
+          "暖色灯火",
+          "梦幻风光"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "星空",
+      "gitBlobs": {
+        "wallpaper/desktop/风景/星空/2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.jpg": "0baecb1b64fec63c640d64a153070723ce3de8ba",
+        "thumbnail/desktop/风景/星空/2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.webp": "994965f4b8af397d5e48e15bb5f5907497b0196d",
+        "preview/desktop/风景/星空/2025-04-19_36402-8e8cc60e-da3-my735nxaxxoadtxzji.webp": "4b55e896ceb23aed32c0af782e961e01f4f375de"
+      }
+    },
+    "wallpaper/desktop/游戏/崩坏/2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735nzu4ls7qz4dpmi",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735nzu4ls7qz4dpmi",
+      "filename": "2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.jpg",
+      "category": "游戏",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 3582910,
+      "sha256": "41aba81e74404bb62c1d8fb30e4377c27b8a7d918352b193aa930b85b7fdf57f",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4436,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "displayTitle": "流星划过你我的暮色",
+        "description": "绚丽暮霞映照少女的笑颜，流星掠过天际，定格温柔的相伴时光。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "崩坏星穹铁道",
+          "流萤",
+          "星",
+          "流星雨",
+          "二次元插画"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "崩坏",
+      "gitBlobs": {
+        "wallpaper/desktop/游戏/崩坏/2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.jpg": "7c0f946cc1cbbd06ad6f558f76c7956c8c49cf7e",
+        "thumbnail/desktop/游戏/崩坏/2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.webp": "0d31580ac6bb9da8980cc50d111612ed225c08d4",
+        "preview/desktop/游戏/崩坏/2025-04-18_37240-8e8cc60e-da3-my735nzu4ls7qz4dpmi.webp": "cb618456191bb5dfe3432477634f6fdc96c63202"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-04-18_36711-8e8cc60e-da3-my735o28ef4qm1h8qtd.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735o28ef4qm1h8qtd",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735o28ef4qm1h8qtd",
+      "filename": "2025-04-18_36711-8e8cc60e-da3-my735o28ef4qm1h8qtd.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 2263173,
+      "sha256": "bc20829a426896e6bfef299d2a335148d2c9e9e05c95a8b5934925fe22bbd595",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "银发如霜红衣映雪",
+        "description": "银发随风飞扬，红衣映衬漫天飞雪，清冷眉眼间尽显孤傲风华。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "银发女子",
+          "红衣古装",
+          "水墨风格",
+          "漫天飞雪"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-04-18_36711-8e8cc60e-da3-my735o28ef4qm1h8qtd.jpg": "7be086715d2dd7959ac7415061234638929e4710",
+        "thumbnail/desktop/插画/国风/2025-04-18_36711-8e8cc60e-da3-my735o28ef4qm1h8qtd.webp": "f42d59efbafb7c1a51a324fa628e420cab6286ae",
+        "preview/desktop/插画/国风/2025-04-18_36711-8e8cc60e-da3-my735o28ef4qm1h8qtd.webp": "1b8aa9f4a61f00ad77dc4c83c24b6ff7b9cbe3bc"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735o4j0uw4uu4jjjh",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735o4j0uw4uu4jjjh",
+      "filename": "2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 5063773,
+      "sha256": "0f59189f09324fc62dcc870a40915092739174846387051ebe6f2d53f69f579e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4000,
+        "height": 2250,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星河深处的魔法之夜",
+        "description": "星河横贯幽蓝夜幕，魔法少女静立树前，点点萤火映亮如梦草原。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "奇幻插画",
+          "璀璨星河",
+          "魔法少女",
+          "萤火草原",
+          "蓝色夜景"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.jpg": "d2c129d60f1cb73387ca1d9ff240a52bca2c4066",
+        "thumbnail/desktop/插画/场景/2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.webp": "8a4dc0aa79a4b201e96f8289d3e87d1dddd83ea4",
+        "preview/desktop/插画/场景/2025-04-18_36242-8e8cc60e-da3-my735o4j0uw4uu4jjjh.webp": "78f7432f8c25bf405ab92beb6ae19a72db243da0"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/2025-04-17_37069-8e8cc60e-da3-my735o7garozpwowrai.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735o7garozpwowrai",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735o7garozpwowrai",
+      "filename": "2025-04-17_37069-8e8cc60e-da3-my735o7garozpwowrai.jpg",
+      "category": "人像",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 5082039,
+      "sha256": "8529191215eec820234754555e5485c93a58c871283eaff88ddc37b945e2f99e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "碧海之畔轻摘弯月",
+        "description": "一袭浅蓝纱裙映衬深邃碧海，女子轻举弯月，裙摆如浪花般铺展。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "氛围感写真",
+          "蓝色纱裙",
+          "海边人像",
+          "弯月道具",
+          "梦幻唯美"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "氛围感",
+      "gitBlobs": {
+        "wallpaper/desktop/人像/氛围感/2025-04-17_37069-8e8cc60e-da3-my735o7garozpwowrai.jpg": "859c51bd46bb2c344603f8efb36a97f78fd7ba3d",
+        "thumbnail/desktop/人像/氛围感/2025-04-17_37069-8e8cc60e-da3-my735o7garozpwowrai.webp": "60ecd6bd9c1be5cffb9164584428d0efefec749d",
+        "preview/desktop/人像/氛围感/2025-04-17_37069-8e8cc60e-da3-my735o7garozpwowrai.webp": "174ee01eb92a4c19b61232da6a4a76cfc6eb462f"
+      }
+    },
+    "wallpaper/desktop/风景/湖泊/2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735oaa6ujpi4449uy",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735oaa6ujpi4449uy",
+      "filename": "2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.jpg",
+      "category": "风景",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 3602031,
+      "sha256": "6f5d68582c739c9e7dc698b88e5e85857968ace9642033d4bbe884c9660cf73c",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "暮雪轻落湖心孤岛",
+        "description": "粉紫暮色晕染静谧湖面，雪花轻落湖心小岛，教堂灯火映照朦胧远山。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "湖心岛",
+          "冬日雪景",
+          "粉紫晚霞",
+          "尖塔教堂",
+          "唯美风光摄影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "湖泊",
+      "gitBlobs": {
+        "wallpaper/desktop/风景/湖泊/2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.jpg": "c5ceb96bffdb3f055b38db0dbab3e00cd96a8bad",
+        "thumbnail/desktop/风景/湖泊/2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.webp": "4e627ba6750c25551be15803fce443d3a520b824",
+        "preview/desktop/风景/湖泊/2025-04-17_37003-8e8cc60e-da3-my735oaa6ujpi4449uy.webp": "2e8c4baae78150d911b622d1f7b0ba4b4be3f14f"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735od346s6hobj0ci",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735od346s6hobj0ci",
+      "filename": "2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 1780078,
+      "sha256": "45c11a5fb5f4b263828e698053be76b047e23643cbdf49f5db354a4afb4256c1",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "流光深处的温柔回眸",
+        "description": "暖金色的光晕轻抚发梢，白衣少女悄然回眸，眼底藏着一抹温柔。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "半写实插画",
+          "长发少女",
+          "暖色逆光",
+          "梦幻光斑",
+          "温柔回眸"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "人像",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/人像/2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.jpg": "b24d6a3618b501d772d4bee93424496889ab722c",
+        "thumbnail/desktop/插画/人像/2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.webp": "2f1b71786c5169a45af33d7e6ceb78100c64acee",
+        "preview/desktop/插画/人像/2025-04-16_36906-8e8cc60e-da3-my735od346s6hobj0ci.webp": "0a4740a697d45a4f45712b38260ffb7f85af2a1d"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-04-16_37303-8e8cc60e-da3-my735ofl0ht2oy4xgtqq.jpg": {
+      "id": "desktop-8e8cc60e-da34-4094-852e-b8e448eb6590-my735ofl0ht2oy4xgtqq",
+      "batchId": "8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "batchSize": 18,
+      "fileId": "my735ofl0ht2oy4xgtqq",
+      "filename": "2025-04-16_37303-8e8cc60e-da3-my735ofl0ht2oy4xgtqq.jpg",
+      "category": "插画",
+      "createdAt": "2026-12-29T01:02:52.195Z",
+      "size": 5890378,
+      "sha256": "7148203bbf9c1968df4f7cd858084518e3a2411c93d26feba3b2b60ebba82ffc",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4243,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "displayTitle": "青衣揽月金云入梦",
+        "description": "白发青衣男子端坐云间，金色流光萦绕衣袂，远山楼阁隐入缥缈仙境。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "白发仙君",
+          "青绿金彩",
+          "仙侠幻想",
+          "祥云山水"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e8cc60e-da34-4094-852e-b8e448eb6590",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-04-16_37303-8e8cc60e-da3-my735ofl0ht2oy4xgtqq.jpg": "dc9f46dbaaadee75edf317a6ada4e20962feef78",
+        "thumbnail/desktop/插画/国风/2025-04-16_37303-8e8cc60e-da3-my735ofl0ht2oy4xgtqq.webp": "a64e91531e0d4ad64225ed5a1198f276e39bf616",
+        "preview/desktop/插画/国风/2025-04-16_37303-8e8cc60e-da3-my735ofl0ht2oy4xgtqq.webp": "438ec9775cb4bc9ca2836bb3ca760eefe9c26ec5"
       }
     }
   }
