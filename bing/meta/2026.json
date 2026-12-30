@@ -1,7 +1,16 @@
 {
   "year": 2026,
-  "total": 362,
+  "total": 363,
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "再见，2026！",
+      "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E8%B7%A8%E5%B9%B4%E5%A4%9C&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+      "hsh": "89f5bba973f569702db9a28d0189ec5c",
+      "urlbase": "/th?id=OHR.LondonNYE_ZH-CN5407461757"
+    },
     {
       "date": "2026-12-30",
       "title": "云端堡垒",
@@ -3261,5 +3270,5 @@
       "urlbase": "/th?id=OHR.NewYearFox_ZH-CN9312618796"
     }
   ],
-  "updatedAt": "2026-12-29 23:44:34"
+  "updatedAt": "2026-12-30 23:41:27"
 }
