@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-12-30 09:02:55",
-  "count": 1567,
+  "lastUpdated": "2026-12-30 07:31:41",
+  "count": 1568,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -54858,6 +54858,45 @@
         "wallpaper/desktop/插画/国风/2025-04-07_37299-a3ac6460-a11-my73bxehatn6vw5hafd.jpg": "b090e5a9f7cab87c81df70b2f38b18392ae32621",
         "thumbnail/desktop/插画/国风/2025-04-07_37299-a3ac6460-a11-my73bxehatn6vw5hafd.webp": "0dd4948757af22000a2d5cdc3d1e1b7ade70214b",
         "preview/desktop/插画/国风/2025-04-07_37299-a3ac6460-a11-my73bxehatn6vw5hafd.webp": "10b763447fea3278cb53a83edeab5cba2041fa34"
+      }
+    },
+    "wallpaper/desktop/人像/氛围感/花影双人肖像修复.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "花影双人肖像修复.png",
+      "createdAt": "2026-12-30T07:28:11.985Z",
+      "cdnTag": "v1.5.88",
+      "size": 2427783,
+      "format": "png",
+      "resolution": {
+        "width": 1685,
+        "height": 934,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "desktop",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "desktop",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "双人写真",
+          "红白玫瑰",
+          "斑驳光影",
+          "唯美写实"
+        ],
+        "description": "红白花簇掩映两位黑发少年，细碎阳光落在眉眼间，交织出静谧诗意。",
+        "filenameSuggestions": [
+          "斑驳光影下的黑白衬衫双少年.jpg",
+          "红白玫瑰花丛中的俊美少年.jpg"
+        ],
+        "displayTitle": "红白花影间的双生诗篇",
+        "confidence": 0.9,
+        "reasoning": "画面以两位黑发男性的写实风格肖像为主体，黑白衬衫与两侧红白花簇形成呼应，斑驳光影和虚化背景营造出浓郁的唯美氛围。无明确明星身份或作品标识，适合归入人像下的氛围感分类。"
       }
     }
   }

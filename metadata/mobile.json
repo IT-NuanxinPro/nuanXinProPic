@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "mobile",
-  "lastUpdated": "2026-12-29 09:28:30",
-  "count": 995,
+  "lastUpdated": "2026-12-30 07:31:41",
+  "count": 1011,
   "images": {
     "wallpaper/mobile/IP形象/乌萨奇/乌萨奇&小八&小熊_睡衣裹被贴贴.png": {
       "category": "IP形象",
@@ -32816,6 +32816,630 @@
         "displayTitle": "树洞里的三份好奇",
         "confidence": 0.9,
         "reasoning": "棕熊、熊猫与北极熊的角色造型及组合具有《咱们裸熊》的鲜明特征。画面采用树洞内部仰视视角，呈现经典美式动画风格。现有目录暂无该作品专属分类，故归入动漫下的IP形象。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230151943_40353_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230151943_40353_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3763220,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "复古洋装",
+          "暖色氛围感",
+          "洛丽塔风",
+          "欧式书阁",
+          "蕾丝蝴蝶结"
+        ],
+        "description": "暖光洒落古典书阁，红白洋装少女怀抱书卷，在浮尘与光影间静静回眸。",
+        "filenameSuggestions": [
+          "暖光书阁里的复古洋装少女.jpg",
+          "红白蕾丝裙少女倚栏捧书.jpg"
+        ],
+        "displayTitle": "旧书阁里的绯色时光",
+        "confidence": 0.9,
+        "reasoning": "画面以写实风格的女性人像为主体，红白蕾丝洋装、酒红色蝴蝶结与古典书阁相互呼应。暖色逆光、虚化书页和雕花栏杆营造出浓郁的欧式复古氛围，未见明确作品或角色标识，适合归入人像下的氛围感分类。"
+      }
+    },
+    "wallpaper/mobile/人像/日系/微信图片_20261230151944_40354_1.png": {
+      "category": "人像",
+      "subcategory": "日系",
+      "filename": "微信图片_20261230151944_40354_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3939585,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "日系",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "日系",
+        "keywords": [
+          "日系甜美",
+          "洛丽塔风",
+          "粉色蝴蝶结",
+          "小八",
+          "咖啡厅"
+        ],
+        "description": "暖光轻落在粉白裙摆上，长发少女手捧小八玩偶，眉眼温柔甜美。",
+        "filenameSuggestions": [
+          "粉色蝴蝶结裙少女静坐咖啡厅.jpg",
+          "甜美长发少女手捧小八玩偶.jpg"
+        ],
+        "displayTitle": "粉色蝴蝶结的午后甜梦",
+        "confidence": 0.9,
+        "reasoning": "画面以咖啡厅内静坐的长发少女为主体，粉白色蕾丝裙、蝴蝶结与卡通印花呈现鲜明的日系甜美风格。小八玩偶及图案属于搭配元素，整体以人物写真为主，因此归入人像下的日系分类。"
+      }
+    },
+    "wallpaper/mobile/人像/日系/微信图片_20261230151946_40355_1.png": {
+      "category": "人像",
+      "subcategory": "日系",
+      "filename": "微信图片_20261230151946_40355_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3570845,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "日系",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "日系",
+        "keywords": [
+          "日系人像",
+          "浅紫和服",
+          "暖光氛围",
+          "黑色长发",
+          "榻榻米"
+        ],
+        "description": "浅紫衣袖垂落于榻榻米上，暖黄灯火映衬着长发女子的温柔眉眼。",
+        "filenameSuggestions": [
+          "暖灯下身穿浅紫和服的长发女子.jpg",
+          "日式榻榻米上跪坐的紫衣女子.jpg"
+        ],
+        "displayTitle": "紫衣映暖灯下幽梦",
+        "confidence": 0.9,
+        "reasoning": "画面以黑色长发女子为主体，浅紫色改良和服、宽腰带、榻榻米与日式推拉门共同构成鲜明的日系风格。整体呈现写实人像质感，缺乏足以确认具体游戏角色或作品身份的标志性特征，因此归入人像下的日系分类。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230151947_40356_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230151947_40356_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4166606,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "甜美偶像",
+          "粉色舞台",
+          "氛围感",
+          "蝴蝶结",
+          "眨眼比心"
+        ],
+        "description": "粉紫灯光映衬着层叠纱裙，长发少女手握话筒，眨眼比心，笑意甜美。",
+        "filenameSuggestions": [
+          "粉白蝴蝶结少女舞台比心.jpg",
+          "梦幻灯光下的甜美演唱少女.jpg"
+        ],
+        "displayTitle": "粉色星光里的甜蜜心跳",
+        "confidence": 0.9,
+        "reasoning": "画面以写实风格的长发少女为主体，粉白演出服、舞台灯光与朦胧光影营造出甜美梦幻的氛围。缺乏明确的明星身份或特定作品标识，归入人像下的氛围感最为合适。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230151949_40357_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230151949_40357_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4263767,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感",
+          "柔光人像",
+          "蕾丝白裙",
+          "复古妆台",
+          "甜美系"
+        ],
+        "description": "暖黄色灯光洒落复古妆台，长发少女身着蕾丝白裙，回眸间尽显温柔。",
+        "filenameSuggestions": [
+          "暖光下白裙少女镜前回眸.jpg",
+          "粉色蝴蝶结长发少女坐妆台前.jpg"
+        ],
+        "displayTitle": "暖光落在蕾丝裙摆",
+        "confidence": 0.9,
+        "reasoning": "画面以坐在梳妆台前回眸的长发女性为主体，白色蕾丝裙、粉色蝴蝶结与复古镜灯相映，暖调柔光和虚化背景营造出浪漫梦幻的氛围，符合人像下的氛围感分类。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230151951_40358_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230151951_40358_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4227660,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "暖色逆光",
+          "氛围感",
+          "向日葵裙",
+          "花园秋千",
+          "甜美清新"
+        ],
+        "description": "少女身着向日葵蕾丝裙静坐秋千，金色阳光穿过枝叶，勾勒温柔轮廓。",
+        "filenameSuggestions": [
+          "金色暖阳下荡秋千的少女.jpg",
+          "身穿向日葵蕾丝裙的秋千少女.jpg"
+        ],
+        "displayTitle": "暖阳轻吻秋千上的花影",
+        "confidence": 0.9,
+        "reasoning": "画面以少女为主体，浅黄色蕾丝裙、蝴蝶结与向日葵图案营造甜美气息。金色逆光、斑驳树影与虚化花园背景形成浓郁的梦幻氛围，适合归入人像下的氛围感分类。"
+      }
+    },
+    "wallpaper/mobile/人像/日系/微信图片_20261230151953_40359_1.png": {
+      "category": "人像",
+      "subcategory": "日系",
+      "filename": "微信图片_20261230151953_40359_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4183541,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "日系",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "日系",
+        "keywords": [
+          "日系甜美",
+          "轻松熊",
+          "奶油色调",
+          "暖阳人像",
+          "治愈系"
+        ],
+        "description": "温柔暖阳洒进奶油色房间，长发女孩怀抱小熊，静享柔软惬意的午后时光。",
+        "filenameSuggestions": [
+          "暖阳下怀抱小熊的长发少女.jpg",
+          "奶油色房间里的日系甜美女孩.jpg"
+        ],
+        "displayTitle": "暖阳轻拥小熊的午后",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女孩为主体，搭配蕾丝连衣裙、蝴蝶结及轻松熊玩偶，柔和的暖色光影与可爱家居布置呈现鲜明的日系甜美人像风格。轻松熊作为陪衬元素，不改变人像主体的归类。"
+      }
+    },
+    "wallpaper/mobile/人像/日系/微信图片_20261230151954_40360_1.png": {
+      "category": "人像",
+      "subcategory": "日系",
+      "filename": "微信图片_20261230151954_40360_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3992073,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "日系",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "日系",
+        "keywords": [
+          "日系写真",
+          "洛丽塔风",
+          "大耳狗",
+          "蓝白蕾丝",
+          "甜美治愈"
+        ],
+        "description": "柔暖光影中，蓝白蕾丝裙女孩怀抱大耳狗玩偶，尽显甜美梦幻的日系氛围。",
+        "filenameSuggestions": [
+          "蓝白蕾丝裙女孩怀抱大耳狗.jpg",
+          "甜美日系女孩咖啡厅坐姿写真.jpg"
+        ],
+        "displayTitle": "浅蓝蝴蝶结与午后甜梦",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女孩为视觉主体，蓝白蕾丝裙、蝴蝶结及蓬袖呈现鲜明的日系洛丽塔风格。咖啡厅暖光与柔焦背景营造甜美氛围，大耳狗玩偶为重要陪衬，因此归入人像下的日系分类。"
+      }
+    },
+    "wallpaper/mobile/人像/魅力/微信图片_20261230151957_40361_1.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261230151957_40361_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3923862,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "女仆装",
+          "暖色光影",
+          "黑色长发",
+          "红白配色",
+          "写实风"
+        ],
+        "description": "柔暖灯光映落黑色长发，绯红蝴蝶结与洁白裙褶交织出温柔的诗意。",
+        "filenameSuggestions": [
+          "暖光下红白女仆装长发女孩.jpg",
+          "红色蝴蝶结女孩静坐床边.jpg"
+        ],
+        "displayTitle": "暖光轻落绯红蝴蝶结",
+        "confidence": 0.9,
+        "reasoning": "画面以黑色长发女性为主体，身穿红白配色的女仆风服饰，搭配蝴蝶结与荷叶边装饰。室内暖光、人物姿态及细腻的写实质感突出造型魅力，未见明确的作品或角色标识，归入人像下的魅力分类。"
+      }
+    },
+    "wallpaper/mobile/人像/魅力/微信图片_20261230151958_40362_1.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261230151958_40362_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3802920,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "哥特风",
+          "洛丽塔",
+          "复古人像",
+          "红黑蕾丝",
+          "烛光氛围"
+        ],
+        "description": "暖黄烛光映照绯红裙摆，长发女孩静坐石阶，玫瑰点缀复古浪漫的梦境。",
+        "filenameSuggestions": [
+          "复古红黑蕾丝裙女孩坐在阶梯上.jpg",
+          "烛光下轻挽红丝带的长发女孩.jpg"
+        ],
+        "displayTitle": "烛光深处的绯红玫瑰",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女性为主体，酒红色束腰裙搭配黑色蕾丝、蝴蝶结与系带短靴，结合欧式烛台、玫瑰和暖调光影，呈现复古哥特式的优雅魅力。未见明确的作品或角色身份标识，归入人像下的魅力分类最为贴切。"
+      }
+    },
+    "wallpaper/mobile/人像/魅力/微信图片_20261230152000_40363_1.png": {
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261230152000_40363_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4127162,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "浅紫蕾丝",
+          "洛丽塔风",
+          "暖光人像",
+          "蝴蝶结",
+          "复古甜美"
+        ],
+        "description": "暖黄灯光映照木质衣橱，浅紫蕾丝与精巧蝴蝶结交织出浪漫梦境。",
+        "filenameSuggestions": [
+          "暖光衣橱前的紫裙少女.jpg",
+          "轻提浅紫蕾丝裙摆的长发女孩.jpg"
+        ],
+        "displayTitle": "暖灯下的紫罗兰绮梦",
+        "confidence": 0.9,
+        "reasoning": "画面以衣橱前的人物为主体，浅紫色束腰裙、蕾丝花边与蝴蝶结呈现复古甜美的洛丽塔风格。柔和暖光与提裙姿态突出人物的优雅魅力，符合人像下的魅力分类，无明确作品或特定人物身份依据。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230152001_40364_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230152001_40364_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3426664,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "角色扮演",
+          "红色制服",
+          "黑长直",
+          "工业风",
+          "氛围感"
+        ],
+        "description": "绯红灯影交织于钢铁构架之间，黑发少女身着红白制服，静立于朦胧烟雾中。",
+        "filenameSuggestions": [
+          "红色光影下的黑发制服少女.jpg",
+          "工业场景中身穿红裙的长发女孩.jpg"
+        ],
+        "displayTitle": "赤焰光影中的绯色幻梦",
+        "confidence": 0.9,
+        "reasoning": "画面以写实人物为主体，红白制服与双角发饰具有明显的动漫角色扮演特征，但黑发造型与原作角色存在差异，不宜直接认定具体身份。工业场景、红色逆光与弥漫烟雾营造出强烈的戏剧氛围，故归入人像下的氛围感。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230152003_40365_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230152003_40365_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 3776873,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "甜酷风",
+          "库洛米",
+          "黑紫配色",
+          "哥特风",
+          "氛围感人像"
+        ],
+        "description": "紫色霓虹映衬着黑裙女孩，斑驳光影与蝴蝶结交织出甜酷梦境。",
+        "filenameSuggestions": [
+          "紫色霓虹下的黑裙长发女孩.jpg",
+          "格纹地板上静坐的甜酷女孩.jpg"
+        ],
+        "displayTitle": "紫色霓虹下的甜酷梦境",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女孩为主体，黑紫色蕾丝服饰、蝴蝶结发饰与库洛米主题布景相互呼应。紫色霓虹和明暗交错的光影营造出鲜明的甜酷氛围，人物是视觉核心，因此归入人像下的氛围感。"
+      }
+    },
+    "wallpaper/mobile/IP形象/卡通角色/微信图片_20261230152005_40366_1.png": {
+      "category": "IP形象",
+      "subcategory": "卡通角色",
+      "filename": "微信图片_20261230152005_40366_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4291956,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "IP形象",
+        "subcategory": "卡通角色",
+        "primary": "mobile",
+        "secondary": "IP形象",
+        "third": "卡通角色",
+        "keywords": [
+          "大耳狗",
+          "三丽鸥",
+          "蓝白色系",
+          "甜美写真",
+          "梦幻治愈系"
+        ],
+        "description": "柔光洒满蓝白色卧室，长发女孩将大耳狗玩偶轻举过头，宛如置身云端甜梦。",
+        "filenameSuggestions": [
+          "浅蓝裙长发女孩头顶大耳狗玩偶.jpg",
+          "梦幻蓝白卧室里的大耳狗主题写真.jpg"
+        ],
+        "displayTitle": "云朵间的浅蓝色甜梦",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女孩与大耳狗主题服饰、毛绒玩偶为核心，白色垂耳、蓝色椭圆眼睛和粉色脸颊具有明确的角色辨识度。整体采用蓝白配色与柔和自然光，呈现甜美梦幻的主题写真风格。由于现有目录未收录大耳狗，按照具体IP优先原则，归入IP形象下的卡通角色。"
+      }
+    },
+    "wallpaper/mobile/IP形象/卡通角色/微信图片_20261230152008_40367_1.png": {
+      "category": "IP形象",
+      "subcategory": "卡通角色",
+      "filename": "微信图片_20261230152008_40367_1.png",
+      "createdAt": "2026-12-30T07:28:11.984Z",
+      "cdnTag": "v1.5.88",
+      "size": 4239293,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "IP形象",
+        "subcategory": "卡通角色",
+        "primary": "mobile",
+        "secondary": "IP形象",
+        "third": "卡通角色",
+        "keywords": [
+          "宝可梦",
+          "波克比",
+          "角色扮演",
+          "甜美公主风",
+          "暖系光影"
+        ],
+        "description": "暖阳洒落窗边，金发少女轻拥波克比，精致皇冠与蝴蝶结交织出童话般的甜梦。",
+        "filenameSuggestions": [
+          "金发皇冠少女怀抱波克比.jpg",
+          "暖阳下身穿蛋壳花裙的少女.jpg"
+        ],
+        "displayTitle": "暖阳里的皇冠与甜梦",
+        "confidence": 0.9,
+        "reasoning": "少女怀中的玩偶具有波克比标志性的尖角、蛋壳及红蓝几何图案，裙摆也呼应其造型。整体呈现宝可梦主题的角色扮演风格，因缺少对应专属目录，归入IP形象下的卡通角色。"
+      }
+    },
+    "wallpaper/mobile/人像/氛围感/微信图片_20261230152207_40369_1.png": {
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261230152207_40369_1.png",
+      "createdAt": "2026-12-30T07:28:11.985Z",
+      "cdnTag": "v1.5.88",
+      "size": 4233407,
+      "format": "png",
+      "resolution": {
+        "width": 840,
+        "height": 1496,
+        "label": "高清",
+        "type": "secondary"
+      },
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "甜美系",
+          "洛丽塔风",
+          "美乐蒂",
+          "粉色兔耳",
+          "柔光人像"
+        ],
+        "description": "暖阳洒落粉色房间，兔耳少女轻拥美乐蒂玩偶，宛若置身甜美童话。",
+        "filenameSuggestions": [
+          "粉色兔耳少女怀抱美乐蒂玩偶.jpg",
+          "暖阳下身穿蕾丝粉裙的长发少女.jpg"
+        ],
+        "displayTitle": "粉色童话里的温柔时光",
+        "confidence": 0.9,
+        "reasoning": "画面以长发少女的全身人像为主体，粉色兔耳帽、蕾丝裙与美乐蒂玩偶相互呼应。柔和逆光、暖色灯串和粉嫩室内布景营造出梦幻甜美的氛围。美乐蒂是重要的装饰元素，但并非独立画面主体，因此归入人像下的氛围感。"
       }
     }
   }
