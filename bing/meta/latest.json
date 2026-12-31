@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-30 23:41:27",
+  "generatedAt": "2026-12-31 23:40:43",
   "total": 7,
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "新年小憩",
+      "copyright": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)",
+      "copyrightlink": "https://www.bing.com/search?q=%E5%85%83%E6%97%A6&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+      "hsh": "ebca7df1709ca07c440046988667f788",
+      "urlbase": "/th?id=OHR.TreeLions_ZH-CN7162636551"
+    },
     {
       "date": "2026-12-31",
       "title": "再见，2026！",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_DerbyshireSnow%22&FORM=HPQUIZ",
       "hsh": "435b79599448bf3479881f52f8391671",
       "urlbase": "/th?id=OHR.DerbyshireSnow_ZH-CN5725497492"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "节日快乐！",
-      "copyright": "冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)",
-      "copyrightlink": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
-      "hsh": "a36cc962e28a6a1cd00c9b8bfb87587d",
-      "urlbase": "/th?id=OHR.LittleReindeer_ZH-CN2132257653"
     }
   ]
 }
