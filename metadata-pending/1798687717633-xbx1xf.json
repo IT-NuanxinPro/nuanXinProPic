@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-31T03:28:37.631Z",
+  "source": "studio",
+  "targetRepo": {
+    "owner": "IT-NuanxinPro",
+    "repo": "nuanXinProPic",
+    "branch": "main"
+  },
+  "images": [
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111144_5034_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111144_5034_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2587490,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "猫耳造型",
+          "暖调写真",
+          "黑色连体衣",
+          "金色铃铛",
+          "魅力人像"
+        ],
+        "description": "柔暖光影轻染发梢，黑色猫耳与金色铃铛相映，定格静谧一瞬。",
+        "filenameSuggestions": [
+          "暖光下手持金铃的猫耳女子.jpg",
+          "黑色猫耳女子卧室写真.jpg"
+        ],
+        "displayTitle": "暖光深处的黑猫铃音",
+        "confidence": 0.9,
+        "reasoning": "画面以写实女性人像为主体，黑色猫耳、铃铛颈饰与连体衣构成猫系造型，暖色逆光与卧室场景营造独特的魅力写真氛围，无明确作品或特定角色依据。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111146_5035_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111146_5035_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2846500,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "复古魅力",
+          "玫瑰粉",
+          "蕾丝手套",
+          "暖调人像",
+          "缎面蝴蝶结"
+        ],
+        "description": "暖灯映照玫瑰色缎面，盘发女子轻衔丝带，眉眼间流露优雅与柔情。",
+        "filenameSuggestions": [
+          "玫瑰粉缎面束腰装女子镜前坐姿.jpg",
+          "暖光下轻衔丝带的盘发女子.jpg"
+        ],
+        "displayTitle": "玫瑰缎影里的温柔私语",
+        "confidence": 0.9,
+        "reasoning": "画面以盘发女子为主体，玫瑰粉缎面束腰装搭配白色蕾丝手套与珍珠耳饰，妆镜暖光营造复古浪漫氛围。人物姿态与服饰突出成熟优雅的魅力，适合归入人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111148_5036_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111148_5036_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2571406,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "兔女郎",
+          "酒红丝绒",
+          "黑色网袜",
+          "复古风",
+          "暖调人像"
+        ],
+        "description": "暖黄灯影映落酒红丝绒，黑兔耳女子慵懒倚坐，尽显复古优雅韵味。",
+        "filenameSuggestions": [
+          "酒红丝绒兔女郎倚靠皮沙发.jpg",
+          "复古暖灯下的黑兔耳长发女子.jpg"
+        ],
+        "displayTitle": "酒红丝绒里的绮丽夜色",
+        "confidence": 0.9,
+        "reasoning": "画面以长发女子为主体，搭配黑色兔耳、酒红色丝绒服饰、领结与黑色网袜。复古皮沙发、红色帷幕和暖调侧光共同营造出优雅迷人的氛围，整体造型与姿态符合人像下的魅力分类，无明确的特定人物或作品标识。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111150_5038_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111150_5038_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2668622,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "魅力人像",
+          "白衬衫",
+          "黑色蕾丝",
+          "逆光摄影",
+          "慵懒氛围"
+        ],
+        "description": "暖阳穿透轻柔的白色纱帘，长发女子倚窗而立，尽显慵懒与优雅。",
+        "filenameSuggestions": [
+          "窗边身穿白衬衫的长发女子.jpg",
+          "暖阳下轻挽纱帘的优雅女子.jpg"
+        ],
+        "displayTitle": "晨光轻吻白纱窗帘",
+        "confidence": 0.9,
+        "reasoning": "画面以窗边长发女子为主体，宽松白衬衫与黑色蕾丝内衣形成鲜明对比，柔和逆光勾勒人物轮廓，整体呈现优雅而富有魅力的私房人像摄影风格，符合人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111152_5039_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111152_5039_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2680455,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "复古魅力",
+          "墨绿缎面",
+          "黑色蕾丝",
+          "暖调光影",
+          "室内人像"
+        ],
+        "description": "暖黄灯影轻抚微卷长发，墨绿缎面泛起柔光，流露复古而优雅的韵致。",
+        "filenameSuggestions": [
+          "暖灯下身穿墨绿缎衣的卷发女子.jpg",
+          "复古梳妆台前侧坐的长发佳人.jpg"
+        ],
+        "displayTitle": "暖灯映照翡翠绮梦",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿墨绿色缎面吊带服饰的长发女子为主体，搭配黑色蕾丝袜与复古木质梳妆台。暖色灯光、侧坐姿态及柔和光影共同营造成熟妩媚的人像风格，符合人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111154_5041_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111154_5041_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2500217,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "复古轻奢",
+          "酒红长裙",
+          "红玫瑰",
+          "镜面倒影",
+          "魅力人像"
+        ],
+        "description": "暖黄灯影映照绯红裙摆，女子轻执玫瑰，在镜中留下优雅迷人的倩影。",
+        "filenameSuggestions": [
+          "复古镜前手持玫瑰的红裙女子.jpg",
+          "暖黄灯光下的酒红吊带裙美人.jpg"
+        ],
+        "displayTitle": "镜中玫瑰与绯红夜色",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿酒红色缎面吊带长裙的盘发女子为主体，搭配红玫瑰、复古壁灯与镜面倒影，暖调光影和优雅姿态突出成熟迷人的人像美感，符合人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111156_5042_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111156_5042_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2774746,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "魅力写真",
+          "暖调光影",
+          "香槟色",
+          "丝绸长手套",
+          "复古优雅"
+        ],
+        "description": "金色暖光洒落肩头，香槟色绸缎泛起柔光，眉眼间流露优雅风情。",
+        "filenameSuggestions": [
+          "暖阳下身穿香槟色束腰的女子.jpg",
+          "佩戴丝绸长手套的优雅女子.jpg"
+        ],
+        "displayTitle": "暮光轻吻香槟色绸缎",
+        "confidence": 0.9,
+        "reasoning": "画面以女性室内写真为主体，香槟色缎面束腰与长手套相呼应，暖色侧光勾勒人物轮廓，整体呈现复古、成熟而优雅的魅力风格，符合人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111157_5043_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111157_5043_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2776744,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "复古旗袍",
+          "中式韵味",
+          "黑丝",
+          "麻将",
+          "暖调人像"
+        ],
+        "description": "暖阳轻抚绛红丝绒旗袍，佳人垂眸执牌，流露出旧时光里的典雅风韵。",
+        "filenameSuggestions": [
+          "酒红丝绒旗袍佳人打麻将.jpg",
+          "暖阳下复古旗袍女子执牌.jpg"
+        ],
+        "displayTitle": "绛红旗袍里的旧时光",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿酒红色丝绒旗袍的盘发女子为主体，搭配金色手镯与黑色蕾丝长袜，坐于木质麻将桌旁。暖色光影、复古陈设与优雅姿态共同营造出成熟妩媚的东方韵味，符合人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111159_5044_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111159_5044_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2920554,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "狐耳造型",
+          "银色礼裙",
+          "梦幻人像",
+          "珍珠配饰",
+          "月夜烛光"
+        ],
+        "description": "银月映照狐耳佳人，珍珠与银裙交相辉映，朦胧烛火勾勒梦幻夜色。",
+        "filenameSuggestions": [
+          "月光下身穿银裙的狐耳少女.jpg",
+          "烛光中手持折扇的银裙佳人.jpg"
+        ],
+        "displayTitle": "银月烛影下的狐耳佳人",
+        "confidence": 0.9,
+        "reasoning": "画面以写实风格的女性人像为主体，银色礼裙、狐耳造型、珍珠饰链与毛绒披肩营造出华丽妩媚的视觉效果。月光与烛光烘托梦幻氛围，无明确作品或角色身份依据，适合归入人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111201_5045_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111201_5045_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2781795,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "新中式",
+          "黑金旗袍",
+          "暖色逆光",
+          "东方韵味",
+          "魅力人像"
+        ],
+        "description": "暖金光影穿过雕花木窗，黑金旗袍佳人抬手绾发，尽显东方雅韵。",
+        "filenameSuggestions": [
+          "黑金刺绣旗袍女子抬手绾发.jpg",
+          "暖光下露背旗袍佳人侧颜.jpg"
+        ],
+        "displayTitle": "金辉落肩玉簪绾青丝",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿黑金刺绣改良旗袍的女子为主体，露背系带设计搭配金色发簪与垂坠耳饰，暖色逆光勾勒优雅身姿。整体突出东方女性的成熟魅力，服饰具有现代改良特征，相较古装更适合归入人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/氛围感/微信图片_20261231111202_5046_71.png",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261231111202_5046_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2841148,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "氛围感人像",
+          "红色长裙",
+          "竹林雨景",
+          "暖色烛光",
+          "东方美学"
+        ],
+        "description": "红裙女子静坐竹亭，细雨穿过婆娑竹影，点点烛光映出温柔眉眼。",
+        "filenameSuggestions": [
+          "雨中竹亭静坐的红裙女子.jpg",
+          "烛光下系红绳的长发女子.jpg"
+        ],
+        "displayTitle": "竹影听雨烛映红裳",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿红色挂脖长裙的长发女子为主体，竹亭、雨丝与暖色烛光营造出静谧而朦胧的东方氛围。冷暖光影与红绿色彩对比突出人像情绪，服饰没有明确的传统形制依据，因此归入人像下的氛围感。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111204_5047_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111204_5047_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2822647,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "黑色泳装",
+          "湿发造型",
+          "泳池人像",
+          "暖调逆光",
+          "魅力写真"
+        ],
+        "description": "金色阳光洒落碧波，黑色泳装女子侧身回眸，水珠映着细碎微光。",
+        "filenameSuggestions": [
+          "暖阳下扶着泳池栏杆的泳装女子.jpg",
+          "身穿黑色连体泳衣的湿发女子.jpg"
+        ],
+        "displayTitle": "流金水影里的回眸",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿黑色连体泳衣的湿发女子为主体，侧身扶着泳池栏杆回眸，暖色逆光勾勒人物轮廓，结合泳池波光与优雅姿态，呈现鲜明的魅力写真风格，适合归入人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111206_5048_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111206_5048_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2904564,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "机车风",
+          "黑色皮衣",
+          "短发女孩",
+          "酷飒魅力",
+          "霓虹夜景"
+        ],
+        "description": "短发女孩身披黑色皮衣，斜倚机车，霓虹与街头光影映衬出冷艳洒脱的气质。",
+        "filenameSuggestions": [
+          "黑色皮衣短发女孩倚靠机车.jpg",
+          "霓虹夜色下的酷飒机车女孩.jpg"
+        ],
+        "displayTitle": "霓虹夜色里的黑色玫瑰",
+        "confidence": 0.9,
+        "reasoning": "画面以短发女性为主体，黑色皮衣、皮质短裤与长靴构成鲜明的机车风造型，搭配夜街霓虹与湿润地面的光影，突出冷艳自信的个人魅力，符合人像下的魅力分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/氛围感/微信图片_20261231111207_5049_71.png",
+      "category": "人像",
+      "subcategory": "氛围感",
+      "filename": "微信图片_20261231111207_5049_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2597335,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "氛围感",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "氛围感",
+        "keywords": [
+          "电影感",
+          "暖色逆光",
+          "红绒座椅",
+          "蕾丝吊带裙",
+          "氛围感人像"
+        ],
+        "description": "暖金色逆光勾勒发丝，女子斜倚红绒座椅，手中票根映着微光。",
+        "filenameSuggestions": [
+          "暖光下斜倚红绒座椅的女子.jpg",
+          "身穿深蓝吊带裙手持票根的女子.jpg"
+        ],
+        "displayTitle": "光影深处的绯色旧梦",
+        "confidence": 0.9,
+        "reasoning": "画面以身穿深蓝色蕾丝吊带裙的女子为主体，红绒座椅与暖色逆光形成鲜明对比，漂浮的微尘和朦胧背景营造出浓郁的电影氛围。无明确明星身份或影视作品依据，适合归入人像下的氛围感分类。"
+      }
+    },
+    {
+      "series": "mobile",
+      "relativePath": "wallpaper/mobile/人像/魅力/微信图片_20261231111209_5050_71.png",
+      "category": "人像",
+      "subcategory": "魅力",
+      "filename": "微信图片_20261231111209_5050_71.png",
+      "createdAt": "2026-12-31T03:28:37.633Z",
+      "size": 2485997,
+      "format": "png",
+      "ai": {
+        "model": "gpt-6.3-astra",
+        "series": "mobile",
+        "category": "人像",
+        "subcategory": "魅力",
+        "primary": "mobile",
+        "secondary": "人像",
+        "third": "魅力",
+        "keywords": [
+          "魅力人像",
+          "丝绸睡裙",
+          "暖调光影",
+          "红色高跟鞋",
+          "轻熟风"
+        ],
+        "description": "暖黄灯影勾勒出优雅身姿，黑色丝袍映衬香槟色睡裙，手中一抹绯红点亮夜色。",
+        "filenameSuggestions": [
+          "黑色睡袍女子倚门提红高跟鞋.jpg",
+          "暖光下身穿香槟色睡裙的女子.jpg"
+        ],
+        "displayTitle": "暖灯微漾夜色如绸",
+        "confidence": 0.9,
+        "reasoning": "画面以室内女性全身人像为主体，黑色蕾丝睡袍搭配香槟色吊带睡裙，手提红色高跟鞋。暖色逆光与倚门姿态营造出优雅迷人的轻熟氛围，符合人像下的魅力分类。"
+      }
+    }
+  ]
+}
