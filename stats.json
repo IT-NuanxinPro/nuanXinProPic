@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31 09:02:12",
-  "cdnTag": "v1.5.89",
+  "lastUpdated": "2026-12-31 03:32:31",
+  "cdnTag": "v1.5.92",
   "series": {
     "desktop": {
       "count": 1587,
@@ -13,14 +13,14 @@
         "IP形象",
         "影视",
         "萌宠",
-        "政治",
         "汽车",
+        "政治",
         "科技",
         "通用"
       ]
     },
     "mobile": {
-      "count": 1032,
+      "count": 1047,
       "categories": [
         "人像",
         "插画",
@@ -57,12 +57,22 @@
   },
   "total": {
     "desktop": 1587,
-    "mobile": 1032,
+    "mobile": 1047,
     "avatar": 664,
     "video": 73,
     "bing": 2773
   },
   "releases": [
+    {
+      "tag": "v1.5.92",
+      "date": "2026-12-31",
+      "added": {
+        "desktop": 0,
+        "mobile": 15,
+        "avatar": 0
+      },
+      "publisher": "IT-NuanxinPro"
+    },
     {
       "tag": "v1.5.91",
       "resourceTag": "v0.0.0-schedule-0ba82110-db7d-47c1-b12d-0d398fa2a912",
