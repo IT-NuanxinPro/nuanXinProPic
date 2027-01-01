@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01 09:02:45",
+  "lastUpdated": 1798846960,
   "cdnTag": "v1.5.92",
   "series": {
     "desktop": {
@@ -60,9 +60,20 @@
     "mobile": 1047,
     "avatar": 664,
     "video": 73,
-    "bing": 2774
+    "bing": 2775
   },
   "releases": [
+    {
+      "tag": "v1.5.95",
+      "date": "2027-01-02",
+      "added": {
+        "desktop": 0,
+        "mobile": 0,
+        "avatar": 0,
+        "bing": 1
+      },
+      "publisher": "github-actions[bot]"
+    },
     {
       "tag": "v1.5.94",
       "resourceTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
