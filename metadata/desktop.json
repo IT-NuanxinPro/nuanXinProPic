@@ -1,8 +1,8 @@
 {
   "version": 2,
   "series": "desktop",
-  "lastUpdated": "2026-12-31 03:32:31",
-  "count": 1587,
+  "lastUpdated": "2027-01-01 09:02:45",
+  "count": 1612,
   "images": {
     "wallpaper/desktop/IP形象/乌萨奇/乌撒奇-兔子-卡通.png": {
       "category": "IP形象",
@@ -55618,6 +55618,956 @@
         "wallpaper/desktop/动漫/二次元/2025-03-17_37316-0ba82110-db7-my73frgfvlyhy1bwek.jpg": "e974ef02f89ecd331edf0a59a760563bccb8d796",
         "thumbnail/desktop/动漫/二次元/2025-03-17_37316-0ba82110-db7-my73frgfvlyhy1bwek.webp": "268270d30839f115e4e26ff33f8cca05d4570278",
         "preview/desktop/动漫/二次元/2025-03-17_37316-0ba82110-db7-my73frgfvlyhy1bwek.webp": "2559d5d815a343c6183fb87637b7eadd0660a397"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-03-16_37304-8e971398-6a0-my73jx9misla0w4k5p8.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jx9misla0w4k5p8",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jx9misla0w4k5p8",
+      "filename": "2025-03-16_37304-8e971398-6a0-my73jx9misla0w4k5p8.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 4881717,
+      "sha256": "8df0d2bb0566aecca246f9c1c30c6b6cc137d1566a9cfb793b5b581c19726ee9",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星河流转于云山之间",
+        "description": "星河穿过苍翠的巨岩拱门，流星划破蓝天，清澈溪水映照幽蓝星光。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "奇幻插画",
+          "璀璨星河",
+          "山岩拱桥",
+          "流星",
+          "山谷瀑布"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-03-16_37304-8e971398-6a0-my73jx9misla0w4k5p8.jpg": "74073e1d8b8412b88cda3552f0dc8723791a6774",
+        "thumbnail/desktop/插画/场景/2025-03-16_37304-8e971398-6a0-my73jx9misla0w4k5p8.webp": "cda0ce98d8d66ce4d8d061ee05b9027ff85a7192",
+        "preview/desktop/插画/场景/2025-03-16_37304-8e971398-6a0-my73jx9misla0w4k5p8.webp": "bfce2c7b3275803b50ed68179be948a264a27725"
+      }
+    },
+    "wallpaper/desktop/风景/星空/2025-03-16_37307-8e971398-6a0-my73jxcm909oylxlo8.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxcm909oylxlo8",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxcm909oylxlo8",
+      "filename": "2025-03-16_37307-8e971398-6a0-my73jxcm909oylxlo8.jpg",
+      "category": "风景",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3606961,
+      "sha256": "9d2f1ab273f486dee067f40b9d7e0ea41cde26c0adc891dd5d5a508c0053e827",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星河如梦映雪山灯火",
+        "description": "璀璨银河横跨深蓝夜幕，皑皑雪岭间散落着温暖的灯火。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "星空摄影",
+          "璀璨银河",
+          "雪山夜景",
+          "山间小镇",
+          "冬日风光"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "星空",
+      "gitBlobs": {
+        "wallpaper/desktop/风景/星空/2025-03-16_37307-8e971398-6a0-my73jxcm909oylxlo8.jpg": "28349fe21a6d57d038456e51d1b534455a83413f",
+        "thumbnail/desktop/风景/星空/2025-03-16_37307-8e971398-6a0-my73jxcm909oylxlo8.webp": "0db2e10b31fb0f4308619308f5d7aa6557d8e500",
+        "preview/desktop/风景/星空/2025-03-16_37307-8e971398-6a0-my73jxcm909oylxlo8.webp": "0a5278f8aa354c11bf653ef3c434805e70e6eb67"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-03-15_37306-8e971398-6a0-my73jxisz0z6z33gafa.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxisz0z6z33gafa",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxisz0z6z33gafa",
+      "filename": "2025-03-15_37306-8e971398-6a0-my73jxisz0z6z33gafa.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 8540075,
+      "sha256": "3524cb9ce24cb37b506304194cef7a877e321506388a0c5a0f90f615687da2a3",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4196,
+        "height": 2398,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "displayTitle": "雪山深处万家灯火",
+        "description": "苍蓝夜幕笼罩连绵雪山，山谷深处的古城灯火如繁星般璀璨。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "奇幻插画",
+          "雪山夜景",
+          "山谷古城",
+          "万家灯火",
+          "冷暖光影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-03-15_37306-8e971398-6a0-my73jxisz0z6z33gafa.jpg": "116c74519904ccb2faf66a3ec994544531b80778",
+        "thumbnail/desktop/插画/场景/2025-03-15_37306-8e971398-6a0-my73jxisz0z6z33gafa.webp": "221d4478a222d9221e86f21b594145ac77503f40",
+        "preview/desktop/插画/场景/2025-03-15_37306-8e971398-6a0-my73jxisz0z6z33gafa.webp": "37122b040bcbfb7b40b1432ee14565ddd9c96f11"
+      }
+    },
+    "wallpaper/desktop/插画/卡通/2025-03-13_37385-8e971398-6a0-my73jxneqpti4r6j5ol.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxneqpti4r6j5ol",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxneqpti4r6j5ol",
+      "filename": "2025-03-13_37385-8e971398-6a0-my73jxneqpti4r6j5ol.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3010116,
+      "sha256": "bd61f00b8f5ab1f8e1bd8405a4d7684796d537ca6eead56fb800e83ac74369aa",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "绿荫深处的森林小曲",
+        "description": "葱郁的大树下，一群可爱的小动物悠然相聚，微风轻拂，音符飘扬。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "卡通插画",
+          "森林动物",
+          "绿荫大树",
+          "治愈系",
+          "童话风"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/卡通/2025-03-13_37385-8e971398-6a0-my73jxneqpti4r6j5ol.jpg": "4ccacc90a512c2ff313151d37dab932b2264d6fc",
+        "thumbnail/desktop/插画/卡通/2025-03-13_37385-8e971398-6a0-my73jxneqpti4r6j5ol.webp": "65579024738cd32986ad07e3cc732f1a334f2d58",
+        "preview/desktop/插画/卡通/2025-03-13_37385-8e971398-6a0-my73jxneqpti4r6j5ol.webp": "8b787f12322f7ae70e757d6d56f269d64feea3c6"
+      }
+    },
+    "wallpaper/desktop/插画/卡通/2025-03-13_37365-8e971398-6a0-my73jxpu608hf9xpqko.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxpu608hf9xpqko",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxpu608hf9xpqko",
+      "filename": "2025-03-13_37365-8e971398-6a0-my73jxpu608hf9xpqko.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 2729866,
+      "sha256": "6f2feceaf887e496c708f6c3cb34aef0b26210018b4f520c04f2b0d9baf2dd50",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "晴空下的七只小猫咪",
+        "description": "蓝天白云下，七只猫咪齐聚花藤石墙，绿树映衬着夏日的温柔与欢喜。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "卡通插画",
+          "治愈系",
+          "猫咪",
+          "蓝天白云",
+          "夏日石墙"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/卡通/2025-03-13_37365-8e971398-6a0-my73jxpu608hf9xpqko.jpg": "0d2cf856de8a84ad816a5626e773d12778bfde13",
+        "thumbnail/desktop/插画/卡通/2025-03-13_37365-8e971398-6a0-my73jxpu608hf9xpqko.webp": "df40e1c85ceeafff37a881ec2406b1e333ce66cb",
+        "preview/desktop/插画/卡通/2025-03-13_37365-8e971398-6a0-my73jxpu608hf9xpqko.webp": "56c474abad0651fe32880d59ba39efa8d5893963"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-12_37453-8e971398-6a0-my73jxs61f30yx2zv7x.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxs61f30yx2zv7x",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxs61f30yx2zv7x",
+      "filename": "2025-03-12_37453-8e971398-6a0-my73jxs61f30yx2zv7x.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 2552025,
+      "sha256": "0c1f5e0ddf6670538d75cc0573a7d5ad5c25d70b8ad8d13e9aa482a658a1f504",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "哪吒送福愿望皆成真",
+        "description": "俏皮哪吒藏身朱红圆框，金色祝愿点亮画面，寄托满满好运与欢喜。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "哪吒",
+          "国漫卡通",
+          "愿望成真",
+          "红金配色",
+          "祈福壁纸"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-12_37453-8e971398-6a0-my73jxs61f30yx2zv7x.jpg": "fc8a54afab32a86730777d913a2dc050c52aa7a5",
+        "thumbnail/desktop/动漫/卡通/2025-03-12_37453-8e971398-6a0-my73jxs61f30yx2zv7x.webp": "26d51cd46a28d2eca64334467484bbcb3177b6e3",
+        "preview/desktop/动漫/卡通/2025-03-12_37453-8e971398-6a0-my73jxs61f30yx2zv7x.webp": "53fa4540ac8a414966ef3f32bab80ce06cb0c76b"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-12_37456-8e971398-6a0-my73jxubcneomcrryru.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxubcneomcrryru",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxubcneomcrryru",
+      "filename": "2025-03-12_37456-8e971398-6a0-my73jxubcneomcrryru.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 2239124,
+      "sha256": "39eab5a946e4c6ad6d5bf83a6a639c9d29c0a87bb2dbd1b7d012d4c676b609fc",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "蓝衣龙影寄万事胜意",
+        "description": "蓝紫色星云般的背景中，敖丙白衣翩然，舒展双臂，寄予万事胜意的祝福。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "敖丙",
+          "国漫风格",
+          "三维动画",
+          "时来运转",
+          "万事胜意"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-12_37456-8e971398-6a0-my73jxubcneomcrryru.jpg": "b6f5c1f13911e8036ffa33d8d61fb4e02c859382",
+        "thumbnail/desktop/动漫/卡通/2025-03-12_37456-8e971398-6a0-my73jxubcneomcrryru.webp": "bf2ad784d3026dfc96a87785edb481147a9ce2c8",
+        "preview/desktop/动漫/卡通/2025-03-12_37456-8e971398-6a0-my73jxubcneomcrryru.webp": "43b76bb7094fdd53a7a28cab7dd4041b5c85ee93"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-12_37452-8e971398-6a0-my73jxx2l1vhq7nmy9.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxx2l1vhq7nmy9",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxx2l1vhq7nmy9",
+      "filename": "2025-03-12_37452-8e971398-6a0-my73jxx2l1vhq7nmy9.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 1127744,
+      "sha256": "7bcf935bb0ffc45b4ed8e97acf7bbe83b5b26a36556e938a90078845af08de95",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "太乙送喜开工正当时",
+        "description": "紫色背景映衬粉色开工大字，太乙真人笑意盈盈，满是欢快活力。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "太乙真人",
+          "哪吒",
+          "三维卡通",
+          "开工大吉",
+          "紫色背景"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-12_37452-8e971398-6a0-my73jxx2l1vhq7nmy9.jpg": "6fe8bbde0f53e0d97a1ba3ba8bb0528e6760d87d",
+        "thumbnail/desktop/动漫/卡通/2025-03-12_37452-8e971398-6a0-my73jxx2l1vhq7nmy9.webp": "b095f22d33dff4f9cda96094c4585d8cf0a37830",
+        "preview/desktop/动漫/卡通/2025-03-12_37452-8e971398-6a0-my73jxx2l1vhq7nmy9.webp": "06cb23ec971320e4d249664595a95a339fe168f9"
+      }
+    },
+    "wallpaper/desktop/动漫/二次元/2025-03-12_37455-8e971398-6a0-my73jxywxyed8wek6d.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jxywxyed8wek6d",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jxywxyed8wek6d",
+      "filename": "2025-03-12_37455-8e971398-6a0-my73jxywxyed8wek6d.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 2237161,
+      "sha256": "00111857a8a368278e08db740bb11cef13ff4076ac858817a93d326b22f867c5",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "星海微澜，今日亦美好",
+        "description": "蓝紫星海映衬敖丙清冷的面容，一句温柔鼓励，点亮今日的心情。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "敖丙",
+          "国漫",
+          "三维动画",
+          "蓝色星空",
+          "治愈文字"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "二次元",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/二次元/2025-03-12_37455-8e971398-6a0-my73jxywxyed8wek6d.jpg": "7c57ec2eeaafee2e80cad1f0ee56863c5101c0b9",
+        "thumbnail/desktop/动漫/二次元/2025-03-12_37455-8e971398-6a0-my73jxywxyed8wek6d.webp": "1970aa3d0197004cd5d5b7314ac5f12425669278",
+        "preview/desktop/动漫/二次元/2025-03-12_37455-8e971398-6a0-my73jxywxyed8wek6d.webp": "484cfda2f99256c56b296e4525c9710fde15a934"
+      }
+    },
+    "wallpaper/desktop/通用/文字/2025-03-12_37459-8e971398-6a0-my73jy1cwiprvjn7oy.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jy1cwiprvjn7oy",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jy1cwiprvjn7oy",
+      "filename": "2025-03-12_37459-8e971398-6a0-my73jy1cwiprvjn7oy.jpg",
+      "category": "通用",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 5660777,
+      "sha256": "f4f526c9848f4fd6a1c170259e992b761871fd66dede9502c26fe4345a8620aa",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "一声呐喊尽是饭香",
+        "description": "暖橙色背景下，身穿布衣的土拨鼠张嘴呐喊，搭配醒目文字，趣味十足。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "搞怪文字",
+          "土拨鼠",
+          "干饭",
+          "幽默风格",
+          "橙色背景"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "文字",
+      "gitBlobs": {
+        "wallpaper/desktop/通用/文字/2025-03-12_37459-8e971398-6a0-my73jy1cwiprvjn7oy.jpg": "6b0a0ac30cbb064ba4268b30c5f9793dbd31524b",
+        "thumbnail/desktop/通用/文字/2025-03-12_37459-8e971398-6a0-my73jy1cwiprvjn7oy.webp": "a4f96702eaeb2fcf53dd86ef484d623ea148c9ea",
+        "preview/desktop/通用/文字/2025-03-12_37459-8e971398-6a0-my73jy1cwiprvjn7oy.webp": "fdd3826463a3978f9e120e651153f9071ca1ea96"
+      }
+    },
+    "wallpaper/desktop/插画/文字/2025-03-12_37454-8e971398-6a0-my73jy4itq1e910llbd.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jy4itq1e910llbd",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jy4itq1e910llbd",
+      "filename": "2025-03-12_37454-8e971398-6a0-my73jy4itq1e910llbd.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 2222136,
+      "sha256": "c5be3edf5132c1970f63caf43220f46b3bff2ebdb4ad9ed98feb2a52839a4858",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "蓝梦幽幽自愿上班",
+        "description": "幽蓝底色中，敖丙闭目凝眉，趣味上班文案道尽打工人的无奈。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "敖丙",
+          "国漫风格",
+          "自愿上班",
+          "趣味文字",
+          "蓝色背景"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "文字",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/文字/2025-03-12_37454-8e971398-6a0-my73jy4itq1e910llbd.jpg": "50c495b8d8efc75ad5bcbddd905b39106e3e384e",
+        "thumbnail/desktop/插画/文字/2025-03-12_37454-8e971398-6a0-my73jy4itq1e910llbd.webp": "0383359e25d3ae0e9e45dbeeb2fe896e9839a427",
+        "preview/desktop/插画/文字/2025-03-12_37454-8e971398-6a0-my73jy4itq1e910llbd.webp": "b74f26e3dcd3a32b0180d33f0b0ccc02be6fd376"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-12_37505-8e971398-6a0-my73jy6jw05xs2fku1.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jy6jw05xs2fku1",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jy6jw05xs2fku1",
+      "filename": "2025-03-12_37505-8e971398-6a0-my73jy6jw05xs2fku1.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 1087429,
+      "sha256": "29500d51830a41806b0336349f35b901b44606e45d64d6d58a6102d64be4cd57",
+      "format": "jpeg",
+      "resolution": {
+        "width": 5600,
+        "height": 2400,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "displayTitle": "紫韵凝眉冷眼观世",
+        "description": "纯紫色背景映衬着申公豹冷峻的眉眼，夸张的线条流露出几分诙谐。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "申公豹",
+          "哪吒之魔童降世",
+          "卡通风格",
+          "紫色背景",
+          "夸张表情"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-12_37505-8e971398-6a0-my73jy6jw05xs2fku1.jpg": "962996428bda1ee80e17e320719338018570ca22",
+        "thumbnail/desktop/动漫/卡通/2025-03-12_37505-8e971398-6a0-my73jy6jw05xs2fku1.webp": "350ab9adae6de0f3fa5e8d8698a6455b30b03fb1",
+        "preview/desktop/动漫/卡通/2025-03-12_37505-8e971398-6a0-my73jy6jw05xs2fku1.webp": "d756ef9548f64765323bb8a247ed89062abc7856"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-12_37508-8e971398-6a0-my73jy9fofmpzhtlgo.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jy9fofmpzhtlgo",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jy9fofmpzhtlgo",
+      "filename": "2025-03-12_37508-8e971398-6a0-my73jy9fofmpzhtlgo.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 1372470,
+      "sha256": "2d4faab071ee284bcd9e9768cbc45d290b18ece6e5155e2a0213e0ba80b2a438",
+      "format": "jpeg",
+      "resolution": {
+        "width": 5600,
+        "height": 2400,
+        "label": "5K+",
+        "type": "danger"
+      },
+      "ai": {
+        "displayTitle": "碧海凝眸小龙少年",
+        "description": "青碧底色映衬蓝发龙角少年，双手轻合，眉眼间透着几分俏皮与灵动。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "敖丙",
+          "哪吒",
+          "萌系卡通",
+          "蓝色龙角",
+          "国漫"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-12_37508-8e971398-6a0-my73jy9fofmpzhtlgo.jpg": "18ec99a53044e031f22e332f41dd249a555d5825",
+        "thumbnail/desktop/动漫/卡通/2025-03-12_37508-8e971398-6a0-my73jy9fofmpzhtlgo.webp": "120a8bb67bc4c727be3c014f20a60585f7364286",
+        "preview/desktop/动漫/卡通/2025-03-12_37508-8e971398-6a0-my73jy9fofmpzhtlgo.webp": "8e475e11a2d91c7f709bdff1f03c95ca8add4fa4"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-03-11_37547-8e971398-6a0-my73jyc7wkk2quvstkq.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyc7wkk2quvstkq",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyc7wkk2quvstkq",
+      "filename": "2025-03-11_37547-8e971398-6a0-my73jyc7wkk2quvstkq.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3874049,
+      "sha256": "f6ea39cd3a057792a075c5173fea3112c3351ce9112653437a70a23cce865c85",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "冰魄双锤卷起沧澜",
+        "description": "蓝紫长发随风飞扬，白衣敖丙挥动冰晶双锤，卷起层层湛蓝巨浪。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "敖丙",
+          "国风插画",
+          "冰晶双锤",
+          "御水",
+          "神话幻想"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-03-11_37547-8e971398-6a0-my73jyc7wkk2quvstkq.jpg": "05ecea468e8362464c5042cd559bbad5b9b30a5b",
+        "thumbnail/desktop/插画/国风/2025-03-11_37547-8e971398-6a0-my73jyc7wkk2quvstkq.webp": "593d67ab628533cc4a073e8b4ecce01d6351f538",
+        "preview/desktop/插画/国风/2025-03-11_37547-8e971398-6a0-my73jyc7wkk2quvstkq.webp": "55156239422ba0e8bed245464fcce4e3de7df59c"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-03-11_37541-8e971398-6a0-my73jyfdmp69na00d2h.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyfdmp69na00d2h",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyfdmp69na00d2h",
+      "filename": "2025-03-11_37541-8e971398-6a0-my73jyfdmp69na00d2h.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 7087047,
+      "sha256": "d5d0fd85f732eff72e6097b863d32ecba7e39b26e3f9082c6dbea0cc60767c9e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "烈焰红莲浴火重生",
+        "description": "赤焰化作千瓣红莲，哪吒盘坐于水面之上，红绫飞舞，灼灼生辉。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "哪吒",
+          "烈焰红莲",
+          "东方神话",
+          "水墨奇幻"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-03-11_37541-8e971398-6a0-my73jyfdmp69na00d2h.jpg": "25a1ed6e504bd78708e78dff28d495b6854e9f68",
+        "thumbnail/desktop/插画/国风/2025-03-11_37541-8e971398-6a0-my73jyfdmp69na00d2h.webp": "ec7d89e39d8e54f75193ae2b3de4f0a244e70e54",
+        "preview/desktop/插画/国风/2025-03-11_37541-8e971398-6a0-my73jyfdmp69na00d2h.webp": "ec168a68f70b76f5297b40e8bd6e554b02950897"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-11_37535-8e971398-6a0-my73jyj8ccjgql0r29j.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyj8ccjgql0r29j",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyj8ccjgql0r29j",
+      "filename": "2025-03-11_37535-8e971398-6a0-my73jyj8ccjgql0r29j.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 8829062,
+      "sha256": "17b8a053d3793b7fbb4225733930836420553d7c69a3975630cf53c80fb9a8fb",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "瑞灯映彩共贺新春",
+        "description": "红金祥云铺展新春画卷，众角色欢聚一堂，灯火与烟花交映成趣。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "哪吒",
+          "国漫",
+          "新春贺岁",
+          "三维动画",
+          "国风剪纸"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-11_37535-8e971398-6a0-my73jyj8ccjgql0r29j.jpg": "b43e881ba3e9141b9071da715e2f84f4ea6e64f9",
+        "thumbnail/desktop/动漫/卡通/2025-03-11_37535-8e971398-6a0-my73jyj8ccjgql0r29j.webp": "d8aaebb9c9fae1192c23e7665324e02dbf75bff0",
+        "preview/desktop/动漫/卡通/2025-03-11_37535-8e971398-6a0-my73jyj8ccjgql0r29j.webp": "04787323924a53c5a39a36cfbbcf5b7864ffa4c7"
+      }
+    },
+    "wallpaper/desktop/动漫/卡通/2025-03-11_37462-8e971398-6a0-my73jyndvmh9sijpq2.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyndvmh9sijpq2",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyndvmh9sijpq2",
+      "filename": "2025-03-11_37462-8e971398-6a0-my73jyndvmh9sijpq2.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 8651562,
+      "sha256": "be6868ce9ba6b139c27d713eed7067d32c726492a2629980841fc4c8eef11fd7",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "魔童贺岁瑞气满乾坤",
+        "description": "金色书法映衬赤红祥云，哪吒与敖丙携众角色共贺新春，满屏喜庆祥瑞。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "哪吒之魔童闹海",
+          "敖丙",
+          "三维国漫",
+          "新春贺岁",
+          "红金国风"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "卡通",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/卡通/2025-03-11_37462-8e971398-6a0-my73jyndvmh9sijpq2.jpg": "5a61cd232b64faf4acbb0b6785272530561b76bb",
+        "thumbnail/desktop/动漫/卡通/2025-03-11_37462-8e971398-6a0-my73jyndvmh9sijpq2.webp": "fdd648b24af26402c9f6877a01d691fe8bef949e",
+        "preview/desktop/动漫/卡通/2025-03-11_37462-8e971398-6a0-my73jyndvmh9sijpq2.webp": "bd4a687179d53a5073097b4738a520717049721b"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-03-11_37470-8e971398-6a0-my73jyrny49vnzqs7kp.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyrny49vnzqs7kp",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyrny49vnzqs7kp",
+      "filename": "2025-03-11_37470-8e971398-6a0-my73jyrny49vnzqs7kp.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3806956,
+      "sha256": "b551db510e622a0703cad9cd4c8851cb582abab473bc4724d8bb79be1ee700fb",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "红莲业火映照乾坤",
+        "description": "六臂哪吒静坐碧波之上，身后赤焰红莲绽放，绫带翻飞，神韵非凡。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "哪吒",
+          "烈焰红莲",
+          "东方神话",
+          "六臂法相"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-03-11_37470-8e971398-6a0-my73jyrny49vnzqs7kp.jpg": "1127fb034161530fb36ac2f1c8d2f95a3ae4634b",
+        "thumbnail/desktop/插画/国风/2025-03-11_37470-8e971398-6a0-my73jyrny49vnzqs7kp.webp": "95bda35be5d59ae1f234a940cb94c3c7f229b0bd",
+        "preview/desktop/插画/国风/2025-03-11_37470-8e971398-6a0-my73jyrny49vnzqs7kp.webp": "eeaa9b9d34490b9eda5f43f25474a4585cd7e749"
+      }
+    },
+    "wallpaper/desktop/动漫/插画/2025-03-11_37587-8e971398-6a0-my73jyuf72jgk6bwtql.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyuf72jgk6bwtql",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyuf72jgk6bwtql",
+      "filename": "2025-03-11_37587-8e971398-6a0-my73jyuf72jgk6bwtql.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 4683086,
+      "sha256": "72cdadc836c9a44e97568889d2dbf7bd7ce49dc9114fcf79a8bc107cafa2d166",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "水火相逢天地同辉",
+        "description": "碧浪与赤焰交汇于古殿之上，双影遥遥相对，天地间云气翻涌。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "哪吒",
+          "敖丙",
+          "水火对决",
+          "东方神话"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "插画",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/插画/2025-03-11_37587-8e971398-6a0-my73jyuf72jgk6bwtql.jpg": "f66127b34afcce72e8e0c41371bbaa75bcade3b1",
+        "thumbnail/desktop/动漫/插画/2025-03-11_37587-8e971398-6a0-my73jyuf72jgk6bwtql.webp": "53ba1f6e711fb79b85969092a095f344db40e366",
+        "preview/desktop/动漫/插画/2025-03-11_37587-8e971398-6a0-my73jyuf72jgk6bwtql.webp": "b67ea98445f4b906555693de16e1ce8c48cdb776"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-03-11_37600-8e971398-6a0-my73jyx73pdspo3sk6q.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyx73pdspo3sk6q",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyx73pdspo3sk6q",
+      "filename": "2025-03-11_37600-8e971398-6a0-my73jyx73pdspo3sk6q.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 4275311,
+      "sha256": "a80d690483c27f6338c16ef6eab3b48d5dbeb80a4b645d878716f45fd2a93986",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "赤焰流光映惊世眸",
+        "description": "黑发少年凝眸而视，赤金烈焰随风翻涌，眉宇间尽显凌厉锋芒。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "赤焰",
+          "红色面纹",
+          "少年",
+          "面部特写"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-03-11_37600-8e971398-6a0-my73jyx73pdspo3sk6q.jpg": "d8da4eddea3dea10c23cd3a0fdedfc37412ea5f6",
+        "thumbnail/desktop/插画/国风/2025-03-11_37600-8e971398-6a0-my73jyx73pdspo3sk6q.webp": "2d4bcc3f778e64da2c7258ae305dd69884c09b18",
+        "preview/desktop/插画/国风/2025-03-11_37600-8e971398-6a0-my73jyx73pdspo3sk6q.webp": "a2c5628db9e10e976731566502270fa5b58d9685"
+      }
+    },
+    "wallpaper/desktop/插画/场景/2025-03-11_37543-8e971398-6a0-my73jyzp7qemaz4apbn.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jyzp7qemaz4apbn",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jyzp7qemaz4apbn",
+      "filename": "2025-03-11_37543-8e971398-6a0-my73jyzp7qemaz4apbn.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 1917668,
+      "sha256": "c3a57f60364d8fe27c8b82a770bdef5efba9bd31b5ccffa2d2f9e40fdefd715e",
+      "format": "jpeg",
+      "resolution": {
+        "width": 4096,
+        "height": 2160,
+        "label": "4K+",
+        "type": "warning"
+      },
+      "ai": {
+        "displayTitle": "星河流转云海之巅",
+        "description": "流星划过幽蓝星河，两道身影静立云海之巅，遥望天地间的微光。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "幻想插画",
+          "璀璨星河",
+          "蓝色云海",
+          "流星",
+          "人物背影"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "场景",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/场景/2025-03-11_37543-8e971398-6a0-my73jyzp7qemaz4apbn.jpg": "336fcdadb2d97157248423f00bc14dd5b70ce946",
+        "thumbnail/desktop/插画/场景/2025-03-11_37543-8e971398-6a0-my73jyzp7qemaz4apbn.webp": "377b11b177aea66cb3e64a005a8a54baa11fa922",
+        "preview/desktop/插画/场景/2025-03-11_37543-8e971398-6a0-my73jyzp7qemaz4apbn.webp": "297194d1ba30f34a67d28b59f9171bb3134c3014"
+      }
+    },
+    "wallpaper/desktop/动漫/插画/2025-03-11_37542-8e971398-6a0-my73jz2hpjp1l5s3ia.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jz2hpjp1l5s3ia",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jz2hpjp1l5s3ia",
+      "filename": "2025-03-11_37542-8e971398-6a0-my73jz2hpjp1l5s3ia.jpg",
+      "category": "动漫",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3638935,
+      "sha256": "c57f989b22809616ac20909fd02e0f2918b257a26ad9a772777572717426dc7d",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "青龙凝霜红绫绕指",
+        "description": "蓝发少年垂眸凝神，雪白衣袂随风舒展，一缕红绫缠绕指间。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风动漫",
+          "敖丙",
+          "龙角少年",
+          "蓝发白衣",
+          "唯美插画"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "插画",
+      "gitBlobs": {
+        "wallpaper/desktop/动漫/插画/2025-03-11_37542-8e971398-6a0-my73jz2hpjp1l5s3ia.jpg": "d65ee0694c9e1c51712ff3a6ac1ef55c849f5ea1",
+        "thumbnail/desktop/动漫/插画/2025-03-11_37542-8e971398-6a0-my73jz2hpjp1l5s3ia.webp": "2421eb73641426b5fcc4e298f20f9cdd7166cfa7",
+        "preview/desktop/动漫/插画/2025-03-11_37542-8e971398-6a0-my73jz2hpjp1l5s3ia.webp": "9d17517306f51cbce2b38f82bf7021b65c67f046"
+      }
+    },
+    "wallpaper/desktop/插画/国风/2025-03-11_37461-8e971398-6a0-my73jz5a3vn7zq1epup.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jz5a3vn7zq1epup",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jz5a3vn7zq1epup",
+      "filename": "2025-03-11_37461-8e971398-6a0-my73jz5a3vn7zq1epup.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3616066,
+      "sha256": "8afef313d5f0b2c58d759193991984ac2e2ae8d1a7c9221fc2a5d859bf73d954",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "烈焰焚天神莲重生",
+        "description": "赤金烈焰如莲绽放，六臂身影凌空盘坐，红绫翻飞映照粼粼水光。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "哪吒",
+          "六臂法相",
+          "烈焰",
+          "东方神话"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "国风",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/国风/2025-03-11_37461-8e971398-6a0-my73jz5a3vn7zq1epup.jpg": "031e34b3663b1c607edc99e4dd3a76da24a02480",
+        "thumbnail/desktop/插画/国风/2025-03-11_37461-8e971398-6a0-my73jz5a3vn7zq1epup.webp": "24fff2a895cbed10552a99e10bf66ec2eb695f4d",
+        "preview/desktop/插画/国风/2025-03-11_37461-8e971398-6a0-my73jz5a3vn7zq1epup.webp": "474dee848836f3d3a9c783514dddeb36275f8323"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-03-11_37601-8e971398-6a0-my73jz7uxarcjn37scr.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jz7uxarcjn37scr",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jz7uxarcjn37scr",
+      "filename": "2025-03-11_37601-8e971398-6a0-my73jz7uxarcjn37scr.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 3968603,
+      "sha256": "1e44ad6ef73a287d47b4d9316a93a0728534f2ede5d7cc673933026b683c6b14",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2400,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "碧海凝眸浪卷青丝",
+        "description": "蔚蓝发丝与层层浪花交融，清冷深邃的眼眸仿佛凝聚着整片碧海。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "国风插画",
+          "蓝发少年",
+          "碧蓝眼眸",
+          "浪花纹饰",
+          "半脸特写"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "人像",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/人像/2025-03-11_37601-8e971398-6a0-my73jz7uxarcjn37scr.jpg": "ff942b117d75cc61b556ae2567b85faf40f04783",
+        "thumbnail/desktop/插画/人像/2025-03-11_37601-8e971398-6a0-my73jz7uxarcjn37scr.webp": "9ba65c9f1393a03bdee9d0b8536685f8ef53da28",
+        "preview/desktop/插画/人像/2025-03-11_37601-8e971398-6a0-my73jz7uxarcjn37scr.webp": "e2daac38cc7b3fc323a359d67e88baa0e2a0e784"
+      }
+    },
+    "wallpaper/desktop/插画/人像/2025-03-10_37586-8e971398-6a0-my73jzahrv2okfamqi.jpg": {
+      "id": "desktop-8e971398-6a08-4b8a-abfc-6b4882bc1d8f-my73jzahrv2okfamqi",
+      "batchId": "8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "batchSize": 25,
+      "fileId": "my73jzahrv2okfamqi",
+      "filename": "2025-03-10_37586-8e971398-6a0-my73jzahrv2okfamqi.jpg",
+      "category": "插画",
+      "createdAt": "2027-01-01T01:02:45.743Z",
+      "size": 2926839,
+      "sha256": "9f51ef9ff9995ae388e19b4e488393e3e2ec63b7e884ff4432dc67af9947b3b9",
+      "format": "jpeg",
+      "resolution": {
+        "width": 3840,
+        "height": 2160,
+        "label": "4K",
+        "type": "success"
+      },
+      "ai": {
+        "displayTitle": "浅蓝眼眸里的绯色微光",
+        "description": "粉蓝发丝交织于眉眼之间，澄澈蓝眸映着微光，唇畔藏着一抹浅笑。",
+        "model": "gpt-6.3-astra",
+        "keywords": [
+          "半写实插画",
+          "蓝眸少女",
+          "粉蓝渐变发色",
+          "个性耳饰",
+          "人像特写"
+        ],
+        "confidence": 0.9
+      },
+      "cdnTag": "v0.0.0-schedule-8e971398-6a08-4b8a-abfc-6b4882bc1d8f",
+      "subcategory": "人像",
+      "gitBlobs": {
+        "wallpaper/desktop/插画/人像/2025-03-10_37586-8e971398-6a0-my73jzahrv2okfamqi.jpg": "b4ccff11248aac70a1499f7a5362f2888032bffe",
+        "thumbnail/desktop/插画/人像/2025-03-10_37586-8e971398-6a0-my73jzahrv2okfamqi.webp": "cb5d9e63f51e662920de088c0c1835a16a73bd04",
+        "preview/desktop/插画/人像/2025-03-10_37586-8e971398-6a0-my73jzahrv2okfamqi.webp": "72d0fcb52a86ceae6d7765a64bc896f156e12c4c"
       }
     }
   }
