@@ -1,8 +1,17 @@
 {
   "year": 2027,
-  "total": 1,
-  "updatedAt": "2026-12-31 23:40:43",
+  "total": 2,
+  "updatedAt": "2027-01-01 23:42:35",
   "items": [
+    {
+      "date": "2027-01-02",
+      "title": "群峰挺立，湖光映照",
+      "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%8B%83%E6%9C%97%E5%B3%B0%E5%B1%B1%E7%BE%A4&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+      "hsh": "ba6e8b7807923f5f3262785708108435",
+      "urlbase": "/th?id=OHR.BlancMassif_ZH-CN6091760978"
+    },
     {
       "date": "2027-01-01",
       "title": "新年小憩",

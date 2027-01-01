@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-31 23:40:43",
+  "generatedAt": "2027-01-01 23:42:36",
   "total": 7,
   "items": [
+    {
+      "date": "2027-01-02",
+      "title": "群峰挺立，湖光映照",
+      "copyright": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%8B%83%E6%9C%97%E5%B3%B0%E5%B1%B1%E7%BE%A4&form=hpcapt&mkt=zh-cn",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+      "hsh": "ba6e8b7807923f5f3262785708108435",
+      "urlbase": "/th?id=OHR.BlancMassif_ZH-CN6091760978"
+    },
     {
       "date": "2027-01-01",
       "title": "新年小憩",
@@ -55,15 +64,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
       "hsh": "750585845c2b984c61cd1a35bfb68e08",
       "urlbase": "/th?id=OHR.GreenlandAurora_ZH-CN4310467098"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "去户外透透气",
-      "copyright": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
-      "copyrightlink": "https://www.bing.com/search?q=%E8%8B%B1%E6%A0%BC%E5%85%B0%E5%B3%B0%E5%8C%BA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_DerbyshireSnow%22&FORM=HPQUIZ",
-      "hsh": "435b79599448bf3479881f52f8391671",
-      "urlbase": "/th?id=OHR.DerbyshireSnow_ZH-CN5725497492"
     }
   ]
 }
